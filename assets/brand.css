@@ -1,0 +1,37 @@
+/* Shared brand layer (Dec 2026): loaded last on service pages, contact, privacy and terms
+   so every page shares the homepage's accent, buttons, header weight and Arabic font. */
+:root{
+  --blue:#4C7DFF; --blue-hi:#8FB0FF; --blue-btn:#2F5BEA; --blue-wash:rgba(76,125,255,.12); --blue-glow:rgba(76,125,255,.38);
+}
+html[lang="ar"] body,html[lang="ar"] :is(h1,h2,h3,h4,.disp,button,input,select,textarea){font-family:"Readex Pro",Inter,system-ui,sans-serif!important;letter-spacing:0!important}
+:focus-visible{outline:2px solid var(--blue-hi);outline-offset:3px}
+
+/* header: same look as the homepage */
+.qd-site-nav{background:rgba(7,7,8,.82);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-bottom-color:rgba(255,255,255,.06)}
+.qd-nav-inner{min-height:72px}
+.qd-brand{font-size:13px}
+.qd-brand img{width:34px;height:34px}
+.qd-nav-links{gap:6px;font:500 14px/1 Inter,system-ui,sans-serif;color:#A6A6AD}
+.qd-nav-links a{padding:10px 14px;border-radius:999px;transition:color .2s,background .2s}
+.qd-nav-links a:hover{color:#F4F4F6;background:rgba(255,255,255,.05)}
+
+/* buttons: electric blue primary, quiet secondary */
+.qd-nav-cta,.button:not(.secondary),.nav-cta{background:var(--blue-btn)!important;color:#fff!important;border-radius:999px!important;font-weight:600!important;box-shadow:0 0 0 1px rgba(143,176,255,.35) inset,0 10px 30px -8px var(--blue-glow);transition:background .2s,transform .2s}
+.qd-nav-cta:hover,.button:not(.secondary):hover{background:#3a66f5!important;transform:translateY(-1px)}
+.button.secondary{border-radius:999px!important}
+
+/* small labels: readable and on-brand instead of tracked-out grey caps */
+.eyebrow{color:var(--blue-hi)!important;font-size:13px!important;letter-spacing:.02em!important;text-transform:none!important;font-weight:600!important}
+.breadcrumbs{color:#9a9aa3}
+.card:hover{border-color:rgba(143,176,255,.3)}
+.faq details[open] summary{color:var(--blue-hi)}
+
+/* contact page tokens: lift the faint grey text to readable contrast, blue accents */
+.qd-contact-page{--fg3:#9c9ca5;--acid:#8FB0FF}
+
+/* chat nudge stays small on phones (all pages) */
+@media(max-width:768px){
+  .qd-chat-nudge{max-width:min(210px,calc(100vw - 110px))!important}
+  .qd-chat-nudge-text{font-size:13px!important;padding:10px 4px 10px 12px!important}
+  .qd-chat-nudge-name{display:none!important}
+}
