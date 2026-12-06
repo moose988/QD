@@ -810,6 +810,8 @@
     const a = document.activeElement;
     if (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !root.contains(a)) return false;
     if (isMobileLayout() && (window.innerHeight < 600 || isKeyboardOpen())) return false;
+    // Phones and tablets: wait until the visitor has scrolled past the first screen, so the bubble never covers the headline.
+    if (window.innerWidth < 1024 && window.scrollY < window.innerHeight * 0.9) return false;
     return true;
   }
 

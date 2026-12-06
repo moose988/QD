@@ -598,3 +598,26 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
   .svc-panel + .svc-panel::after{content:"";position:absolute;inset-inline-start:calc(50% - 4px);top:-32px;width:8px;height:8px;rotate:45deg;background:var(--blue);box-shadow:0 0 14px 2px rgba(142,47,67,.5)}
 }
 .work-more[hidden]{display:none}
+
+/* ===== audit fixes (Dec 2026) ===== */
+/* 1. tap targets: 44px minimum */
+.nav-links a{min-height:44px;display:inline-flex;align-items:center}
+.lang-menu button{min-height:44px}
+.foot-col a,.foot-bottom a{min-height:44px}
+.foot-col a[href^="mailto"]{direction:ltr;unicode-bidi:embed}
+/* 2. hero device stage keeps the same arrangement in Arabic so the phone never hides the laptop screenshot */
+[dir="rtl"] .stage{direction:ltr}
+[dir="rtl"] .stage .ps,[dir="rtl"] .stage .toast>span{direction:rtl}
+/* 3. phone headline: one line fewer at 360px */
+@media(max-width:400px){.hero h1{font-size:2.1rem}html[lang="ar"] .hero h1{font-size:2.05rem}}
+/* 4. tablet: services as mockup + text side by side, work cards two-up */
+@media(min-width:700px) and (max-width:940px){
+  .svc-panel{display:grid;grid-template-columns:1.15fr 1fr;align-items:stretch}
+  .svc-panel .mock-area{border-bottom:0;border-inline-end:1px solid var(--line2);border-radius:0;padding:28px 16px}
+  [dir="ltr"] .svc-panel .mock-area{border-radius:var(--r-l) 0 0 var(--r-l)}
+  [dir="rtl"] .svc-panel .mock-area{border-radius:0 var(--r-l) var(--r-l) 0}
+  .svc-text{align-content:center;border-radius:0}
+  .svc-panel .mock{font-size:12px}
+}
+@media(min-width:640px) and (max-width:900px){.work-feat{grid-template-columns:1fr 1fr;gap:16px}}
+.lang-menu button{min-height:44px!important}
