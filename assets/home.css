@@ -597,3 +597,4 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
   .svc-panel + .svc-panel::before{content:"";position:absolute;inset-inline:6%;top:-28px;height:1px;background:linear-gradient(90deg,transparent,var(--blue) 50%,transparent);opacity:.55}
   .svc-panel + .svc-panel::after{content:"";position:absolute;inset-inline-start:calc(50% - 4px);top:-32px;width:8px;height:8px;rotate:45deg;background:var(--blue);box-shadow:0 0 14px 2px rgba(201,164,95,.5)}
 }
+.work-more[hidden]{display:none}

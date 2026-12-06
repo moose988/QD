@@ -441,7 +441,7 @@
     "hm.mk.reviews": { en: "Google review", ar: "تقييم Google", zh: "Google 评价", ru: "Отзыв в Google" },
     "hm.work.tag": { en: "Our work", ar: "أعمالنا", zh: "我们的作品", ru: "Наши работы" },
     "hm.work.h2": { en: "Live systems, running in the real world.", ar: "أنظمة حقيقية تعمل الآن.", zh: "正在真实运行的系统。", ru: "Живые системы, которые уже работают." },
-    "hm.work.lead": { en: "Client projects and demos you can open right now.", ar: "مشاريع لعملائنا ونماذج يمكنك فتحها الآن.", zh: "客户项目与演示，现在就能打开看看。", ru: "Проекты клиентов и демо, которые можно открыть прямо сейчас." },
+    "hm.work.lead": { en: "Client projects you can open right now.", ar: "مشاريع لعملائنا يمكنك فتحها الآن.", zh: "客户项目，现在就能打开看看。", ru: "Проекты клиентов, которые можно открыть прямо сейчас." },
     "hm.work.taj": { en: "Event rentals company: customers browse stock, place orders and track deliveries online.", ar: "شركة تأجير مستلزمات الفعاليات: يتصفح العملاء المخزون ويطلبون ويتابعون التوصيل عبر الإنترنت.", zh: "活动租赁公司：客户在线浏览库存、下单并跟踪配送。", ru: "Аренда для мероприятий: клиенты смотрят наличие, оформляют заказ и отслеживают доставку онлайн." },
     "hm.work.evo": { en: "Luxury events studio: a cinematic site that wins clients before the first call.", ar: "استوديو فعاليات فاخرة: موقع سينمائي يقنع العميل قبل أول مكالمة.", zh: "高端活动工作室：电影感网站，在第一通电话前就打动客户。", ru: "Студия премиальных мероприятий: кинематографичный сайт, который убеждает ещё до звонка." },
     "hm.work.client": { en: "Client", ar: "عميل", zh: "客户", ru: "Клиент" },
