@@ -169,3 +169,29 @@ html[lang="ar"] :is(.wd-hero,.ai-hero,.bd-hero,.nf-hero,.ev-hero) h1{letter-spac
 
 /* phones: the header keeps brand, language and menu only (like the homepage); booking stays in the page */
 @media(max-width:600px){.qd-site-nav .qd-nav-cta{display:none!important}}
+
+/* mobile booking bar on service pages: the homepage's compact pill instead of a full-width silver slab */
+:is(.wd-bar,.ai-bar,.bd-bar,.nf-bar,.ev-mbar){inset-inline-end:auto!important;width:auto!important;max-width:calc(100vw - 110px)}
+:is(.wd-bar,.ai-bar,.bd-bar,.nf-bar,.ev-mbar) a{display:inline-flex!important;align-items:center;gap:8px;width:auto!important;min-height:48px!important;height:48px;padding:0 18px 0 14px!important;border-radius:999px!important;background:var(--blue-btn)!important;background-image:none!important;color:#fff!important;font:600 14.5px/1 var(--font-b)!important;border:0!important;box-shadow:0 0 0 1px rgba(217,154,167,.35) inset,0 12px 30px -6px rgba(0,0,0,.7),0 8px 24px -8px var(--blue-glow)!important}
+:is(.wd-bar,.ai-bar,.bd-bar,.nf-bar,.ev-mbar) a::before{content:"";width:18px;height:18px;flex:none;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E") center/contain no-repeat}
+:is(.wd-bar,.ai-bar,.bd-bar,.nf-bar,.ev-mbar) a::after{display:none!important}
+
+/* exact homepage button details */
+.qd-nav-cta,.nav-cta{font-size:14px!important}
+.button.secondary,.ev-btn--ghost,.wd-btn-ghost{font-weight:600!important;font-size:15px!important}
+.qd-close-wa{font-size:15px!important}
+.lang-btn{display:inline-flex!important;align-items:center;gap:8px;padding:0 12px!important;border-radius:10px!important;border:1px solid var(--line)!important;background:rgba(255,255,255,.03)!important;color:var(--muted)!important;font:600 13px/1 var(--font-b)!important}
+.lang-btn:hover{color:var(--fg)!important;background:rgba(255,255,255,.06)!important}
+.lang-btn>svg{flex:none}
+.legal-page .lang-toggle button{border-radius:10px!important}
+/* "Skip intro" button on service pages: quiet outline pill */
+:is(#wd-skip,#ai-skip,#bd-skip,#nf-skip,#ev-skip){background:rgba(255,255,255,.04)!important;border:1px solid var(--line)!important;color:var(--fg)!important;border-radius:999px!important}
+/* Events: sample-dashboard tabs use the brand, not silver */
+[role="tablist"] [role="tab"][data-dashboard-shot]{border-radius:999px!important;border:1px solid var(--line)!important;background:rgba(255,255,255,.04)!important;background-image:none!important;color:var(--muted)!important;font-weight:600!important;box-shadow:none!important}
+[role="tablist"] [role="tab"][data-dashboard-shot][aria-selected="true"]{background:var(--blue-btn)!important;border-color:var(--blue-btn)!important;color:#fff!important}
+/* NFC service bell and Events arrival beam follow the brand (food photos and the invitation's gold seal stay as artwork) */
+.ill-bell{background-color:rgba(217,154,167,.16)!important;border-color:rgba(217,154,167,.45)!important}
+.ev-beam{background-color:#D99AA7!important;box-shadow:0 0 18px rgba(217,154,167,.6)!important}
+.ev-pc-tag{color:var(--blue-hi)!important}

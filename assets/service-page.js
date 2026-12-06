@@ -3,10 +3,10 @@
   'use strict';
 
   var COMMON = {
-    en: { brand: 'QD Systems home', work: 'Work', build: 'What we build', nfc: 'NFC', contact: 'Contact', book: 'Book a Free Call →', choose: 'Choose language', navigate: 'Navigate', close: 'Close menu', open: 'Open menu', mobileNav: 'Site sections', langLabel: 'Language', built: 'QD Systems · Built in the UAE', privacy: 'Privacy', terms: 'Terms', home: 'Home' },
-    ar: { brand: 'الصفحة الرئيسية لأنظمة QD', work: 'أعمالنا', build: 'ما نبنيه', nfc: 'تقنية NFC', contact: 'تواصل معنا', book: 'احجز مكالمة مجانية ←', choose: 'اختر اللغة', navigate: 'التنقل', close: 'إغلاق القائمة', open: 'فتح القائمة', mobileNav: 'أقسام الموقع', langLabel: 'اللغة', built: 'QD Systems · صُنع في الإمارات', privacy: 'الخصوصية', terms: 'الشروط', home: 'الرئيسية' },
-    zh: { brand: 'QD Systems 首页', work: '作品', build: '我们的服务', nfc: 'NFC', contact: '联系我们', book: '预约免费通话 →', choose: '选择语言', navigate: '导航', close: '关闭菜单', open: '打开菜单', mobileNav: '网站栏目', langLabel: '语言', built: 'QD Systems · 为阿联酋打造', privacy: '隐私政策', terms: '条款', home: '首页' },
-    ru: { brand: 'Главная QD Systems', work: 'Работы', build: 'Наши услуги', nfc: 'NFC', contact: 'Контакты', book: 'Бесплатный звонок →', choose: 'Выбрать язык', navigate: 'Навигация', close: 'Закрыть меню', open: 'Открыть меню', mobileNav: 'Разделы сайта', langLabel: 'Язык', built: 'QD Systems · Создано в ОАЭ', privacy: 'Конфиденциальность', terms: 'Условия', home: 'Главная' }
+    en: { brand: 'QD Systems home', work: 'Work', build: 'What we build', nfc: 'NFC', contact: 'Contact', book: 'Book a free call', choose: 'Choose language', navigate: 'Navigate', close: 'Close menu', open: 'Open menu', mobileNav: 'Site sections', langLabel: 'Language', built: 'QD Systems · Built in the UAE', privacy: 'Privacy', terms: 'Terms', home: 'Home' },
+    ar: { brand: 'الصفحة الرئيسية لأنظمة QD', work: 'أعمالنا', build: 'ما نبنيه', nfc: 'تقنية NFC', contact: 'تواصل معنا', book: 'احجز مكالمة مجانية', choose: 'اختر اللغة', navigate: 'التنقل', close: 'إغلاق القائمة', open: 'فتح القائمة', mobileNav: 'أقسام الموقع', langLabel: 'اللغة', built: 'QD Systems · صُنع في الإمارات', privacy: 'الخصوصية', terms: 'الشروط', home: 'الرئيسية' },
+    zh: { brand: 'QD Systems 首页', work: '作品', build: '我们的服务', nfc: 'NFC', contact: '联系我们', book: '预约免费通话', choose: '选择语言', navigate: '导航', close: '关闭菜单', open: '打开菜单', mobileNav: '网站栏目', langLabel: '语言', built: 'QD Systems · 为阿联酋打造', privacy: '隐私政策', terms: '条款', home: '首页' },
+    ru: { brand: 'Главная QD Systems', work: 'Работы', build: 'Наши услуги', nfc: 'NFC', contact: 'Контакты', book: 'Бесплатный звонок', choose: 'Выбрать язык', navigate: 'Навигация', close: 'Закрыть меню', open: 'Открыть меню', mobileNav: 'Разделы сайта', langLabel: 'Язык', built: 'QD Systems · Создано в ОАЭ', privacy: 'Конфиденциальность', terms: 'Условия', home: 'Главная' }
   };
 
   var PAGES = Object.assign({}, window.QD_SERVICE_PAGE_CONTENT || {}, {

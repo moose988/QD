@@ -7,7 +7,7 @@ Safe to run more than once. Run after editing the footer or nav on index.html:
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME = '<link rel="stylesheet" href="/assets/brand.css?v=6">'
+THEME = '<link rel="stylesheet" href="/assets/brand.css?v=10">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),
@@ -15,6 +15,10 @@ SERVICES = [('/website-development', 'build.more.web', 'Website development'),
             ('/business-dashboards', 'build.more.systems', 'Dashboards &amp; systems'),
             ('/restaurant-nfc', 'build.more.nfc', 'Restaurant NFC'),
             ('/event-management', 'hm.foot.events', 'Event management')]
+
+GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" '
+         'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/>'
+         '<path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>')
 
 NAV = ('<a href="/#build" data-i18n="nav.build">What we build</a>'
        '<a href="/#how" data-i18n="home.nav.how">How we work</a>'
@@ -65,12 +69,59 @@ def bump_chat(s):
     return re.sub(r'/chatbot/chatbot\.js(\?v=\d+)?"', '/chatbot/chatbot.js?v=2"', s)
 
 
+ACC = (217, 154, 167)      # --blue-hi
+MUTED = (176, 150, 158)    # muted pink-grey for small counters and notes
+
+
+def _is_cool(r, g, b):
+    return (b > r + 40 and b > g + 10) or (g > 200 and b > 200 and r < 170)
+
+
+def recolor(text):
+    """Turn leftover blue/cyan accents (illustrations, glows, counters) into the brand burgundy family."""
+    def rgb(m):
+        fn, r, g, b, rest = m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4)), m.group(5)
+        if not _is_cool(r, g, b):
+            return m.group(0)
+        R, G, B = MUTED if max(r, g, b) < 215 and fn == 'rgb' else ACC
+        return f'{fn}({R},{G},{B}{rest}'
+    text = re.sub(r'(rgba?)\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*([,)])', rgb, text)
+    def hx(m):
+        h = m.group(1)
+        r, g, b = int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+        return '#D99AA7' if _is_cool(r, g, b) else m.group(0)
+    return re.sub(r'#([0-9a-fA-F]{6})\b', hx, text)
+
+
+def recolor_body(body):
+    # inline style="" attributes and SVG colour attributes only; never touch text or flag icons
+    body = re.sub(r'style="([^"]*)"', lambda m: 'style="' + recolor(m.group(1)) + '"', body)
+    body = re.sub(r'(stroke|fill|stop-color)="([^"]*)"', lambda m: f'{m.group(1)}="{recolor(m.group(2))}"', body)
+    return body
+
+
 def service_page(path, slug):
     s = path.read_text()
+    if slug != 'event-management':
+        head, body = s.split('<body', 1)
+        s = recolor(head) + '<body' + recolor_body(body)
+    else:
+        # Events: interface gold becomes brand burgundy; the invitation artwork (--champ: RSVP button, wax seal) stays gold
+        s = re.sub(r'rgba\(234,\s*214,\s*172,', 'rgba(217,154,167,', s)
+        s = s.replace('#1f1a11', '#2a0f15').replace('#17150f', '#150c0e').replace('#211d14', '#1b0e11').replace('#14120d', '#110a0c').replace('#16140f', '#140b0d')
+        s = s.replace('color:#a99c80', 'color:#b0969e')
     s = re.sub(r'(<div class="qd-nav-links">).*?(</div>)', r'\g<1>' + NAV + r'\g<2>', s, count=1, flags=re.S)
     s = re.sub(r'(<div class="nav-mobile-links">).*?(</div>)', r'\g<1>' + NAV + r'\g<2>', s, count=1, flags=re.S)
     s = re.sub(r'<footer class="(?:qd-foot|site-foot)">.*?</footer>', footer('/' + slug), s, count=1, flags=re.S)
     s = s.replace('/i18n.js"', '/i18n.js?v=3"')
+    s = s.replace('>Book a Free Call →<', '>Book a free call<').replace('>Book a Free Call<', '>Book a free call<')
+    s = s.replace('<span id="langCur">EN</span>⌄', GLOBE + '<span class="lang-cur" id="langCur">EN</span>')
+    s = re.sub(r'/assets/(service-page|event-management-copy)\.js(\?v=\d+)?"', r'/assets/\1.js?v=2"', s)
+    # mobile booking bar: same short label as the homepage pill
+    s = re.sub(r'(<div class="(?:wd|ai|bd|nf)-bar" id="\w+Bar">\s*<a [^>]*?)\s*data-service-copy="book">[^<]*</a>',
+               r'\g<1> data-i18n="hm.cta.short">Book a call</a>', s)
+    s = re.sub(r'(<div class="ev-mbar" id="evBar">\s*<a [^>]*?)\s*data-service-copy="primary">[^<]*</a>',
+               r'\g<1> data-i18n="hm.cta.short">Book a call</a>', s)
     path.write_text(bump_chat(set_theme_link(s)))
 
 

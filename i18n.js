@@ -33,7 +33,7 @@
     'nav.contact':    { en: 'Contact', ar: 'تواصل', zh: '联系我们', ru: 'Контакты' },
     'nav.navigate':   { en: 'Navigate', ar: 'التنقل', zh: '导航', ru: 'Меню' },
 
-    'cta.book':       { en: 'Book a Free Call →', ar: 'احجز مكالمة مجانية ←', zh: '预约免费通话 →', ru: 'Бесплатный звонок →' },
+    'cta.book':       { en: 'Book a free call', ar: 'احجز مكالمة مجانية', zh: '预约免费通话', ru: 'Бесплатный звонок' },
     'cta.demo':       { en: 'Try the live demo', ar: 'جرّب النموذج المباشر', zh: '体验在线演示', ru: 'Попробовать демо' },
     'cta.services':   { en: 'Explore our services', ar: 'اكتشف خدماتنا', zh: '了解我们的服务', ru: 'Наши услуги' },
 
