@@ -621,3 +621,4 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 }
 @media(min-width:640px) and (max-width:900px){.work-feat{grid-template-columns:1fr 1fr;gap:16px}}
 .lang-menu button{min-height:44px!important}
+@media(min-width:769px){.foot-bottom{padding-inline-end:88px}}

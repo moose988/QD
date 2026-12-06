@@ -399,6 +399,7 @@
     "hm.proof.work.h": { en: "Real client websites", ar: "مواقع حقيقية لعملائنا", zh: "真实的客户网站", ru: "Настоящие сайты клиентов" },
     "hm.proof.work.p": { en: "Al Taj Al Malaki and Evo Creation run on sites we designed and built. Open them and look around.", ar: "موقعا التاج الملكي وإيفو كرييشن من تصميمنا وتطويرنا. افتحهما وتصفّحهما بنفسك.", zh: "Al Taj Al Malaki 和 Evo Creation 的网站由我们设计和开发。打开看看吧。", ru: "Сайты Al Taj Al Malaki и Evo Creation спроектированы и сделаны нами. Откройте и посмотрите сами." },
     "hm.proof.work.cta": { en: "See our work", ar: "شاهد أعمالنا", zh: "查看作品", ru: "Наши работы" },
+    "hm.foot.loc": { en: "Dubai, UAE · Open in Maps", ar: "دبي، الإمارات · افتح الخريطة", zh: "阿联酋迪拜 · 在地图中打开", ru: "Дубай, ОАЭ · Открыть на карте" },
     "home.proof.book.cta": { en: "Try booking", ar: "جرّب الحجز", zh: "试试预约", ru: "Попробовать запись" },
     "home.proof.lang.h": { en: "English, Arabic and more", ar: "العربية والإنجليزية وأكثر", zh: "英语、阿拉伯语及更多", ru: "Английский, арабский и не только" },
     "home.proof.lang.p": { en: "Switch this page to Arabic and every line, layout and direction follows.", ar: "بدّل لغة الصفحة، فيتبعها كل سطر وكل تخطيط واتجاه القراءة.", zh: "把本页面切换为阿拉伯语，每一行文字、版式与阅读方向都会随之改变。", ru: "Переключите страницу на арабский — тексты, вёрстка и направление письма перестроятся." },
@@ -408,8 +409,8 @@
     "home.proof.nfc.p": { en: "Our own cards are NFC: one tap on a phone opens a digital profile and saves our contact.", ar: "بطاقاتنا نفسها تعمل بتقنية NFC: لمسة واحدة بالهاتف تفتح ملفاً رقمياً وتحفظ بيانات التواصل.", zh: "我们自己的名片就是 NFC：手机轻轻一碰，即可打开数字名片并保存联系方式。", ru: "Наши собственные визитки — NFC: одно касание телефоном открывает цифровой профиль и сохраняет контакт." },
     "home.proof.nfc.cta": { en: "See NFC solutions", ar: "اكتشف حلول NFC", zh: "了解 NFC 方案", ru: "NFC-решения" },
     "home.contact.eyebrow": { en: "Free 15-minute call", ar: "مكالمة مجانية لمدة 15 دقيقة", zh: "免费 15 分钟通话", ru: "Бесплатный звонок на 15 минут" },
-    "home.contact.h2": { en: "Want your business to feel more premium?<br>That’s where you talk to us.", ar: "تريد أن يبدو عملك أرقى؟<br>من هنا يبدأ حديثك معنا.", zh: "想让您的企业更显高端？<br>那就来和我们聊聊。", ru: "Хотите, чтобы ваш бизнес выглядел премиально?<br>Тогда поговорите с нами." },
-    "home.contact.sub": { en: "Tell us where your business is today. We’ll tell you, plainly, what to digitalize first.", ar: "أخبرنا أين يقف عملك اليوم، ونخبرك بوضوح بما يستحق أن يتحوّل رقمياً أولاً.", zh: "告诉我们您企业的现状，我们会坦诚地告诉您，应该先把哪一部分数字化。", ru: "Расскажите, где ваш бизнес сейчас, — и мы честно скажем, что стоит перевести в цифру в первую очередь." },
+    "home.contact.h2": { en: "Tell us about your business.<br>We’ll show you what to fix first.", ar: "أخبرنا عن عملك.<br>ونريك ما يستحق البدء به أولاً.", zh: "跟我们聊聊您的生意。<br>我们告诉您应该先改进什么。", ru: "Расскажите о вашем бизнесе.<br>Мы покажем, с чего начать."},
+    "home.contact.sub": { en: "A free 15-minute call with the team that would build it. You leave with a clear first step.", ar: "مكالمة مجانية لمدة 15 دقيقة مع الفريق الذي سيبني مشروعك، وتخرج منها بخطوة أولى واضحة.", zh: "与将为您开发的团队进行 15 分钟免费通话，结束时您会得到清晰的第一步。", ru: "Бесплатный 15-минутный звонок с командой, которая будет всё делать. Вы получите понятный первый шаг."},
     /* homepage redesign (Dec 2026) */
     "hm.hero.h1": { en: "Websites, bookings and AI chat for businesses in the UAE.", ar: "مواقع وحجوزات ومحادثة ذكية لأعمال الإمارات.", zh: "为阿联酋企业打造网站、在线预约与 AI 聊天。", ru: "Сайты, бронирование и AI-чат для бизнеса в ОАЭ." },
     "hm.hero.sub": { en: "One Dubai team designs it, builds it and keeps it running, in English and Arabic. You run your business; we handle the digital side.", ar: "فريق واحد في دبي يصمّمها ويبنيها ويتابع تشغيلها، بالعربية والإنجليزية. أنت تدير عملك، ونحن نتولّى الجانب الرقمي.", zh: "由一支迪拜团队设计、开发并长期维护，支持英语和阿拉伯语。您专心经营，数字化交给我们。", ru: "Одна команда в Дубае проектирует, создаёт и поддерживает всё это на английском и арабском. Вы ведёте бизнес, а цифровую часть берём на себя мы." },
@@ -511,7 +512,13 @@
   /* ----------------------------------------------------------------------- */
   function normalize(l) { return SUPPORTED.indexOf(l) >= 0 ? l : 'en'; }
 
+  // A page can pin its language (e.g. /ar is always Arabic so Google indexes it in Arabic).
+  var FORCED = document.documentElement.getAttribute('data-force-lang');
+  // Homepage pairs: switching between English and Arabic moves between / and /ar.
+  var ALT_HOME = document.documentElement.getAttribute('data-ar-home');
+
   function currentLang() {
+    if (FORCED) return normalize(FORCED);
     var l = window.QD_LANG;
     if (!l) {
       try { l = localStorage.getItem(STORAGE_KEY); } catch (e) {}
@@ -613,6 +620,14 @@
 
   function setLang(lang, persist) {
     lang = normalize(lang);
+    if (persist && ALT_HOME) {
+      var onAr = FORCED === 'ar';
+      if ((onAr && lang !== 'ar') || (!onAr && lang === 'ar')) {
+        try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+        location.href = onAr ? '/' : '/ar';
+        return;
+      }
+    }
     window.QD_LANG = lang;
     var d = document.documentElement;
     d.lang = lang;
