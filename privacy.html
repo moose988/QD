@@ -47,15 +47,11 @@ html.is-ar .ar{display:block}
 header{animation:pgFadeIn .7s cubic-bezier(.22,1,.36,1) .04s both}
 .updated{animation:pgFadeIn .75s cubic-bezier(.22,1,.36,1) .22s both}
 </style>
-<link rel="stylesheet" href="assets/bg-fx.css">
-<script defer src="assets/bg-fx.js"></script>
-<link rel="stylesheet" href="assets/page-fx.css">
-<script defer src="assets/page-fx.js"></script>
-<link rel="stylesheet" href="/assets/brand.css?v=3">
+<link rel="stylesheet" href="/assets/brand.css?v=6">
 </head>
-<body>
+<body class="legal-page">
 <header><div class="wrap head-in">
-  <a class="brand" href="/"><img src="assets/qd-logo.jpeg" alt="QD Systems logo" width="34" height="34" decoding="async"><b>QD SYSTEMS</b></a>
+  <a class="brand" href="/"><img src="/assets/qd-logo.jpeg" alt="QD Systems logo" width="34" height="34" decoding="async"><b>QD SYSTEMS</b></a>
   <div class="lang-toggle"><button id="btnEn" class="active" type="button">EN</button><button id="btnAr" type="button">العربية</button></div>
 </div></header>
 
@@ -111,7 +107,33 @@ header{animation:pgFadeIn .7s cubic-bezier(.22,1,.36,1) .04s both}
 
 </div></main>
 
-<footer><div class="wrap">© <span data-current-year></span> QD Systems · <a href="/" style="color:var(--muted)">qdsystems.ae</a> · <a href="/terms" style="color:var(--muted)" class="en">Terms &amp; Conditions</a><a href="/terms" style="color:var(--muted)" class="ar">الشروط والأحكام</a></div></footer>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/" aria-label="QD Systems home"><img src="/assets/qd-logo.jpeg" alt="" width="34" height="34" loading="lazy" decoding="async"><b>QD SYSTEMS</b></a><p>One Dubai team designs it, builds it and keeps it running, in English and Arabic.</p></div>
+      <nav class="foot-col" aria-label="Services">
+        <h4>What we build</h4>
+        <a href="/website-development">Website development</a>
+        <a href="/ai-automation">AI chat &amp; automation</a>
+        <a href="/business-dashboards">Dashboards &amp; systems</a>
+        <a href="/restaurant-nfc">Restaurant NFC</a>
+        <a href="/event-management">Event management</a>
+      </nav>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="https://wa.me/971504611123" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:contact@qdsystems.ae">contact@qdsystems.ae</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111" target="_blank" rel="noopener noreferrer">Dubai, UAE · Open in Maps</a>
+        <a href="https://instagram.com/qdsystems" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://tiktok.com/@qdsystems" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 QD Systems · Built in the UAE</span>
+      <nav aria-label="Legal"><a href="/privacy" aria-current="page">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></nav>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function(){

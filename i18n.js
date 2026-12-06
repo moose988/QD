@@ -400,6 +400,7 @@
     "hm.proof.work.p": { en: "Al Taj Al Malaki and Evo Creation run on sites we designed and built. Open them and look around.", ar: "موقعا التاج الملكي وإيفو كرييشن من تصميمنا وتطويرنا. افتحهما وتصفّحهما بنفسك.", zh: "Al Taj Al Malaki 和 Evo Creation 的网站由我们设计和开发。打开看看吧。", ru: "Сайты Al Taj Al Malaki и Evo Creation спроектированы и сделаны нами. Откройте и посмотрите сами." },
     "hm.proof.work.cta": { en: "See our work", ar: "شاهد أعمالنا", zh: "查看作品", ru: "Наши работы" },
     "hm.foot.loc": { en: "Dubai, UAE · Open in Maps", ar: "دبي، الإمارات · افتح الخريطة", zh: "阿联酋迪拜 · 在地图中打开", ru: "Дубай, ОАЭ · Открыть на карте" },
+    "hm.foot.events": { en: "Event management", ar: "إدارة الفعاليات", zh: "活动管理", ru: "Управление мероприятиями" },
     "home.proof.book.cta": { en: "Try booking", ar: "جرّب الحجز", zh: "试试预约", ru: "Попробовать запись" },
     "home.proof.lang.h": { en: "English, Arabic and more", ar: "العربية والإنجليزية وأكثر", zh: "英语、阿拉伯语及更多", ru: "Английский, арабский и не только" },
     "home.proof.lang.p": { en: "Switch this page to Arabic and every line, layout and direction follows.", ar: "بدّل لغة الصفحة، فيتبعها كل سطر وكل تخطيط واتجاه القراءة.", zh: "把本页面切换为阿拉伯语，每一行文字、版式与阅读方向都会随之改变。", ru: "Переключите страницу на арабский — тексты, вёрстка и направление письма перестроятся." },
