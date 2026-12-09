@@ -13,6 +13,7 @@ We work in both English and Arabic, and most of our clients run in the UAE marke
 - **WhatsApp / Phone:** +971 50 461 1123 (fastest response)
 - **Instagram:** @qdsystems
 - **TikTok:** @qdsystems
+- **Events (Instagram & TikTok):** @qdevents
 - **Email:** Coming soon — use WhatsApp for now
 - **Website:** This site (qdsystems)
 - **Office:** Dubai, UAE
@@ -67,6 +68,7 @@ QD Systems 是一家位于阿联酋的高端数字系统机构。我们打造网
 - **WhatsApp / 电话：** +971 50 461 1123（回复最快）
 - **Instagram：** @qdsystems
 - **TikTok：** @qdsystems
+- **活动（Instagram 和 TikTok）：** @qdevents
 - **邮箱：** 即将开放——目前请用 WhatsApp
 - **网站：** 本站（qdsystems）
 - **办公室：** 阿联酋迪拜
@@ -94,6 +96,7 @@ QD Systems — премиальное агентство цифровых сис
 - **WhatsApp / телефон:** +971 50 461 1123 (быстрее всего)
 - **Instagram:** @qdsystems
 - **TikTok:** @qdsystems
+- **Events (Instagram & TikTok):** @qdevents
 - **Email:** скоро — пока пишите в WhatsApp
 - **Сайт:** этот сайт (qdsystems)
 - **Офис:** Дубай, ОАЭ

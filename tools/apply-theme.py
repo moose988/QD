@@ -7,7 +7,7 @@ Safe to run more than once. Run after editing the footer or nav on index.html:
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME = '<link rel="stylesheet" href="/assets/brand.css?v=10">'
+THEME = '<link rel="stylesheet" href="/assets/brand.css?v=11">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),
@@ -26,29 +26,44 @@ NAV = ('<a href="/#build" data-i18n="nav.build">What we build</a>'
        '<a href="/#contact" data-i18n="nav.contact">Contact</a>')
 
 
+IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>'
+TT_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3a7 7 0 0 1-3.8-1.2v6.1A5.7 5.7 0 1 1 11 9v3.1a2.7 2.7 0 1 0 2.6 2.7V3h3z"/></svg>'
+WA_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1z"/></svg>'
+MAIL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>'
+PIN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'
+EXT = ' target="_blank" rel="noopener noreferrer"'
+
+
 def footer(current, i18n=True):
-    """Homepage footer. Pages without i18n.js get English text only."""
+    """Shared footer for every page. Pages without i18n.js get English text only."""
     def a(href, key, text, extra=''):
         cur = ' aria-current="page"' if href == current else ''
         k = f' data-i18n="{key}"' if (i18n and key) else ''
         return f'<a href="{href}"{cur}{k}{extra}>{text}</a>'
     svc = '\n        '.join(a(h, k, t) for h, k, t in SERVICES)
     di = (lambda k: f' data-i18n="{k}"') if i18n else (lambda k: '')
+    def soc(name, handle, ig, tt):
+        return (f'<div class="foot-soc"><span class="foot-soc-n">{name} <small>@{handle}</small></span>'
+                f'<span class="foot-soc-i"><a href="{ig}"{EXT} aria-label="{name} on Instagram (@{handle})">{IG_SVG}</a>'
+                f'<a href="{tt}"{EXT} aria-label="{name} on TikTok (@{handle})">{TT_SVG}</a></span></div>')
     return f'''<footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div><a class="brand" href="/" aria-label="QD Systems home"><img src="/assets/qd-logo.jpeg" alt="" width="34" height="34" loading="lazy" decoding="async"><b>QD SYSTEMS</b></a><p{di('hm.hero.sub')}>One Dubai team designs it, builds it and keeps it running, in English and Arabic.</p></div>
+      <div class="foot-brand"><a class="brand" href="/" aria-label="QD Systems home"><img src="/assets/qd-logo.jpeg" alt="" width="34" height="34" loading="lazy" decoding="async"><b>QD SYSTEMS</b></a><p{di('hm.hero.sub')}>One Dubai team designs it, builds it and keeps it running, in English and Arabic.</p></div>
       <nav class="foot-col" aria-label="Services">
         <h4{di('nav.build')}>What we build</h4>
         {svc}
       </nav>
-      <div class="foot-col">
+      <div class="foot-col foot-contact">
         <h4{di('nav.contact')}>Contact</h4>
-        <a href="https://wa.me/971504611123" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="mailto:contact@qdsystems.ae">contact@qdsystems.ae</a>
-        <a href="{MAP}" target="_blank" rel="noopener noreferrer"{di('hm.foot.loc')}>Dubai, UAE · Open in Maps</a>
-        <a href="https://instagram.com/qdsystems" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://tiktok.com/@qdsystems" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://wa.me/971504611123"{EXT}>{WA_SVG}<span>WhatsApp</span></a>
+        <a href="mailto:contact@qdsystems.ae">{MAIL_SVG}<span class="ltr">contact@qdsystems.ae</span></a>
+        <a href="{MAP}"{EXT}>{PIN_SVG}<span{di('hm.foot.loc')}>Dubai, UAE · Open in Maps</span></a>
+      </div>
+      <div class="foot-col foot-follow">
+        <h4{di('hm.foot.follow')}>Follow us</h4>
+        {soc('QD Systems', 'qdsystems', 'https://instagram.com/qdsystems', 'https://tiktok.com/@qdsystems')}
+        {soc('QD Events', 'qdevents', 'https://instagram.com/qdevents', 'https://tiktok.com/@qdevents')}
       </div>
     </div>
     <div class="foot-bottom">
@@ -140,6 +155,9 @@ for slug in ['website-development', 'ai-automation', 'business-dashboards', 'res
     service_page(ROOT / slug / 'index.html', slug)
 for name in ['privacy', 'terms']:
     legal_page(ROOT / f'{name}.html', '/' + name)
+home = ROOT / 'index.html'
+h = home.read_text()
+home.write_text(re.sub(r'<footer class="site-foot">.*?</footer>', footer(None), h, count=1, flags=re.S))
 
 # 404 and contact: theme only (contact keeps its own React header for now)
 for name in ['404.html', 'contact.html']:
