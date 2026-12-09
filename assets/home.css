@@ -732,3 +732,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 @media(max-width:920px){.site-foot{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}}
 .site-foot .foot-contact a[href^="mailto"]{direction:inherit}
 [dir="rtl"] .site-foot .foot-soc-n small{text-align:right}
+
+/* Pre-launch QA: 12px minimum text */
+.wshot .bar span{font-size:12px}
+@media(max-width:600px){.cv .live,.cv .who{font-size:11.5px}}

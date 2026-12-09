@@ -243,3 +243,22 @@ html[lang="ar"] :is(.wd-hero,.ai-hero,.bd-hero,.nf-hero,.ev-hero) h1{letter-spac
 @media(max-width:920px){.site-foot{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}}
 .site-foot .foot-contact a[href^="mailto"]{direction:inherit}
 [dir="rtl"] .site-foot .foot-soc-n small{text-align:right}
+
+/* Pre-launch QA */
+.qd-brand,.legal-page .brand{min-height:44px}
+.bd-note{font-size:12px!important}
+.ev-pc-tag{font-size:12px!important}
+@media(max-width:360px){
+  .qd-brand{gap:7px!important}
+  .qd-brand img{width:30px!important;height:30px!important}
+  .qd-brand b{font-size:11.5px!important;letter-spacing:.12em!important}
+  .qd-nav-actions{gap:6px!important}
+}
+@media(min-width:768px) and (max-width:1199px){
+  .bd-scene-wrap,[dir="rtl"] .bd-scene-wrap{margin:0!important}
+  .bd-scene{max-width:92%!important}
+}
+/* Phones held sideways: keep service headlines readable on short screens */
+@media (orientation:landscape) and (max-height:520px){
+  body[data-service-page] h1{font-size:clamp(2.1rem,5.4vw,3rem)!important;max-width:22ch!important;line-height:1.04!important}
+}

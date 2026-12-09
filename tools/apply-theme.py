@@ -7,7 +7,7 @@ Safe to run more than once. Run after editing the footer or nav on index.html:
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME = '<link rel="stylesheet" href="/assets/brand.css?v=11">'
+THEME = '<link rel="stylesheet" href="/assets/brand.css?v=13">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),
@@ -80,7 +80,7 @@ def set_theme_link(s):
 
 
 def bump_chat(s):
-    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=2"', s)
+    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=3"', s)
     return re.sub(r'/chatbot/chatbot\.js(\?v=\d+)?"', '/chatbot/chatbot.js?v=2"', s)
 
 

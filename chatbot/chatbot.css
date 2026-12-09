@@ -687,3 +687,7 @@
 
 /* Tap targets: at least 40px on small header/close buttons */
 .qd-chat-nudge-x { width: 40px; }
+
+/* Pre-launch QA: 44px tap targets and 12px minimum text */
+.qd-chat-new, .qd-chat-close { width: 44px; height: 44px; box-sizing: border-box; }
+.qd-chat-status, .qd-chat-footer, .qd-chat-nudge-name { font-size: 12px; }
