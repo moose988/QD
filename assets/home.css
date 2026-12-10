@@ -775,3 +775,21 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
   .hero h1{font-size:clamp(2.3rem,5.4vw,3rem)}
   .hero-cta .btn{flex:0 0 auto}
 }
+
+/* Fluid desktop width, like the live site: 1320px on a 1440 laptop, up to 1640px on large monitors */
+:root{--page-g:clamp(20px,4.2vw,140px);--page-w:min(calc(100% - 2 * var(--page-g)),1640px)}
+@media(min-width:941px){
+  .wrap{width:var(--page-w)}
+  .hero-grid{gap:clamp(40px,4vw,96px)}
+  .hero h1{font-size:clamp(3.2rem,3.1vw + 1rem,4.6rem);max-width:20ch}
+  .hero-sub{max-width:56ch;font-size:clamp(1.05rem,.5vw + .8rem,1.3rem)}
+  .stage.knot{max-width:min(700px,100%)}
+  .h2{font-size:clamp(2.2rem,2.2vw + .9rem,3.6rem)}
+  .sec-head{max-width:min(820px,100%)}
+  .lead{font-size:clamp(1.02rem,.35vw + .85rem,1.22rem)}
+  .svc-text h3{font-size:clamp(1.5rem,1.2vw + .8rem,2.2rem)}
+  .cta-box h2{font-size:clamp(2.1rem,2.2vw + .9rem,3.6rem)}
+}
+@media(min-width:941px){.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.hero h1{max-width:21ch}}
+
+h1,h2,.h2{text-wrap:balance}

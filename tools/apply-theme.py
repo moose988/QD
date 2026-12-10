@@ -7,7 +7,7 @@ Safe to run more than once. Run after editing the footer or nav on index.html:
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME = '<link rel="stylesheet" href="/assets/brand.css?v=14">'
+THEME = '<link rel="stylesheet" href="/assets/brand.css?v=17">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),

@@ -267,3 +267,13 @@ html[lang="ar"] :is(.wd-hero,.ai-hero,.bd-hero,.nf-hero,.ev-hero) h1{letter-spac
 :root{--metal:linear-gradient(135deg,#ffffff 0%,#ececed 28%,#a9a9b0 58%,#f0f0f3 100%);--metal-sh:0 10px 30px -10px rgba(255,255,255,.28),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(0,0,0,.12)}
 :is(.qd-nav-cta,.nav-cta,.button:not(.secondary),.ev-btn:not(.ev-btn--ghost),.qd-close-btn,[data-page="404"] .home){background:var(--metal)!important;background-size:160% 160%!important;color:#0a0a0b!important;box-shadow:var(--metal-sh)!important;transition:background-position .6s var(--ease,ease),transform .2s,box-shadow .3s!important}
 :is(.qd-nav-cta,.nav-cta,.button:not(.secondary),.ev-btn:not(.ev-btn--ghost),.qd-close-btn,[data-page="404"] .home):hover{background-position:100% 100%!important}
+
+/* Fluid desktop width, like the live site: 1320px on a 1440 laptop, up to 1640px on large monitors */
+:root{--page-g:clamp(20px,4.2vw,140px);--page-w:min(calc(100% - 2 * var(--page-g)),1640px)}
+@media(min-width:941px){
+  body .wrap,.legal-page .site-foot .wrap{width:var(--page-w)!important;max-width:none!important;padding-inline:0!important;margin-inline:auto!important}
+  [data-page="404"] .site-header{width:var(--page-w)!important}
+}
+
+h1,h2,.h2{text-wrap:balance}
+@media(min-width:941px){.ev-hero h1{font-size:clamp(2.9rem,2.3vw + 1.2rem,4.2rem)!important;max-width:22ch!important}}
