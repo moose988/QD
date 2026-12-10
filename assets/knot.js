@@ -8,7 +8,7 @@
   var canvas = stage.querySelector('canvas');
   if (!canvas) return;
   var capture = /[?&]knotstill\b/.test(location.search);
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = window.matchMedia && false;
   var opts = { antialias: true, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: capture, powerPreference: 'high-performance' };
   var gl = canvas.getContext('webgl', opts) || canvas.getContext('experimental-webgl', opts);
   if (!gl) return;

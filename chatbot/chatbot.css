@@ -634,10 +634,7 @@
   .qd-chat-root[data-dir="rtl"] .qd-chat-nudge { right: auto; left: 16px; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .qd-chat-launcher-pulse { animation: none; }
-  .qd-chat-nudge { transition: opacity 120ms ease; transform: none; }
-}
+
 
 
 /* ─── Action cards (button under a reply) ──────────────────────────────── */
@@ -683,7 +680,7 @@
 /* gentle nod when the assistant offers help */
 @keyframes qdNod{0%,100%{transform:translateY(0) rotate(0)}15%{transform:translateY(-7px) rotate(-6deg)}30%{transform:translateY(0) rotate(5deg)}45%{transform:translateY(-5px) rotate(-4deg)}60%{transform:translateY(0) rotate(3deg)}75%{transform:translateY(-2px) rotate(0)}}
 .qd-chat-launcher.qd-nod{animation:qdNod 1.3s ease-in-out 2}
-@media (prefers-reduced-motion:reduce){.qd-chat-launcher.qd-nod{animation:none}}
+
 
 /* Tap targets: at least 40px on small header/close buttons */
 .qd-chat-nudge-x { width: 40px; }
@@ -694,3 +691,6 @@
 
 /* Hide the chat bubble and nudge while a booking or other modal is open, so it never covers modal buttons */
 body:has(.modal-overlay.open) .qd-chat-root{opacity:0!important;pointer-events:none!important;transition:opacity .2s}
+
+/* Keep the chat bubble clear of a service page intro and its Skip button */
+html.qd-intro .qd-chat-root{opacity:0!important;pointer-events:none!important}

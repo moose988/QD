@@ -8,7 +8,7 @@
   host.innerHTML = '<div class="au"></div><div class="gl g1"></div><div class="gl g2"></div><div class="gl g3"></div><div class="gr"></div>';
   document.body.prepend(host);
 
-  var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var reduce = false;
   var conn = navigator.connection || {};
   if (reduce || conn.saveData) return;
 

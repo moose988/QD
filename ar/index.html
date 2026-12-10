@@ -119,9 +119,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Online booking, ordering & restaurant NFC",
-       "url": "https://www.qdsystems.ae/restaurant-nfc",
-       "description": "Online booking, ordering and NFC tags that let customers act with a single tap.",
+       "name": "Event management & digital invitations",
+       "url": "https://www.qdsystems.ae/event-management",
+       "description": "Digital invitations with guest replies, seating and arrivals in one place.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -151,9 +151,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Business dashboards & systems",
-       "url": "https://www.qdsystems.ae/business-dashboards",
-       "description": "Orders, bookings and sales in one clear dashboard, built around your workflow.",
+       "name": "Restaurant NFC, digital menus & ordering",
+       "url": "https://www.qdsystems.ae/restaurant-nfc",
+       "description": "NFC tags and digital menus that let restaurant guests view the menu, order or leave a review with a single tap.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -167,9 +167,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Event management & digital invitations",
-       "url": "https://www.qdsystems.ae/event-management",
-       "description": "Digital invitations with guest replies, seating and arrivals in one place.",
+       "name": "Business dashboards & systems",
+       "url": "https://www.qdsystems.ae/business-dashboards",
+       "description": "Orders, bookings and sales in one clear dashboard, built around your workflow.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -270,8 +270,8 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link as="image" href="/assets/knot-still.webp" rel="preload" type="image/webp"/>
-<link href="/assets/home.css?v=15" rel="stylesheet"/>
-<link href="/chatbot/chatbot.css?v=5" rel="stylesheet"/>
+<link href="/assets/home.css?v=17" rel="stylesheet"/>
+<link href="/chatbot/chatbot.css?v=7" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -354,11 +354,10 @@
 <div class="svc-wrap rv" id="svcWrap">
 <div aria-labelledby="build-h" class="svc-tabs" role="tablist">
 <button aria-controls="p-web" aria-selected="true" class="svc-tab" id="t-web" role="tab" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="16" rx="2.5" width="18" x="3" y="4"></rect><path d="M3 9h18"></path><circle cx="6.5" cy="6.5" fill="currentColor" r=".6"></circle><circle cx="9" cy="6.5" fill="currentColor" r=".6"></circle></svg></span><b data-i18n="home.svc.web.k">المواقع الإلكترونية</b><small data-i18n="home.svc.web.h">حضور يُرى ويُوثق به</small><span class="prog"><i></i></span></button>
-<button aria-controls="p-book" aria-selected="false" class="svc-tab" id="t-book" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="15" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 14.5l2 2 4-4"></path></svg></span><b data-i18n="hm.svc.book.k">الحجز الإلكتروني</b><small data-i18n="hm.svc.book.h">استقبل الحجوزات وأنت نائم</small><span class="prog"><i></i></span></button>
+<button aria-controls="p-ev" aria-selected="false" class="svc-tab" id="t-ev" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg></span><b data-i18n="home.svc.events.k">الفعاليات</b><small data-i18n="home.svc.events.h">نظّم فعالياتك</small><span class="prog"><i></i></span></button>
 <button aria-controls="p-ai" aria-selected="false" class="svc-tab" id="t-ai" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A1.5 1.5 0 0 1 4 14.5z"></path><path d="M8.5 10h.01M12 10h.01M15.5 10h.01" stroke-width="2.4"></path></svg></span><b data-i18n="home.svc.ai.k">المحادثة الذكية والأتمتة</b><small data-i18n="home.svc.ai.h">ردّ على عملائك على مدار الساعة</small><span class="prog"><i></i></span></button>
 <button aria-controls="p-nfc" aria-selected="false" class="svc-tab" id="t-nfc" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M8.5 8.5a5 5 0 0 1 0 7"></path><path d="M12 6a8.5 8.5 0 0 1 0 12"></path><path d="M15.5 3.5a12 12 0 0 1 0 17"></path><circle cx="5" cy="12" fill="currentColor" r="1.3"></circle></svg></span><b data-i18n="hm.svc.nfc.k">بطاقات وملصقات NFC</b><small data-i18n="hm.svc.nfc.h">لمسة واحدة توصلهم إليك</small><span class="prog"><i></i></span></button>
 <button aria-controls="p-dash" aria-selected="false" class="svc-tab" id="t-dash" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 20h16"></path><path d="M7 16v-4M12 16V8M17 16v-6"></path><path d="M5 9l5-4 4 3 5-4"></path></svg></span><b data-i18n="home.svc.dash.k">لوحات التحكم</b><small data-i18n="home.svc.dash.h">تابع عملك وأدِره بوضوح</small><span class="prog"><i></i></span></button>
-<button aria-controls="p-ev" aria-selected="false" class="svc-tab" id="t-ev" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg></span><b data-i18n="home.svc.events.k">الفعاليات</b><small data-i18n="home.svc.events.h">نظّم فعالياتك</small><span class="prog"><i></i></span></button>
 </div>
 <div class="svc-panels">
 <article aria-labelledby="t-web" class="svc-panel" id="p-web" role="tabpanel">
@@ -388,24 +387,18 @@
 <a class="svc-link" href="/website-development"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.web.sr"> عن تطوير المواقع الإلكترونية</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
-<article aria-labelledby="t-book" class="svc-panel" hidden="" id="p-book" role="tabpanel">
+<article aria-labelledby="t-ev" class="svc-panel" hidden="" id="p-ev" role="tabpanel">
 <div aria-hidden="true" class="mock-area">
-<div class="mock mk-book">
-<div class="card cal">
-<div class="cal-h"><span data-i18n="hm.mk.time">اختر الوقت</span><small>Dec</small></div>
-<div class="days"><span class="day"><small>M</small>8</span><span class="day"><small>T</small>9</span><span class="day"><small>W</small>10</span><span class="day pick"><small>T</small>11</span><span class="day"><small>F</small>12</span><span class="day"><small>S</small>13</span><span class="day"><small>S</small>14</span></div>
-<div class="times"><span class="time off">6:00</span><span class="time">7:00</span><span class="time pick">8:30</span><span class="time">9:00</span><span class="time off">10:00</span></div>
-<div class="confirm" data-i18n="hm.mk.confirm">تأكيد</div>
-</div>
-<div class="done"><i><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></i><span><b data-i18n="hm.ph.book.t">تم تأكيد الحجز</b><small data-i18n="hm.ph.book.d">طاولة لأربعة، الليلة 8:30 مساءً</small></span></div>
-<span class="cursor"></span>
+<div class="mock mk-ev">
+<div class="invite"><small data-i18n="hm.mk.invite">أنتم مدعوون</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span data-i18n="hm.mk.attend">سأحضر</span></span></div>
+<div class="card counter"><div class="gauge"><svg viewbox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"></circle><circle class="fg" cx="50" cy="50" r="42"></circle></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">ضيوف أكّدوا الحضور</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
 </div>
 </div>
 <div class="svc-text">
-<span class="svc-name"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="15" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 14.5l2 2 4-4"></path></svg></span><span data-i18n="hm.svc.book.k">الحجز الإلكتروني</span></span>
-<h3 data-i18n="hm.svc.book.h">استقبل الحجوزات وأنت نائم</h3>
-<p data-i18n="hm.svc.book.p">يختار العميل الموعد، ويدفع إن لزم، ويستلم التأكيد فوراً. دون اتصالات متكررة.</p>
-<a class="svc-link" href="/restaurant-nfc"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.book.sr"> عن أنظمة الحجز وحلول NFC للمطاعم</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<span class="svc-name"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg></span><span data-i18n="home.svc.events.k">الفعاليات</span></span>
+<h3 data-i18n="home.svc.events.h">نظّم فعالياتك</h3>
+<p data-i18n="home.svc.events.p">دعوات رقمية مع ردود الضيوف وتوزيع المقاعد وتنظيم الوصول، في مكان واحد.</p>
+<a class="svc-link" href="/event-management"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.events.sr"> عن إدارة الفعاليات</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
 <article aria-labelledby="t-ai" class="svc-panel" hidden="" id="p-ai" role="tabpanel">
@@ -463,21 +456,30 @@
 <a class="svc-link" href="/business-dashboards"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.dash.sr"> عن لوحات تحكم الأعمال</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
-<article aria-labelledby="t-ev" class="svc-panel" hidden="" id="p-ev" role="tabpanel">
+</div>
+<!-- Online booking: hidden for now (no dedicated page yet). Move back into the tabs and panels above to show it again. -->
+<template id="svc-hidden-book"><button aria-controls="p-book" aria-selected="false" class="svc-tab" id="t-book" role="tab" tabindex="-1" type="button"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="15" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 14.5l2 2 4-4"></path></svg></span><b data-i18n="hm.svc.book.k">الحجز الإلكتروني</b><small data-i18n="hm.svc.book.h">استقبل الحجوزات وأنت نائم</small><span class="prog"><i></i></span></button>
+<article aria-labelledby="t-book" class="svc-panel" hidden="" id="p-book" role="tabpanel">
 <div aria-hidden="true" class="mock-area">
-<div class="mock mk-ev">
-<div class="invite"><small data-i18n="hm.mk.invite">أنتم مدعوون</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span data-i18n="hm.mk.attend">سأحضر</span></span></div>
-<div class="card counter"><div class="gauge"><svg viewbox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"></circle><circle class="fg" cx="50" cy="50" r="42"></circle></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">ضيوف أكّدوا الحضور</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
+<div class="mock mk-book">
+<div class="card cal">
+<div class="cal-h"><span data-i18n="hm.mk.time">اختر الوقت</span><small>Dec</small></div>
+<div class="days"><span class="day"><small>M</small>8</span><span class="day"><small>T</small>9</span><span class="day"><small>W</small>10</span><span class="day pick"><small>T</small>11</span><span class="day"><small>F</small>12</span><span class="day"><small>S</small>13</span><span class="day"><small>S</small>14</span></div>
+<div class="times"><span class="time off">6:00</span><span class="time">7:00</span><span class="time pick">8:30</span><span class="time">9:00</span><span class="time off">10:00</span></div>
+<div class="confirm" data-i18n="hm.mk.confirm">تأكيد</div>
+</div>
+<div class="done"><i><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></i><span><b data-i18n="hm.ph.book.t">تم تأكيد الحجز</b><small data-i18n="hm.ph.book.d">طاولة لأربعة، الليلة 8:30 مساءً</small></span></div>
+<span class="cursor"></span>
 </div>
 </div>
 <div class="svc-text">
-<span class="svc-name"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg></span><span data-i18n="home.svc.events.k">الفعاليات</span></span>
-<h3 data-i18n="home.svc.events.h">نظّم فعالياتك</h3>
-<p data-i18n="home.svc.events.p">دعوات رقمية مع ردود الضيوف وتوزيع المقاعد وتنظيم الوصول، في مكان واحد.</p>
-<a class="svc-link" href="/event-management"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.events.sr"> عن إدارة الفعاليات</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<span class="svc-name"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="15" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 14.5l2 2 4-4"></path></svg></span><span data-i18n="hm.svc.book.k">الحجز الإلكتروني</span></span>
+<h3 data-i18n="hm.svc.book.h">استقبل الحجوزات وأنت نائم</h3>
+<p data-i18n="hm.svc.book.p">يختار العميل الموعد، ويدفع إن لزم، ويستلم التأكيد فوراً. دون اتصالات متكررة.</p>
+<a class="svc-link" href="/restaurant-nfc"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.book.sr"> عن أنظمة الحجز وحلول NFC للمطاعم</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
-</div>
+</template>
 </div>
 </div>
 </section>
@@ -580,10 +582,10 @@
 <nav aria-label="Services" class="foot-col">
 <h4 data-i18n="nav.build">ماذا نبني</h4>
 <a data-i18n="build.more.web" href="/website-development">تطوير المواقع</a>
-<a data-i18n="build.more.ai" href="/ai-automation">المحادثة الذكية والأتمتة</a>
-<a data-i18n="build.more.systems" href="/business-dashboards">لوحات التحكم والأنظمة</a>
-<a data-i18n="build.more.nfc" href="/restaurant-nfc">NFC للمطاعم</a>
 <a data-i18n="hm.foot.events" href="/event-management">إدارة الفعاليات</a>
+<a data-i18n="build.more.ai" href="/ai-automation">المحادثة الذكية والأتمتة</a>
+<a data-i18n="build.more.nfc" href="/restaurant-nfc">NFC للمطاعم</a>
+<a data-i18n="build.more.systems" href="/business-dashboards">لوحات التحكم والأنظمة</a>
 </nav>
 <div class="foot-col foot-contact">
 <h4 data-i18n="nav.contact">تواصل</h4>
@@ -653,8 +655,8 @@
 })();
 </script>
 <script src="/i18n.js?v=6"></script>
-<script defer="" src="/assets/knot.js?v=3"></script>
-<script defer="" src="/assets/home.js?v=1"></script>
+<script defer="" src="/assets/knot.js?v=4"></script>
+<script defer="" src="/assets/home.js?v=3"></script>
 <script defer="" src="/chatbot/chatbot.js?v=2"></script>
 </body>
 </html>

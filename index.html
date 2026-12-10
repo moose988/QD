@@ -25,7 +25,8 @@
 <meta name="twitter:title" content="Make your business feel premium. Digitally. | QD Systems">
 <meta name="twitter:description" content="One team for everything digital in Dubai and the UAE: website, AI chatbot, booking, NFC and dashboards. Digitalize your business with QD Systems.">
 <meta name="twitter:image" content="https://www.qdsystems.ae/assets/og-card.jpg?v=2">
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -118,9 +119,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Online booking, ordering & restaurant NFC",
-       "url": "https://www.qdsystems.ae/restaurant-nfc",
-       "description": "Online booking, ordering and NFC tags that let customers act with a single tap.",
+       "name": "Event management & digital invitations",
+       "url": "https://www.qdsystems.ae/event-management",
+       "description": "Digital invitations with guest replies, seating and arrivals in one place.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -150,9 +151,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Business dashboards & systems",
-       "url": "https://www.qdsystems.ae/business-dashboards",
-       "description": "Orders, bookings and sales in one clear dashboard, built around your workflow.",
+       "name": "Restaurant NFC, digital menus & ordering",
+       "url": "https://www.qdsystems.ae/restaurant-nfc",
+       "description": "NFC tags and digital menus that let restaurant guests view the menu, order or leave a review with a single tap.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -166,9 +167,9 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Event management & digital invitations",
-       "url": "https://www.qdsystems.ae/event-management",
-       "description": "Digital invitations with guest replies, seating and arrivals in one place.",
+       "name": "Business dashboards & systems",
+       "url": "https://www.qdsystems.ae/business-dashboards",
+       "description": "Orders, bookings and sales in one clear dashboard, built around your workflow.",
        "areaServed": {
         "@type": "Country",
         "name": "United Arab Emirates"
@@ -256,7 +257,8 @@
    ]
   }
  ]
-}</script>
+}
+</script>
 <script>
 /* Early language detect: runs before paint so RTL and lang are right from the first frame */
 (function(){try{var supported=['en','ar','zh','ru'];var l=localStorage.getItem('qd_lang');if(!l){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('ar')===0?'ar':n.indexOf('zh')===0?'zh':n.indexOf('ru')===0?'ru':'en';}if(supported.indexOf(l)<0)l='en';var d=document.documentElement;if(l==='ar'&&d.hasAttribute('data-ar-home')&&!d.hasAttribute('data-force-lang')){location.replace('/ar'+location.hash);return;}d.lang=l;d.setAttribute('dir',l==='ar'?'rtl':'ltr');window.QD_LANG=l;}catch(e){}document.documentElement.classList.add('js');})();
@@ -268,8 +270,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/assets/knot-still.webp" type="image/webp">
-<link rel="stylesheet" href="assets/home.css?v=15">
-<link rel="stylesheet" href="/chatbot/chatbot.css?v=5">
+<link rel="stylesheet" href="assets/home.css?v=17">
+<link rel="stylesheet" href="/chatbot/chatbot.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -358,11 +360,10 @@
     <div class="svc-wrap rv" id="svcWrap">
       <div class="svc-tabs" role="tablist" aria-labelledby="build-h">
         <button type="button" class="svc-tab" role="tab" id="t-web" aria-controls="p-web" aria-selected="true"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r=".6" fill="currentColor"/><circle cx="9" cy="6.5" r=".6" fill="currentColor"/></svg></span><b data-i18n="home.svc.web.k">Website</b><small data-i18n="home.svc.web.h">Get found and trusted</small><span class="prog"><i></i></span></button>
-        <button type="button" class="svc-tab" role="tab" id="t-book" aria-controls="p-book" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span><b data-i18n="hm.svc.book.k">Online booking</b><small data-i18n="hm.svc.book.h">Take bookings while you sleep</small><span class="prog"><i></i></span></button>
+        <button type="button" class="svc-tab" role="tab" id="t-ev" aria-controls="p-ev" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></span><b data-i18n="home.svc.events.k">Events</b><small data-i18n="home.svc.events.h">Host events</small><span class="prog"><i></i></span></button>
         <button type="button" class="svc-tab" role="tab" id="t-ai" aria-controls="p-ai" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 10h.01M12 10h.01M15.5 10h.01" stroke-width="2.4"/></svg></span><b data-i18n="home.svc.ai.k">AI chat &amp; automation</b><small data-i18n="home.svc.ai.h">Answer customers 24/7</small><span class="prog"><i></i></span></button>
         <button type="button" class="svc-tab" role="tab" id="t-nfc" aria-controls="p-nfc" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5a5 5 0 0 1 0 7"/><path d="M12 6a8.5 8.5 0 0 1 0 12"/><path d="M15.5 3.5a12 12 0 0 1 0 17"/><circle cx="5" cy="12" r="1.3" fill="currentColor"/></svg></span><b data-i18n="hm.svc.nfc.k">NFC tags and cards</b><small data-i18n="hm.svc.nfc.h">One tap brings them to you</small><span class="prog"><i></i></span></button>
         <button type="button" class="svc-tab" role="tab" id="t-dash" aria-controls="p-dash" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16v-4M12 16V8M17 16v-6"/><path d="M5 9l5-4 4 3 5-4"/></svg></span><b data-i18n="home.svc.dash.k">Dashboards</b><small data-i18n="home.svc.dash.h">See and run your business</small><span class="prog"><i></i></span></button>
-        <button type="button" class="svc-tab" role="tab" id="t-ev" aria-controls="p-ev" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></span><b data-i18n="home.svc.events.k">Events</b><small data-i18n="home.svc.events.h">Host events</small><span class="prog"><i></i></span></button>
       </div>
 
       <div class="svc-panels">
@@ -393,28 +394,20 @@
             <a class="svc-link" href="/website-development"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.web.sr">about website development</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-
-        <article class="svc-panel" role="tabpanel" id="p-book" aria-labelledby="t-book" hidden>
+        <article class="svc-panel" role="tabpanel" id="p-ev" aria-labelledby="t-ev" hidden>
           <div class="mock-area" aria-hidden="true">
-            <div class="mock mk-book">
-              <div class="card cal">
-                <div class="cal-h"><span data-i18n="hm.mk.time">Choose a time</span><small>Dec</small></div>
-                <div class="days"><span class="day"><small>M</small>8</span><span class="day"><small>T</small>9</span><span class="day"><small>W</small>10</span><span class="day pick"><small>T</small>11</span><span class="day"><small>F</small>12</span><span class="day"><small>S</small>13</span><span class="day"><small>S</small>14</span></div>
-                <div class="times"><span class="time off">6:00</span><span class="time">7:00</span><span class="time pick">8:30</span><span class="time">9:00</span><span class="time off">10:00</span></div>
-                <div class="confirm" data-i18n="hm.mk.confirm">Confirm</div>
-              </div>
-              <div class="done"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span><b data-i18n="hm.ph.book.t">Booking confirmed</b><small data-i18n="hm.ph.book.d">Table for 4, tonight at 8:30 pm</small></span></div>
-              <span class="cursor"></span>
+            <div class="mock mk-ev">
+              <div class="invite"><small data-i18n="hm.mk.invite">You are invited</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hm.mk.attend">Attending</span></span></div>
+              <div class="card counter"><div class="gauge"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42"/></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">Guests attending</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
             </div>
           </div>
           <div class="svc-text">
-            <span class="svc-name"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span><span data-i18n="hm.svc.book.k">Online booking</span></span>
-            <h3 data-i18n="hm.svc.book.h">Take bookings while you sleep</h3>
-            <p data-i18n="hm.svc.book.p">Customers pick a time, pay if needed and get a confirmation straight away. No back-and-forth calls.</p>
-            <a class="svc-link" href="/restaurant-nfc"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.book.sr">about booking and restaurant NFC</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <span class="svc-name"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></span><span data-i18n="home.svc.events.k">Events</span></span>
+            <h3 data-i18n="home.svc.events.h">Host events</h3>
+            <p data-i18n="home.svc.events.p">Digital invitations with guest replies, seating and arrivals, handled in one place.</p>
+            <a class="svc-link" href="/event-management"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.events.sr">about event management</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-
         <article class="svc-panel" role="tabpanel" id="p-ai" aria-labelledby="t-ai" hidden>
           <div class="mock-area" aria-hidden="true">
             <div class="mock mk-ai">
@@ -437,7 +430,6 @@
             <a class="svc-link" href="/ai-automation"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.ai.sr">about AI chatbots and automation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-
         <article class="svc-panel" role="tabpanel" id="p-nfc" aria-labelledby="t-nfc" hidden>
           <div class="mock-area" aria-hidden="true">
             <div class="mock mk-nfc">
@@ -453,7 +445,6 @@
             <a class="svc-link" href="/restaurant-nfc"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.book.sr">about booking and restaurant NFC</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-
         <article class="svc-panel" role="tabpanel" id="p-dash" aria-labelledby="t-dash" hidden>
           <div class="mock-area" aria-hidden="true">
             <div class="mock mk-dash">
@@ -472,22 +463,30 @@
             <a class="svc-link" href="/business-dashboards"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.dash.sr">about business dashboards</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-
-        <article class="svc-panel" role="tabpanel" id="p-ev" aria-labelledby="t-ev" hidden>
+      </div>
+        <!-- Online booking: hidden for now (no dedicated page yet). Move back into the tabs and panels above to show it again. -->
+        <template id="svc-hidden-book"><button type="button" class="svc-tab" role="tab" id="t-book" aria-controls="p-book" aria-selected="false" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span><b data-i18n="hm.svc.book.k">Online booking</b><small data-i18n="hm.svc.book.h">Take bookings while you sleep</small><span class="prog"><i></i></span></button>
+        <article class="svc-panel" role="tabpanel" id="p-book" aria-labelledby="t-book" hidden>
           <div class="mock-area" aria-hidden="true">
-            <div class="mock mk-ev">
-              <div class="invite"><small data-i18n="hm.mk.invite">You are invited</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hm.mk.attend">Attending</span></span></div>
-              <div class="card counter"><div class="gauge"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42"/></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">Guests attending</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
+            <div class="mock mk-book">
+              <div class="card cal">
+                <div class="cal-h"><span data-i18n="hm.mk.time">Choose a time</span><small>Dec</small></div>
+                <div class="days"><span class="day"><small>M</small>8</span><span class="day"><small>T</small>9</span><span class="day"><small>W</small>10</span><span class="day pick"><small>T</small>11</span><span class="day"><small>F</small>12</span><span class="day"><small>S</small>13</span><span class="day"><small>S</small>14</span></div>
+                <div class="times"><span class="time off">6:00</span><span class="time">7:00</span><span class="time pick">8:30</span><span class="time">9:00</span><span class="time off">10:00</span></div>
+                <div class="confirm" data-i18n="hm.mk.confirm">Confirm</div>
+              </div>
+              <div class="done"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span><b data-i18n="hm.ph.book.t">Booking confirmed</b><small data-i18n="hm.ph.book.d">Table for 4, tonight at 8:30 pm</small></span></div>
+              <span class="cursor"></span>
             </div>
           </div>
           <div class="svc-text">
-            <span class="svc-name"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></span><span data-i18n="home.svc.events.k">Events</span></span>
-            <h3 data-i18n="home.svc.events.h">Host events</h3>
-            <p data-i18n="home.svc.events.p">Digital invitations with guest replies, seating and arrivals, handled in one place.</p>
-            <a class="svc-link" href="/event-management"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.events.sr">about event management</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <span class="svc-name"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span><span data-i18n="hm.svc.book.k">Online booking</span></span>
+            <h3 data-i18n="hm.svc.book.h">Take bookings while you sleep</h3>
+            <p data-i18n="hm.svc.book.p">Customers pick a time, pay if needed and get a confirmation straight away. No back-and-forth calls.</p>
+            <a class="svc-link" href="/restaurant-nfc"><span data-i18n="home.svc.more">Learn more</span><span class="sr-only" data-i18n="home.svc.book.sr">about booking and restaurant NFC</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
-      </div>
+        </template>
     </div>
   </div>
 </section>
@@ -596,10 +595,10 @@
       <nav class="foot-col" aria-label="Services">
         <h4 data-i18n="nav.build">What we build</h4>
         <a href="/website-development" data-i18n="build.more.web">Website development</a>
-        <a href="/ai-automation" data-i18n="build.more.ai">AI chat &amp; automation</a>
-        <a href="/business-dashboards" data-i18n="build.more.systems">Dashboards &amp; systems</a>
-        <a href="/restaurant-nfc" data-i18n="build.more.nfc">Restaurant NFC</a>
         <a href="/event-management" data-i18n="hm.foot.events">Event management</a>
+        <a href="/ai-automation" data-i18n="build.more.ai">AI chat &amp; automation</a>
+        <a href="/restaurant-nfc" data-i18n="build.more.nfc">Restaurant NFC</a>
+        <a href="/business-dashboards" data-i18n="build.more.systems">Dashboards &amp; systems</a>
       </nav>
       <div class="foot-col foot-contact">
         <h4 data-i18n="nav.contact">Contact</h4>
@@ -672,8 +671,8 @@
 })();
 </script>
 <script src="i18n.js?v=6"></script>
-<script src="assets/knot.js?v=3" defer></script>
-<script src="assets/home.js?v=1" defer></script>
+<script src="assets/knot.js?v=4" defer></script>
+<script src="assets/home.js?v=3" defer></script>
 <script src="/chatbot/chatbot.js?v=2" defer></script>
 </body>
 </html>

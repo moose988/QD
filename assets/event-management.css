@@ -331,6 +331,4 @@ html[lang="ru"] body[data-service-page="events"] .event-main h3 { font-family: I
   body[data-service-page="events"] .event-hero__actions .event-button--primary { flex: 1 1 auto; }
   body[data-service-page="events"] .event-hero__actions .event-button--text { flex: 0 1 auto; }
 }
-@media (prefers-reduced-motion: reduce) {
-  body[data-service-page="events"] *, body[data-service-page="events"] *::before, body[data-service-page="events"] *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
-}
+

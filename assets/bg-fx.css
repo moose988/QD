@@ -16,4 +16,4 @@
 .qd-bgfx canvas{position:absolute;inset:0;width:100%;height:100%}
 .qd-bgfx video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.8s ease}
 .qd-bgfx video.on{opacity:.55}
-@media(prefers-reduced-motion:reduce){.qd-bgfx .au,.qd-bgfx .gl,.qd-bgfx .gr{animation:none}.qd-bgfx canvas,.qd-bgfx video{display:none}}
+
