@@ -33,7 +33,7 @@
     'nav.contact':    { en: 'Contact', ar: 'تواصل', zh: '联系我们', ru: 'Контакты' },
     'nav.navigate':   { en: 'Navigate', ar: 'التنقل', zh: '导航', ru: 'Меню' },
 
-    'cta.book':       { en: 'Book a Free Call →', ar: 'احجز مكالمة مجانية ←', zh: '预约免费通话 →', ru: 'Бесплатный звонок →' },
+    'cta.book':       { en: 'Book a free call', ar: 'احجز مكالمة مجانية', zh: '预约免费通话', ru: 'Бесплатный звонок' },
     'cta.demo':       { en: 'Try the live demo', ar: 'جرّب النموذج المباشر', zh: '体验在线演示', ru: 'Попробовать демо' },
     'cta.services':   { en: 'Explore our services', ar: 'اكتشف خدماتنا', zh: '了解我们的服务', ru: 'Наши услуги' },
 
@@ -281,9 +281,6 @@
                         zh: '免费 · 无义务 · 一小时内回复',
                         ru: 'Бесплатно · без обязательств · ответим в течение часа' },
     'contact.wa':     { en: 'Prefer WhatsApp? Message us →', ar: 'هل تُفضّل واتساب؟ راسلنا ←', zh: '更喜欢 WhatsApp？给我们发消息 →', ru: 'Предпочитаете WhatsApp? Напишите →' },
-    'contact.g1':     { en: 'Timeline agreed in writing', ar: 'جدول زمني متفق عليه كتابياً', zh: '时间表书面约定', ru: 'Сроки зафиксированы письменно' },
-    'contact.g2':     { en: 'Pay the final invoice only when you\'re happy', ar: 'ادفع الفاتورة النهائية فقط عند رضاك', zh: '满意后才付尾款', ru: 'Платите финальный счёт, только когда довольны' },
-    'contact.g3':     { en: '100% custom — no templates', ar: 'مخصص ١٠٠٪ — بلا قوالب جاهزة', zh: '100% 定制——无模板', ru: '100% кастом — без шаблонов' },
     'contact.eyebrow':{ en: 'QD SYSTEMS · START A BUILD', ar: 'كيودي سيستمز · ابدأ مشروعك', zh: 'QD SYSTEMS · 开始构建', ru: 'QD SYSTEMS · НАЧАТЬ ПРОЕКТ' },
     'contact.whn':    { en: 'What happens next', ar: 'ماذا يحدث بعد ذلك', zh: '接下来的流程', ru: 'Что происходит дальше' },
     'contact.ts1':    { en: 'Book a free call', ar: 'احجز مكالمة مجانية', zh: '预约免费电话', ru: 'Записаться на звонок' },
@@ -394,7 +391,19 @@
     "home.proof.chat.p": { en: "Ask it anything about QD. It answers in your language, day or night.", ar: "اسأله ما شئت عن QD، فيجيبك بلغتك ليلاً ونهاراً.", zh: "关于 QD 的任何问题都可以问它。它会用您的语言回答，昼夜不停。", ru: "Спросите его о QD что угодно. Он ответит на вашем языке — днём и ночью." },
     "home.proof.chat.cta": { en: "Open the chat", ar: "افتح المحادثة", zh: "打开聊天", ru: "Открыть чат" },
     "home.proof.book.h": { en: "Online booking", ar: "الحجز الإلكتروني", zh: "在线预约", ru: "Онлайн-запись" },
-    "home.proof.book.p": { en: "Request a call in under a minute and get an email confirmation straight away.", ar: "اطلب مكالمة في أقل من دقيقة، وتصلك رسالة تأكيد على بريدك فوراً.", zh: "不到一分钟即可预约通话，并立即收到邮件确认。", ru: "Запросите звонок меньше чем за минуту и сразу получите подтверждение на почту." },
+    "home.proof.book.p": { en: "Request a call in under a minute and get an email receipt straight away.", ar: "اطلب مكالمة في أقل من دقيقة، ويصلك إيصال على بريدك فوراً.", zh: "不到一分钟即可申请通话，并立即收到邮件回执。", ru: "Запросите звонок меньше чем за минуту — письмо о принятой заявке придёт сразу." },
+    "hm.proof.work.k": { en: "Live today", ar: "تعمل الآن", zh: "正在运行", ru: "Работают сейчас" },
+    "hm.proof.work.h": { en: "Real client websites", ar: "مواقع حقيقية لعملائنا", zh: "真实的客户网站", ru: "Настоящие сайты клиентов" },
+    "hm.proof.work.p": { en: "Al Taj Al Malaki and Evo Creation run on sites we designed and built. Open them and look around.", ar: "موقعا التاج الملكي وإيفو كرييشن من تصميمنا وتطويرنا. افتحهما وتصفّحهما بنفسك.", zh: "Al Taj Al Malaki 和 Evo Creation 的网站由我们设计和开发。打开看看吧。", ru: "Сайты Al Taj Al Malaki и Evo Creation спроектированы и сделаны нами. Откройте и посмотрите сами." },
+    "hm.proof.work.cta": { en: "See our work", ar: "شاهد أعمالنا", zh: "查看作品", ru: "Наши работы" },
+    "hm.foot.follow": { en: "Follow us", ar: "تابعنا", zh: "关注我们", ru: "Мы в соцсетях" },
+    "ev.follow": { en: "See our latest events and invitations", ar: "شاهد أحدث مناسباتنا ودعواتنا", zh: "查看我们最新的活动与请柬", ru: "Смотрите наши последние события и приглашения" },
+    "hm.foot.loc": { en: "Dubai, UAE · Open in Maps", ar: "دبي، الإمارات · افتح الخريطة", zh: "阿联酋迪拜 · 在地图中打开", ru: "Дубай, ОАЭ · Открыть на карте" },
+    "hm.hero.ph.design": { en: "Design", ar: "تصميم", zh: "设计", ru: "Дизайн" },
+    "hm.hero.ph.build": { en: "Build", ar: "بناء", zh: "开发", ru: "Разработка" },
+    "hm.hero.ph.run": { en: "Run", ar: "تشغيل", zh: "运营", ru: "Поддержка" },
+    "hm.hero.ph.live": { en: "Live", ar: "مباشر", zh: "已上线", ru: "Работает" },
+    "hm.foot.events": { en: "Event management", ar: "إدارة الفعاليات", zh: "活动管理", ru: "Управление мероприятиями" },
     "home.proof.book.cta": { en: "Try booking", ar: "جرّب الحجز", zh: "试试预约", ru: "Попробовать запись" },
     "home.proof.lang.h": { en: "English, Arabic and more", ar: "العربية والإنجليزية وأكثر", zh: "英语、阿拉伯语及更多", ru: "Английский, арабский и не только" },
     "home.proof.lang.p": { en: "Switch this page to Arabic and every line, layout and direction follows.", ar: "بدّل لغة الصفحة، فيتبعها كل سطر وكل تخطيط واتجاه القراءة.", zh: "把本页面切换为阿拉伯语，每一行文字、版式与阅读方向都会随之改变。", ru: "Переключите страницу на арабский — тексты, вёрстка и направление письма перестроятся." },
@@ -404,8 +413,53 @@
     "home.proof.nfc.p": { en: "Our own cards are NFC: one tap on a phone opens a digital profile and saves our contact.", ar: "بطاقاتنا نفسها تعمل بتقنية NFC: لمسة واحدة بالهاتف تفتح ملفاً رقمياً وتحفظ بيانات التواصل.", zh: "我们自己的名片就是 NFC：手机轻轻一碰，即可打开数字名片并保存联系方式。", ru: "Наши собственные визитки — NFC: одно касание телефоном открывает цифровой профиль и сохраняет контакт." },
     "home.proof.nfc.cta": { en: "See NFC solutions", ar: "اكتشف حلول NFC", zh: "了解 NFC 方案", ru: "NFC-решения" },
     "home.contact.eyebrow": { en: "Free 15-minute call", ar: "مكالمة مجانية لمدة 15 دقيقة", zh: "免费 15 分钟通话", ru: "Бесплатный звонок на 15 минут" },
-    "home.contact.h2": { en: "Want your business to feel more premium?<br>That’s where you talk to us.", ar: "تريد أن يبدو عملك أرقى؟<br>من هنا يبدأ حديثك معنا.", zh: "想让您的企业更显高端？<br>那就来和我们聊聊。", ru: "Хотите, чтобы ваш бизнес выглядел премиально?<br>Тогда поговорите с нами." },
-    "home.contact.sub": { en: "Tell us where your business is today. We’ll tell you, plainly, what to digitalize first.", ar: "أخبرنا أين يقف عملك اليوم، ونخبرك بوضوح بما يستحق أن يتحوّل رقمياً أولاً.", zh: "告诉我们您企业的现状，我们会坦诚地告诉您，应该先把哪一部分数字化。", ru: "Расскажите, где ваш бизнес сейчас, — и мы честно скажем, что стоит перевести в цифру в первую очередь." },
+    "home.contact.h2": { en: "Tell us about your business.<br>We’ll show you what to fix first.", ar: "أخبرنا عن عملك.<br>ونريك ما يستحق البدء به أولاً.", zh: "跟我们聊聊您的生意。<br>我们告诉您应该先改进什么。", ru: "Расскажите о вашем бизнесе.<br>Мы покажем, с чего начать."},
+    "home.contact.sub": { en: "A free 15-minute call with the team that would build it. You leave with a clear first step.", ar: "مكالمة مجانية لمدة 15 دقيقة مع الفريق الذي سيبني مشروعك، وتخرج منها بخطوة أولى واضحة.", zh: "与将为您开发的团队进行 15 分钟免费通话，结束时您会得到清晰的第一步。", ru: "Бесплатный 15-минутный звонок с командой, которая будет всё делать. Вы получите понятный первый шаг."},
+    /* homepage redesign (Dec 2026) */
+    "hm.hero.h1": { en: "Websites, bookings and AI chat for businesses in the UAE.", ar: "مواقع وحجوزات ومحادثة ذكية لأعمال الإمارات.", zh: "为阿联酋企业打造网站、在线预约与 AI 聊天。", ru: "Сайты, бронирование и AI-чат для бизнеса в ОАЭ." },
+    "hm.hero.sub": { en: "One Dubai team designs it, builds it and keeps it running, in English and Arabic. You run your business; we handle the digital side.", ar: "فريق واحد في دبي يصمّمها ويبنيها ويتابع تشغيلها، بالعربية والإنجليزية. أنت تدير عملك، ونحن نتولّى الجانب الرقمي.", zh: "由一支迪拜团队设计、开发并长期维护，支持英语和阿拉伯语。您专心经营，数字化交给我们。", ru: "Одна команда в Дубае проектирует, создаёт и поддерживает всё это на английском и арабском. Вы ведёте бизнес, а цифровую часть берём на себя мы." },
+    "hm.cta.book": { en: "Book a free call", ar: "احجز مكالمة مجانية", zh: "预约免费通话", ru: "Бесплатный звонок" },
+    "hm.cta.short": { en: "Book a call", ar: "احجز مكالمة", zh: "预约通话", ru: "Звонок" },
+    "hm.ph.book.t": { en: "Booking confirmed", ar: "تم تأكيد الحجز", zh: "预约已确认", ru: "Бронь подтверждена" },
+    "hm.ph.book.d": { en: "Table for 4, tonight at 8:30 pm", ar: "طاولة لأربعة، الليلة 8:30 مساءً", zh: "4 人桌，今晚 20:30", ru: "Стол на 4, сегодня в 20:30" },
+    "hm.ph.chat.q": { en: "Are you open on Friday?", ar: "هل أنتم مفتوحون يوم الجمعة؟", zh: "周五营业吗？", ru: "Вы работаете в пятницу?" },
+    "hm.ph.chat.a": { en: "Yes, 10 am to 11 pm. Shall I book you a table?", ar: "نعم، من 10 صباحاً حتى 11 مساءً. هل أحجز لك طاولة؟", zh: "营业，上午 10 点到晚上 11 点。需要帮您订位吗？", ru: "Да, с 10:00 до 23:00. Забронировать вам стол?" },
+    "hm.ph.chat.c": { en: "Book Friday 8 pm", ar: "احجز الجمعة 8 مساءً", zh: "预约周五 20:00", ru: "Бронь: пятница 20:00" },
+    "hm.ph.nfc.t": { en: "Tap to open the menu", ar: "المس لفتح القائمة", zh: "轻触打开菜单", ru: "Коснитесь, чтобы открыть меню" },
+    "hm.ph.menu": { en: "Menu", ar: "القائمة", zh: "菜单", ru: "Меню" },
+    "hm.toast.order": { en: "New order: AED 186", ar: "طلب جديد: 186 درهم", zh: "新订单：186 迪拉姆", ru: "Новый заказ: 186 AED" },
+    "hm.toast.reply": { en: "Customer answered in 3 seconds", ar: "تم الرد على العميل خلال 3 ثوانٍ", zh: "3 秒内回复了客户", ru: "Клиенту ответили за 3 секунды" },
+    "hm.svc.h2": { en: "Pick what your business needs first.", ar: "اختر ما يحتاجه عملك أولاً.", zh: "先选您的企业最需要的。", ru: "Начните с того, что нужнее всего." },
+    "hm.svc.lead": { en: "Every piece works with the others, so you can start small and add more later.", ar: "كل جزء يعمل مع الآخر، فابدأ بخطوة صغيرة وأضف المزيد لاحقاً.", zh: "每个模块都能互相配合，可以先从小处做起，之后再逐步添加。", ru: "Все части работают вместе: начните с малого и добавляйте остальное позже." },
+    "hm.svc.book.k": { en: "Online booking", ar: "الحجز الإلكتروني", zh: "在线预约", ru: "Онлайн-бронирование" },
+    "hm.svc.book.h": { en: "Take bookings while you sleep", ar: "استقبل الحجوزات وأنت نائم", zh: "睡觉时也能接预约", ru: "Принимайте брони даже ночью" },
+    "hm.svc.book.p": { en: "Customers pick a time, pay if needed and get a confirmation straight away. No back-and-forth calls.", ar: "يختار العميل الموعد، ويدفع إن لزم، ويستلم التأكيد فوراً. دون اتصالات متكررة.", zh: "客户自选时间、按需付款并立即收到确认，无需来回打电话。", ru: "Клиент выбирает время, при необходимости оплачивает и сразу получает подтверждение. Без лишних звонков." },
+    "hm.svc.nfc.k": { en: "NFC tags and cards", ar: "بطاقات وملصقات NFC", zh: "NFC 标签与名片", ru: "NFC-метки и визитки" },
+    "hm.svc.nfc.h": { en: "One tap brings them to you", ar: "لمسة واحدة توصلهم إليك", zh: "轻轻一碰，直达您", ru: "Одно касание — и клиент у вас" },
+    "hm.svc.nfc.p": { en: "Table tags open your menu, cards save your contact and stands collect Google reviews.", ar: "ملصقات الطاولات تفتح قائمتك، والبطاقات تحفظ رقمك، والحوامل تجمع تقييمات Google.", zh: "桌贴打开菜单，名片保存联系方式，立牌收集 Google 评价。", ru: "Метки на столах открывают меню, визитки сохраняют контакт, подставки собирают отзывы в Google." },
+    "hm.mk.time": { en: "Choose a time", ar: "اختر الوقت", zh: "选择时间", ru: "Выберите время" },
+    "hm.mk.confirm": { en: "Confirm", ar: "تأكيد", zh: "确认", ru: "Подтвердить" },
+    "hm.mk.assistant": { en: "Assistant", ar: "المساعد", zh: "助手", ru: "Ассистент" },
+    "hm.mk.online": { en: "Online", ar: "متصل", zh: "在线", ru: "В сети" },
+    "hm.mk.sales": { en: "Today's sales", ar: "مبيعات اليوم", zh: "今日销售额", ru: "Продажи сегодня" },
+    "hm.mk.bookings": { en: "Bookings", ar: "الحجوزات", zh: "预约", ru: "Брони" },
+    "hm.mk.orders": { en: "Orders", ar: "الطلبات", zh: "订单", ru: "Заказы" },
+    "hm.mk.rsvp": { en: "Guests attending", ar: "ضيوف أكّدوا الحضور", zh: "确认出席的宾客", ru: "Гостей придут" },
+    "hm.mk.attend": { en: "Attending", ar: "سأحضر", zh: "出席", ru: "Приду" },
+    "hm.mk.invite": { en: "You are invited", ar: "أنتم مدعوون", zh: "诚邀您出席", ru: "Вы приглашены" },
+    "hm.mk.reviews": { en: "Google review", ar: "تقييم Google", zh: "Google 评价", ru: "Отзыв в Google" },
+    "hm.work.tag": { en: "Our work", ar: "أعمالنا", zh: "我们的作品", ru: "Наши работы" },
+    "hm.work.h2": { en: "Live systems, running in the real world.", ar: "أنظمة حقيقية تعمل الآن.", zh: "正在真实运行的系统。", ru: "Живые системы, которые уже работают." },
+    "hm.work.lead": { en: "Client projects you can open right now.", ar: "مشاريع لعملائنا يمكنك فتحها الآن.", zh: "客户项目，现在就能打开看看。", ru: "Проекты клиентов, которые можно открыть прямо сейчас." },
+    "hm.work.taj": { en: "Event rentals company: customers browse stock, place orders and track deliveries online.", ar: "شركة تأجير مستلزمات الفعاليات: يتصفح العملاء المخزون ويطلبون ويتابعون التوصيل عبر الإنترنت.", zh: "活动租赁公司：客户在线浏览库存、下单并跟踪配送。", ru: "Аренда для мероприятий: клиенты смотрят наличие, оформляют заказ и отслеживают доставку онлайн." },
+    "hm.work.evo": { en: "Luxury events studio: a cinematic site that wins clients before the first call.", ar: "استوديو فعاليات فاخرة: موقع سينمائي يقنع العميل قبل أول مكالمة.", zh: "高端活动工作室：电影感网站，在第一通电话前就打动客户。", ru: "Студия премиальных мероприятий: кинематографичный сайт, который убеждает ещё до звонка." },
+    "hm.work.client": { en: "Client", ar: "عميل", zh: "客户", ru: "Клиент" },
+    "hm.work.demo": { en: "Demo", ar: "نموذج", zh: "演示", ru: "Демо" },
+    "hm.work.rest": { en: "Restaurant with menu, cart and admin", ar: "مطعم مع قائمة وسلة ولوحة إدارة", zh: "带菜单、购物车与后台的餐厅", ru: "Ресторан с меню, корзиной и админкой" },
+    "hm.work.vel": { en: "Luxury car showroom", ar: "معرض سيارات فاخرة", zh: "豪华汽车展厅", ru: "Шоурум премиальных авто" },
+    "hm.work.eg": { en: "Construction company", ar: "شركة مقاولات", zh: "建筑公司", ru: "Строительная компания" },
+    "hm.work.open": { en: "Open live site", ar: "افتح الموقع", zh: "打开网站", ru: "Открыть сайт" },
+    "hm.faq.tag": { en: "Questions", ar: "أسئلة", zh: "常见问题", ru: "Вопросы" },
 
     /* intro */
     'intro.loading':  { en: 'Loading experience', ar: 'جارٍ تحميل التجربة', zh: '正在加载体验', ru: 'Загрузка…' }
@@ -462,7 +516,13 @@
   /* ----------------------------------------------------------------------- */
   function normalize(l) { return SUPPORTED.indexOf(l) >= 0 ? l : 'en'; }
 
+  // A page can pin its language (e.g. /ar is always Arabic so Google indexes it in Arabic).
+  var FORCED = document.documentElement.getAttribute('data-force-lang');
+  // Homepage pairs: switching between English and Arabic moves between / and /ar.
+  var ALT_HOME = document.documentElement.getAttribute('data-ar-home');
+
   function currentLang() {
+    if (FORCED) return normalize(FORCED);
     var l = window.QD_LANG;
     if (!l) {
       try { l = localStorage.getItem(STORAGE_KEY); } catch (e) {}
@@ -564,6 +624,14 @@
 
   function setLang(lang, persist) {
     lang = normalize(lang);
+    if (persist && ALT_HOME) {
+      var onAr = FORCED === 'ar';
+      if ((onAr && lang !== 'ar') || (!onAr && lang === 'ar')) {
+        try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+        location.href = onAr ? '/' : '/ar';
+        return;
+      }
+    }
     window.QD_LANG = lang;
     var d = document.documentElement;
     d.lang = lang;

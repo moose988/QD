@@ -9,7 +9,7 @@
   <link rel="icon" href="/assets/qd-logo.jpeg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
     :root{color-scheme:dark;--bg:#070708;--fg:#f4f4f6;--muted:#a6a6ad;--dim:#8b8b93;--line:rgba(255,255,255,.1);--silver:linear-gradient(135deg,#fff 0%,#ececed 28%,#a9a9b0 58%,#f0f0f3 100%)}
     *{box-sizing:border-box}
@@ -17,11 +17,11 @@
     body{min-height:100vh;margin:0;background:radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.055),transparent 58%),var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
     a{color:inherit;text-decoration:none}
     .site-header{width:min(100% - 48px,1320px);min-height:82px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:inline-flex;align-items:center;gap:12px;min-width:0}
+    .brand{display:inline-flex;align-items:center;gap:12px;min-width:0;min-height:44px}
     .brand img{width:38px;height:38px;border-radius:9px;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
     .brand b{font-family:"Space Grotesk",Inter,sans-serif;font-size:14px;font-weight:600;letter-spacing:.22em;white-space:nowrap}
     .languages{display:flex;align-items:center;gap:6px}
-    .languages button{min-width:42px;min-height:40px;padding:0 10px;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--dim);font:600 12px Inter,system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+    .languages button{min-width:44px;min-height:44px;padding:0 10px;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--dim);font:600 12px Inter,system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
     .languages button:hover,.languages button:focus-visible{border-color:var(--line);background:rgba(255,255,255,.05);color:var(--fg);outline:none}
     .languages button:focus-visible,.home:focus-visible{outline:2px solid #fff;outline-offset:3px}
     main{width:min(100% - 40px,760px);margin:auto;display:grid;justify-items:center;text-align:center;padding:64px 0 90px}
@@ -38,7 +38,10 @@
     @media(max-width:480px){.site-header{width:calc(100% - 32px);min-height:72px}.brand{gap:9px}.brand img{width:34px;height:34px}.brand b{font-size:12px;letter-spacing:.16em}.languages{gap:1px}.languages button{min-width:37px;min-height:42px;padding:0 7px}main{width:calc(100% - 36px);padding:44px 0 70px}.mark{width:88px;height:88px;margin-bottom:24px;border-radius:24px;font-size:29px}.copy{margin:17px 0 25px}.home{width:100%;max-width:300px;min-height:52px}}
     @media(max-width:360px){.site-header{width:calc(100% - 24px);gap:10px}.brand{gap:7px}.brand b{font-size:11px;letter-spacing:.11em}.languages{gap:0;flex-shrink:0}.languages button{min-width:31px;padding:0 4px;font-size:11px;white-space:nowrap}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-  </style>
+    @media(max-width:430px){.languages button{min-width:40px!important;min-height:44px!important;font-size:12.5px!important;padding:0 6px!important}.brand b{font-size:12px!important}}
+  @media(max-width:360px){.languages button{min-width:36px!important}}
+</style>
+<link rel="stylesheet" href="/assets/brand.css?v=17">
 </head>
 <body>
   <header class="site-header">
@@ -59,7 +62,7 @@
   </main>
   <footer>© <span data-current-year></span> QD Systems</footer>
   <script src="/assets/current-year.js" defer></script>
-  <script src="/i18n.js" defer></script>
+  <script src="/i18n.js?v=6" defer></script>
   <script>
     document.querySelectorAll('[data-lang]').forEach(function(button){button.addEventListener('click',function(){if(window.qdSetLang)window.qdSetLang(button.getAttribute('data-lang'));});});
   </script>

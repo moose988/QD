@@ -12,10 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/service-pages.css">
 <link rel="stylesheet" href="/assets/service-header.css">
-<link rel="stylesheet" href="/chatbot/chatbot.css">
+<link rel="stylesheet" href="/chatbot/chatbot.css?v=5">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.qdsystems.ae/#organization","name":"QD Systems","url":"https://www.qdsystems.ae/","logo":"https://www.qdsystems.ae/assets/qd-logo.jpeg","telephone":"+971504611123","areaServed":[{"@type":"City","name":"Dubai"},{"@type":"City","name":"Abu Dhabi"},{"@type":"Country","name":"United Arab Emirates"}]},{"@type":"WebSite","@id":"https://www.qdsystems.ae/#website","url":"https://www.qdsystems.ae/","name":"QD Systems","publisher":{"@id":"https://www.qdsystems.ae/#organization"}},{"@type":"WebPage","@id":"https://www.qdsystems.ae/website-development#webpage","url":"https://www.qdsystems.ae/website-development","name":"Custom Website Development Dubai & UAE | QD Systems","description":"Custom website development in Dubai and across the UAE. Mobile-first, English and Arabic business websites with clear enquiry and booking flows.","inLanguage":"en","isPartOf":{"@id":"https://www.qdsystems.ae/#website"},"about":{"@id":"https://www.qdsystems.ae/website-development#service"},"breadcrumb":{"@id":"https://www.qdsystems.ae/website-development#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.qdsystems.ae/assets/og-card.png"}},{"@type":"Service","@id":"https://www.qdsystems.ae/website-development#service","name":"Custom website development for businesses in the UAE","serviceType":"Web design and development","description":"Custom business websites planned around the customer journey: mobile-first layouts, English and Arabic (right-to-left) support, and enquiry or booking flows agreed in a written scope.","provider":{"@id":"https://www.qdsystems.ae/#organization"},"areaServed":{"@type":"Country","name":"United Arab Emirates"},"url":"https://www.qdsystems.ae/website-development","offers":{"@type":"Offer","description":"Custom business website design and development for UAE companies"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Website development","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Service and company websites"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lead and booking journeys"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile-first page layouts"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"English and Arabic website support"}}]}},{"@type":"BreadcrumbList","@id":"https://www.qdsystems.ae/website-development#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.qdsystems.ae/"},{"@type":"ListItem","position":2,"name":"Website development","item":"https://www.qdsystems.ae/website-development"}]},{"@type":"FAQPage","@id":"https://www.qdsystems.ae/website-development#faq","mainEntity":[{"@type":"Question","name":"What does QD Systems include in a business website?","acceptedAnswer":{"@type":"Answer","text":"The scope is agreed around the business. It can cover a custom-designed website, responsive page layouts, service information, enquiry actions and, where useful, booking or other connected business workflows."}},{"@type":"Question","name":"How much does a business website cost in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Cost depends on scope — the number of pages, whether a booking or lead workflow is included, language support and any integrations required. QD Systems provides a written quote after an initial scoping conversation."}},{"@type":"Question","name":"Can you build a bilingual English and Arabic website?","acceptedAnswer":{"@type":"Answer","text":"QD Systems supports English and Arabic, including right-to-left layouts. Language requirements and which pages need each language are confirmed during scoping."}},{"@type":"Question","name":"Can you redesign an existing website?","acceptedAnswer":{"@type":"Answer","text":"Yes. QD Systems works on new builds and redesigns. For a redesign, the starting point is understanding what the current site is not doing well — clarity, mobile experience, conversion path or outdated design — and building the new version from there."}},{"@type":"Question","name":"How do I start a website project in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Contact QD Systems by WhatsApp or book a call. Explain what the business offers, who the site should serve and the actions visitors should be able to take; QD Systems can then discuss scope, timing and a quote."}},{"@type":"Question","name":"Do you work with businesses outside Dubai?","acceptedAnswer":{"@type":"Answer","text":"QD Systems works with businesses across the UAE, including Dubai, Abu Dhabi, Sharjah and other emirates. Projects are managed remotely or with meetings arranged as needed."}}]}]}</script>
 <script>(function(){var d=document.documentElement;try{var l=localStorage.getItem("qd_lang");if(["en","ar","zh","ru"].indexOf(l)>=0){d.lang=l;d.dir=l==="ar"?"rtl":"ltr"}}catch(e){}try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("qd_wd_intro")){d.classList.add("qd-intro");sessionStorage.setItem("qd_wd_intro","1")}}catch(e){}})();</script>
 
@@ -25,7 +25,7 @@
    queries enhance. Motion animates transform/opacity only.
    ════════════════════════════════════════════════════════════════ */
 :root{
-  --ice:#a9c1ff;--ice-soft:rgba(140,170,255,.16);--ice-line:rgba(150,180,255,.32);
+  --ice:#D6D7DD;--ice-soft:rgba(214,215,221,0.136);--ice-line:rgba(214,215,221,0.272);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
   --gutter:max(18px,env(safe-area-inset-left),env(safe-area-inset-right));
@@ -34,7 +34,7 @@ html,body{overflow-x:clip}
 body{position:relative}
 .wrap{width:auto;max-width:1160px;margin-inline:auto;padding-inline:var(--gutter)}
 main{position:relative;z-index:1}
-::selection{background:rgba(169,193,255,.32);color:#fff}
+::selection{background:rgba(214,215,221,0.272);color:#fff}
 
 /* focus states */
 :where(a,button,summary,[tabindex]):focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:10px}
@@ -88,7 +88,7 @@ main{position:relative;z-index:1}
 .wd-scene-wrap{position:relative;margin:18px -6px -30px}
 .wd-scene{position:relative;width:100%;max-width:600px;margin-inline:auto;aspect-ratio:1/.84;perspective:1100px;direction:ltr}
 .wd-rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(16deg + var(--ry,0deg))) rotateY(calc(-22deg + var(--rx,0deg))) rotateZ(2deg)}
-.wd-plane{position:absolute;inset:6% -4% -2% 2%;transform:translateZ(-120px);border-radius:24px;background-image:linear-gradient(rgba(150,180,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(150,180,255,.12) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%)}
+.wd-plane{position:absolute;inset:6% -4% -2% 2%;transform:translateZ(-120px);border-radius:24px;background-image:linear-gradient(rgba(214,215,221,0.102) 1px,transparent 1px),linear-gradient(90deg,rgba(214,215,221,0.102) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%)}
 .wd-win{position:absolute;left:4%;top:13%;width:82%;border-radius:14px;background:#0d0d11;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;transform:translateZ(0)}
 .wd-win-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px;background:#15151a;border-bottom:1px solid rgba(255,255,255,.07)}
 .wd-win-bar i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.14)}
@@ -98,7 +98,7 @@ main{position:relative;z-index:1}
 .wd-built{clip-path:inset(0 0 0 0);animation:wdBuild 10s 0.4s var(--ease-io) infinite;transform:translateZ(0)}
 .qd-intro .wd-built{animation-delay:1.6s}
 @keyframes wdBuild{0%{clip-path:inset(0 100% 0 0)}38%{clip-path:inset(0 0 0 0)}86%{clip-path:inset(0 0 0 0);opacity:1}95%,100%{clip-path:inset(0 0 0 0);opacity:0}}
-.wd-scan{position:absolute;top:0;bottom:0;left:0;width:2px;background:linear-gradient(transparent,#dfe8ff,transparent);box-shadow:0 0 8px 1px rgba(140,175,255,.3);opacity:0;animation:wdScan 10s 0.4s var(--ease-io) infinite}
+.wd-scan{position:absolute;top:0;bottom:0;left:0;width:2px;background:linear-gradient(transparent,#dfe8ff,transparent);box-shadow:0 0 8px 1px rgba(214,215,221,0.255);opacity:0;animation:wdScan 10s 0.4s var(--ease-io) infinite}
 .qd-intro .wd-scan{animation-delay:1.6s}
 @keyframes wdScan{0%{transform:translateX(0);opacity:1}38%{transform:translateX(calc(var(--bw-px,480px)));opacity:1}42%,100%{transform:translateX(calc(var(--bw-px,480px)));opacity:0}}
 .wd-b{border-radius:4px;background:rgba(255,255,255,.08)}
@@ -115,11 +115,11 @@ main{position:relative;z-index:1}
 .wd-ctas .wd-b{height:14px;width:22%;border-radius:7px;background:var(--silver)}
 .wd-ctas .wd-b+.wd-b{background:transparent;border:1px solid rgba(255,255,255,.25)}
 .wd-media{flex:1;display:grid;grid-template-columns:1.4fr 1fr;gap:4%}
-.wd-img{border-radius:8px;background:radial-gradient(circle at 70% 30%,rgba(169,193,255,.55),transparent 45%),radial-gradient(circle at 25% 80%,rgba(255,255,255,.18),transparent 40%),linear-gradient(135deg,#1b2140,#0f1018)}
+.wd-img{border-radius:8px;background:radial-gradient(circle at 70% 30%,rgba(214,215,221,0.468),transparent 45%),radial-gradient(circle at 25% 80%,rgba(255,255,255,.18),transparent 40%),linear-gradient(135deg,#1b2140,#0f1018)}
 .wd-tiles{display:grid;gap:8%}
 .wd-tiles .wd-b{border-radius:7px;background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.03))}
 .wd-wire .wd-b,.wd-wire .wd-img,.wd-wire .wd-logo{background:none!important;border:1px dashed var(--ice-line)!important;position:relative}
-.wd-wire [data-l]::after{content:attr(data-l);position:absolute;inset-inline-start:4px;top:50%;transform:translateY(-50%);font:500 7px/1 var(--mono);color:rgba(169,193,255,.75);letter-spacing:.06em}
+.wd-wire [data-l]::after{content:attr(data-l);position:absolute;inset-inline-start:4px;top:50%;transform:translateY(-50%);font:500 7px/1 var(--mono);color:rgba(214,215,221,0.637);letter-spacing:.06em}
 .wd-phone{position:absolute;right:3%;bottom:4%;width:27%;aspect-ratio:9/18.5;border-radius:20px;padding:5px;background:#0b0b0e;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.1);transform:translateZ(80px)}
 .wd-phone-screen{position:relative;height:100%;border-radius:15px;overflow:hidden;background:#0e0e13}
 .wd-phone .wd-layer{padding:16% 10% 10%;gap:5%}
@@ -144,7 +144,7 @@ main{position:relative;z-index:1}
 .wd-card:hover{border-color:rgba(255,255,255,.2)}
 .wd-ill{position:relative;height:168px;border-bottom:1px solid rgba(255,255,255,.07);overflow:hidden;direction:ltr}
 .wd-card-body{padding:20px 20px 24px}
-.wd-idx{display:block;font:500 11px/1 var(--mono);color:#8f9bc0;letter-spacing:.12em;margin-bottom:12px}
+.wd-idx{display:block;font:500 11px/1 var(--mono);color:#D6D7DD;letter-spacing:.12em;margin-bottom:12px}
 .wd-card h3{margin:0 0 10px;font-size:1.3rem}
 .wd-card p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .wd-dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
@@ -169,7 +169,7 @@ main{position:relative;z-index:1}
 .ill-phone{position:absolute;left:50%;top:18px;width:92px;margin-left:-46px;height:200px;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:#0b0b0e;padding:12px 9px;overflow:hidden}
 .ill-phone-feed{display:flex;flex-direction:column;gap:7px}
 .ill-phone-feed i{display:block;border-radius:6px;background:rgba(255,255,255,.08);height:8px}
-.ill-phone-feed i.t{height:40px;background:linear-gradient(140deg,rgba(169,193,255,.35),rgba(255,255,255,.04))}
+.ill-phone-feed i.t{height:40px;background:linear-gradient(140deg,rgba(214,215,221,0.297),rgba(255,255,255,.04))}
 .ill-phone-feed i.s{width:60%}
 .ill-phone-feed i.c{height:16px;border-radius:8px;background:var(--silver)}
 .ill-ruler{position:absolute;left:24px;right:24px;bottom:16px;height:1px;background:rgba(255,255,255,.12)}
@@ -213,7 +213,7 @@ main{position:relative;z-index:1}
 /* ─── includes ─── */
 .wd-incl{display:grid;gap:10px;margin-top:28px;counter-reset:inc}
 .wd-inc{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:22px 20px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025)}
-.wd-check{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(169,193,255,.08);border:1px solid rgba(169,193,255,.25)}
+.wd-check{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(214,215,221,0.068);border:1px solid rgba(214,215,221,0.212)}
 .wd-check svg{width:14px;height:14px}
 .wd-check path{stroke:var(--ice);stroke-dasharray:1;stroke-dashoffset:0}
 .wd-motion .wd-inc .wd-check path{stroke-dashoffset:1;transition:stroke-dashoffset .6s .25s var(--ease-out)}
@@ -239,7 +239,7 @@ main{position:relative;z-index:1}
 .wd-step h3{margin:0 0 8px;font-size:1.3rem}
 .wd-step p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .wd-motion .wd-step:not(.is-on) .wd-step-card{opacity:.45}
-.wd-step.is-on .wd-node{border-color:rgba(169,193,255,.6);background:#151a2c;color:#fff;transform:scale(1.06)}
+.wd-step.is-on .wd-node{border-color:rgba(214,215,221,0.51);background:#151a2c;color:#fff;transform:scale(1.06)}
 .wd-step.is-on .wd-step-card{border-color:rgba(255,255,255,.2)}
 .wd-stage{display:none}
 
@@ -251,7 +251,7 @@ main{position:relative;z-index:1}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;list-style:none;font:600 1.06rem/1.4 "Space Grotesk",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(currentColor,currentColor) center/11px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 11px no-repeat;color:#dfe2ea;transition:transform .4s var(--ease-out),background-color .3s}
-.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(169,193,255,.12)}
+.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(214,215,221,0.102)}
 .faq details p{margin:0;padding:0 0 20px;color:var(--muted);font-size:1rem;line-height:1.7;max-width:68ch}
 .faq details[open] p{animation:wdAns .45s var(--ease-out)}
 @keyframes wdAns{from{opacity:0;transform:translateY(-6px)}}
@@ -322,7 +322,7 @@ html:not([lang="en"]) .wd-en-only{display:none!important}
   .wd-incl{grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
   .wd-process-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}
   .wd-process-sticky{position:sticky;top:110px}
-  .wd-stage{display:block;position:relative;margin-top:36px;aspect-ratio:16/11;border-radius:22px;border:1px solid rgba(255,255,255,.13);background:radial-gradient(90% 70% at 50% 0%,rgba(110,140,235,.14),transparent 60%),#0c0c10;overflow:hidden}
+  .wd-stage{display:block;position:relative;margin-top:36px;aspect-ratio:16/11;border-radius:22px;border:1px solid rgba(255,255,255,.13);background:radial-gradient(90% 70% at 50% 0%,rgba(214,215,221,0.119),transparent 60%),#0c0c10;overflow:hidden}
   .wd-steps{padding-top:8px}
   .wd-step{padding-bottom:16vh}
   .wd-step:last-child{padding-bottom:6vh}
@@ -337,7 +337,7 @@ html:not([lang="en"]) .wd-en-only{display:none!important}
 /* stage frames (desktop) */
 .wd-frame{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96);transition:opacity .55s var(--ease-out),transform .7s var(--ease-out)}
 .wd-stage[data-active="1"] [data-frame="1"],.wd-stage[data-active="2"] [data-frame="2"],.wd-stage[data-active="3"] [data-frame="3"],.wd-stage[data-active="4"] [data-frame="4"]{opacity:1;transform:none}
-.wd-stage-count{position:absolute;inset-inline-start:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#9aa6c8;z-index:2}
+.wd-stage-count{position:absolute;inset-inline-start:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D6D7DD;z-index:2}
 .wd-stage-count b{color:#fff;font-weight:500}
 .wd-stage-bar{position:absolute;left:18px;right:18px;bottom:16px;height:2px;background:rgba(255,255,255,.08);border-radius:2px;z-index:2}
 .wd-stage-bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--sp,.25));background:linear-gradient(90deg,var(--ice),#fff);border-radius:2px;transition:transform .6s var(--ease-out)}
@@ -347,7 +347,7 @@ html:not([lang="en"]) .wd-en-only{display:none!important}
 .fr-doc i:nth-child(3){width:84%}.fr-doc i:nth-child(4){width:70%}.fr-doc i:nth-child(5){width:40%}
 [data-active="1"] .fr-doc i{transform:scaleX(1)}
 .fr-doc i:nth-child(2){transition-delay:.1s}.fr-doc i:nth-child(3){transition-delay:.2s}.fr-doc i:nth-child(4){transition-delay:.3s}.fr-doc i:nth-child(5){transition-delay:.4s}
-.fr-target{position:absolute;right:14%;top:20%;width:64px;height:64px;border-radius:50%;border:1px solid rgba(169,193,255,.5);box-shadow:inset 0 0 0 12px rgba(169,193,255,.06),inset 0 0 0 13px rgba(169,193,255,.4)}
+.fr-target{position:absolute;right:14%;top:20%;width:64px;height:64px;border-radius:50%;border:1px solid rgba(214,215,221,0.425);box-shadow:inset 0 0 0 12px rgba(214,215,221,0.051),inset 0 0 0 13px rgba(214,215,221,0.34)}
 .fr-target::after{content:"";position:absolute;inset:40%;border-radius:50%;background:var(--ice)}
 .fr-list{width:62%;display:grid;gap:10px}
 .fr-list div{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:center;padding:11px 12px;border-radius:10px;background:#121218;border:1px solid rgba(255,255,255,.1)}
@@ -362,7 +362,7 @@ html:not([lang="en"]) .wd-en-only{display:none!important}
 .fr-build i{border-radius:8px;border:1px dashed var(--ice-line);position:relative;overflow:hidden}
 .fr-build i::after{content:"";position:absolute;inset:0;background:linear-gradient(140deg,rgba(255,255,255,.2),rgba(255,255,255,.04));transform:scaleY(0);transform-origin:50% 100%;transition:transform .6s var(--ease-out)}
 .fr-build i:nth-child(1){grid-column:span 3}.fr-build i:nth-child(2){grid-column:span 2}
-.fr-build i:nth-child(2)::after{background:radial-gradient(circle at 70% 30%,rgba(169,193,255,.6),transparent 50%),linear-gradient(135deg,#1d2445,#121320)}
+.fr-build i:nth-child(2)::after{background:radial-gradient(circle at 70% 30%,rgba(214,215,221,0.51),transparent 50%),linear-gradient(135deg,#1d2445,#121320)}
 [data-active="3"] .fr-build i::after{transform:none}
 .fr-build i:nth-child(2)::after{transition-delay:.12s}.fr-build i:nth-child(3)::after{transition-delay:.24s}.fr-build i:nth-child(4)::after{transition-delay:.36s}.fr-build i:nth-child(5)::after{transition-delay:.48s}.fr-build i:nth-child(6)::after{transition-delay:.6s}
 .fr-launch{position:relative;width:60%;aspect-ratio:16/10.5;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#111117;overflow:hidden}
@@ -468,6 +468,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 @keyframes mxTapRing{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(3.4)}}
 @media(min-width:921px){.mx-checks .mx-item{min-height:0;padding-block:22px}}
 </style>
+<link rel="stylesheet" href="/assets/brand.css?v=17">
 </head>
 <body data-service-page="website">
 
@@ -478,8 +479,8 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 <div class="wd-bg" aria-hidden="true"></div>
 
 <!-- ── nav ── -->
-<nav class="qd-site-nav"><div class="qd-nav-inner wrap"><a class="qd-brand" href="/" aria-label="QD Systems home" data-service-aria="brand"><img src="/assets/qd-logo.jpeg" width="38" height="38" alt=""><b>QD&nbsp;SYSTEMS</b></a><div class="qd-nav-links"><a href="/#work" data-service-copy="work">Work</a><a href="/#build" data-service-copy="build">What we build</a><a href="/#nfc" data-service-copy="nfc">NFC</a><a href="/#contact" data-service-copy="contact">Contact</a></div><div class="qd-nav-actions"><div class="lang-switch" id="langSwitch"><button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Choose language"><span id="langCur">EN</span>⌄</button><div class="lang-menu" id="langMenu" role="listbox" aria-label="Language"><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="zh">简体中文</button><button type="button" data-lang="ru">Русский</button></div></div><button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navMobilePanel"><span></span><span></span><span></span></button><a class="qd-nav-cta mag" href="#service-contact" data-service-copy="book">Book a Free Call →</a></div></div></nav>
-<div class="nav-mobile-overlay" id="navMobileOverlay" aria-hidden="true"><nav class="nav-mobile-panel" id="navMobilePanel" aria-label="Site sections"><div class="nav-mobile-head"><span class="nav-mobile-title" data-service-copy="navigate">Navigate</span><button type="button" class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button></div><div class="nav-mobile-links"><a href="/#work" data-service-copy="work">Work</a><a href="/#build" data-service-copy="build">What we build</a><a href="/#nfc" data-service-copy="nfc">NFC</a><a href="/#contact" data-service-copy="contact">Contact</a></div><div class="nav-mobile-langs" id="navMobileLangs" role="group" aria-label="Language"><button data-lang="en">English</button><button data-lang="ar">العربية</button><button data-lang="zh">简体中文</button><button data-lang="ru">Русский</button></div></nav></div>
+<nav class="qd-site-nav"><div class="qd-nav-inner wrap"><a class="qd-brand" href="/" aria-label="QD Systems home" data-service-aria="brand"><img src="/assets/qd-logo.jpeg" width="38" height="38" alt=""><b>QD&nbsp;SYSTEMS</b></a><div class="qd-nav-links"><a href="/#build" data-i18n="nav.build">What we build</a><a href="/#how" data-i18n="home.nav.how">How we work</a><a href="/#work" data-i18n="nav.work">Work</a><a href="/#contact" data-i18n="nav.contact">Contact</a></div><div class="qd-nav-actions"><div class="lang-switch" id="langSwitch"><button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lang-cur" id="langCur">EN</span></button><div class="lang-menu" id="langMenu" role="listbox" aria-label="Language"><button type="button" data-lang="en">English</button><button type="button" data-lang="ar">العربية</button><button type="button" data-lang="zh">简体中文</button><button type="button" data-lang="ru">Русский</button></div></div><button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navMobilePanel"><span></span><span></span><span></span></button><a class="qd-nav-cta mag" href="#service-contact" data-service-copy="book">Book a free call</a></div></div></nav>
+<div class="nav-mobile-overlay" id="navMobileOverlay" aria-hidden="true"><nav class="nav-mobile-panel" id="navMobilePanel" aria-label="Site sections"><div class="nav-mobile-head"><span class="nav-mobile-title" data-service-copy="navigate">Navigate</span><button type="button" class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">✕</button></div><div class="nav-mobile-links"><a href="/#build" data-i18n="nav.build">What we build</a><a href="/#how" data-i18n="home.nav.how">How we work</a><a href="/#work" data-i18n="nav.work">Work</a><a href="/#contact" data-i18n="nav.contact">Contact</a></div><div class="nav-mobile-langs" id="navMobileLangs" role="group" aria-label="Language"><button data-lang="en">English</button><button data-lang="ar">العربية</button><button data-lang="zh">简体中文</button><button data-lang="ru">Русский</button></div></nav></div>
 
 <main>
 
@@ -675,7 +676,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
       <span class="qd-close-line" aria-hidden="true"></span>
       <h2 id="wd-cta" data-service-copy="cta">Planning a business website?</h2>
       <div class="qd-close-act">
-        <a class="qd-close-btn" href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" data-service-copy="book">Book a Free Call →</a>
+        <a class="qd-close-btn" href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" data-service-copy="book">Book a free call</a>
         <a class="qd-close-wa" href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer" data-service-copy="ctaButton">Message QD Systems on WhatsApp</a>
       </div>
       <details class="qd-close-more"><summary data-i18n="svc.more.details">More details</summary><p data-service-copy="ctaText">Share what the site needs to explain and the outcome you want from it. QD Systems can discuss a custom website scope for your business in the UAE.</p></details>
@@ -701,31 +702,43 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 
 <!-- ── mobile: one booking button (sits beside the chat bubble) ── -->
 <div class="wd-bar" id="wdBar">
-  <a href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" tabindex="-1" data-service-copy="book">Book a Free Call →</a>
+  <a href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" tabindex="-1" data-i18n="hm.cta.short">Book a call</a>
 </div>
 
-<footer class="qd-foot"><div class="wrap footer-in">
-  <a class="brand" href="/" aria-label="QD Systems home" data-service-aria="brand"><img src="/assets/qd-logo.jpeg" alt="" width="30" height="30" loading="lazy" decoding="async" style="width:30px;height:30px;border-radius:7px;object-fit:cover"><b style="letter-spacing:.18em;font-size:12px">QD SYSTEMS</b></a>
-  <div class="footer-social">
-    <a href="https://instagram.com/qdsystems" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <a href="https://tiktok.com/@qdsystems" target="_blank" rel="noopener noreferrer">TikTok</a>
-    <a class="footer-wa" href="https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%27d%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-    <a data-i18n="footer.privacy" href="/privacy">Privacy Policy</a>
-    <a data-i18n="footer.terms" href="/terms">Terms &amp; Conditions</a>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><a class="brand" href="/" aria-label="QD Systems home"><img src="/assets/qd-logo.jpeg" alt="" width="34" height="34" loading="lazy" decoding="async"><b>QD SYSTEMS</b></a><p data-i18n="hm.hero.sub">One Dubai team designs it, builds it and keeps it running, in English and Arabic.</p></div>
+      <nav class="foot-col" aria-label="Services">
+        <h4 data-i18n="nav.build">What we build</h4>
+        <a href="/website-development" aria-current="page" data-i18n="build.more.web">Website development</a>
+        <a href="/ai-automation" data-i18n="build.more.ai">AI chat &amp; automation</a>
+        <a href="/business-dashboards" data-i18n="build.more.systems">Dashboards &amp; systems</a>
+        <a href="/restaurant-nfc" data-i18n="build.more.nfc">Restaurant NFC</a>
+        <a href="/event-management" data-i18n="hm.foot.events">Event management</a>
+      </nav>
+      <div class="foot-col foot-contact">
+        <h4 data-i18n="nav.contact">Contact</h4>
+        <a href="https://wa.me/971504611123" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1z"/></svg><span>WhatsApp</span></a>
+        <a href="mailto:contact@qdsystems.ae"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg><span class="ltr">contact@qdsystems.ae</span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="hm.foot.loc">Dubai, UAE · Open in Maps</span></a>
+      </div>
+      <div class="foot-col foot-follow">
+        <h4 data-i18n="hm.foot.follow">Follow us</h4>
+        <div class="foot-soc"><span class="foot-soc-n">QD Systems <small>@qdsystems</small></span><span class="foot-soc-i"><a href="https://instagram.com/qdsystems" target="_blank" rel="noopener noreferrer" aria-label="QD Systems on Instagram (@qdsystems)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://tiktok.com/@qdsystems" target="_blank" rel="noopener noreferrer" aria-label="QD Systems on TikTok (@qdsystems)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3a7 7 0 0 1-3.8-1.2v6.1A5.7 5.7 0 1 1 11 9v3.1a2.7 2.7 0 1 0 2.6 2.7V3h3z"/></svg></a></span></div>
+        <div class="foot-soc"><span class="foot-soc-n">QD Events <small>@qdevents</small></span><span class="foot-soc-i"><a href="https://instagram.com/qdevents" target="_blank" rel="noopener noreferrer" aria-label="QD Events on Instagram (@qdevents)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://tiktok.com/@qdevents" target="_blank" rel="noopener noreferrer" aria-label="QD Events on TikTok (@qdevents)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3a7 7 0 0 1-3.8-1.2v6.1A5.7 5.7 0 1 1 11 9v3.1a2.7 2.7 0 1 0 2.6 2.7V3h3z"/></svg></a></span></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.copy">© 2026 QD Systems · Built in the UAE</span>
+      <nav aria-label="Legal"><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a><a href="/terms" data-i18n="footer.terms">Terms &amp; Conditions</a></nav>
+    </div>
   </div>
-  <nav class="footer-services" aria-label="Services" data-i18n-aria="footer.services.aria">
-    <a href="/website-development" aria-current="page" data-i18n="build.more.web">Website development</a>
-    <a href="/ai-automation" data-i18n="build.more.ai">AI chat &amp; automation</a>
-    <a href="/business-dashboards" data-i18n="build.more.systems">Dashboards &amp; systems</a>
-    <a href="/restaurant-nfc" data-i18n="build.more.nfc">Restaurant NFC</a>
-    <a href="/event-management" data-i18n="footer.events">Event management</a>
-  </nav>
-  <div class="footer-copy" data-i18n="footer.copy">© 2026 QD Systems · Built in the UAE</div>
-</div></footer>
+</footer>
 
-<script src="/assets/service-page.js"></script>
-<script src="/i18n.js"></script>
-<script src="/chatbot/chatbot.js" defer></script>
+<script src="/assets/service-page.js?v=2"></script>
+<script src="/i18n.js?v=6"></script>
+<script src="/chatbot/chatbot.js?v=2" defer></script>
 
 <!-- GSAP -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>

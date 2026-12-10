@@ -8,7 +8,6 @@ Disallow: /card/
 Disallow: /invite/
 Disallow: /demo/
 Disallow: /demos/
-Disallow: /contact
 Disallow: /docs/
 Disallow: /_legacy-index-react
 
@@ -22,7 +21,6 @@ Disallow: /card/
 Disallow: /invite/
 Disallow: /demo/
 Disallow: /demos/
-Disallow: /contact
 Disallow: /docs/
 Disallow: /_legacy-index-react
 

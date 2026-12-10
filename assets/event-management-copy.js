@@ -14,7 +14,7 @@
       breadcrumb: 'QD Events', customerLogin: 'Customer login', heroEyebrow: 'A more considered way to celebrate',
       h1: 'Beautiful invitations. Effortlessly organized celebrations.',
       intro: 'QD Events brings personalized digital invitations together with guest responses, seating and event-day management, so the details of your celebration are easier to keep in one place.',
-      primary: 'Book a Free Call', secondary: 'Explore the product', loginLabel: 'Already have an event? Customer login',
+      primary: 'Book a free call', secondary: 'Explore the product', loginLabel: 'Already have an event? Customer login',
       whatsappUrl: 'https://wa.me/971504611123?text=' + encodeURIComponent('Hi QD — I’d like to discuss QD Events.'),
       occasionsEyebrow: 'Made for moments worth gathering for', occasionsTitle: 'One thoughtful experience for every kind of celebration',
       occasionsIntro: 'The platform currently groups events as weddings and engagements or celebrations. Invitation design can be tailored to the occasion; specific event workflows depend on the agreed scope.',
@@ -49,7 +49,7 @@
       q6: 'Are invitations available in all four website languages?', a6: 'The QD Systems product page is available in English, Arabic, Simplified Chinese and Russian. Invitation templates have their own language options; available languages vary by template and are confirmed during planning.',
       q7: 'How can I ask about an event?', a7: 'Book a free call through QD Systems or message us on WhatsApp. We can discuss the celebration, invitation direction and event-management needs.',
       cta: 'Let’s talk about your celebration', ctaText: 'Share the occasion and the kind of guest experience you want to create. QD Systems can discuss the invitation design and event-management setup with you.',
-      ctaButton: 'Book a Free Call', whatsapp: 'Message us on WhatsApp', whatsappAria: 'Message QD Systems on WhatsApp about QD Events',
+      ctaButton: 'Book a free call', whatsapp: 'Message us on WhatsApp', whatsappAria: 'Message QD Systems on WhatsApp about QD Events',
       sceneSample: 'Sample', sceneArrivals: 'Arrivals', sceneAttending: 'Attending', sceneDecline: 'Decline', sceneChecked: 'Checked in', sceneScan: 'Scan to check in', sceneInvite: 'You’re invited', barWhatsapp: 'WhatsApp', cardsAria: 'Guest journey cards', demoHint: 'Load the interactive demo to open the fictional sample invitation inside this phone.'
     },
     ar: {
@@ -155,7 +155,7 @@
       breadcrumb: 'QD Events', customerLogin: 'Вход для клиентов', heroEyebrow: 'Больше гармонии в подготовке праздника',
       h1: 'Красивые приглашения. Праздники, организованные без лишних хлопот.',
       intro: 'QD Events объединяет персональные цифровые приглашения, ответы гостей, рассадку и управление в день мероприятия, чтобы всеми деталями праздника было проще управлять.',
-      primary: 'Записаться на бесплатный звонок', secondary: 'О продукте', loginLabel: 'У вас уже есть мероприятие? Вход для клиентов',
+      primary: 'Бесплатный звонок', secondary: 'О продукте', loginLabel: 'У вас уже есть мероприятие? Вход для клиентов',
       whatsappUrl: 'https://wa.me/971504611123?text=' + encodeURIComponent('Здравствуйте, QD! Я хотел(а) бы узнать о QD Events.'),
       occasionsEyebrow: 'Для особенных поводов собраться вместе', occasionsTitle: 'Продуманный формат для разных праздников',
       occasionsIntro: 'Сейчас платформа различает свадьбы и помолвки, а также общие торжества. Дизайн приглашения можно адаптировать к случаю; отдельные сценарии зависят от согласованного объёма проекта.',
