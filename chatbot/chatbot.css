@@ -691,3 +691,6 @@
 
 /* Hide the chat bubble and nudge while a booking or other modal is open, so it never covers modal buttons */
 body:has(.modal-overlay.open) .qd-chat-root{opacity:0!important;pointer-events:none!important;transition:opacity .2s}
+
+/* Keep the chat bubble clear of a service page intro and its Skip button */
+html.qd-intro .qd-chat-root{opacity:0!important;pointer-events:none!important}

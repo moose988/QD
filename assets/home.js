@@ -248,3 +248,19 @@ if(bForm)bForm.addEventListener('submit',async e=>{e.preventDefault();
 
 
 })();
+
+/* Tapping a service on the homepage: fade to black, then the service page plays its own intro */
+(function(){
+  var re=/^\/(website-development|ai-automation|business-dashboards|restaurant-nfc|event-management)\/?$/;
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank')return;
+    var u;try{u=new URL(a.href,location.href)}catch(_){return}
+    if(u.origin!==location.origin||!re.test(u.pathname))return;
+    e.preventDefault();
+    try{sessionStorage.setItem('qd_go_intro','1')}catch(_){}
+    document.documentElement.classList.add('qd-leaving');
+    setTimeout(function(){location.href=u.href},320);
+  });
+  window.addEventListener('pageshow',function(){document.documentElement.classList.remove('qd-leaving')});
+})();

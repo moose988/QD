@@ -776,3 +776,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 @media(min-width:941px){.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.hero h1{max-width:21ch}}
 
 h1,h2,.h2{text-wrap:balance}
+
+/* Hand-off to a service page intro: the homepage fades to black */
+html.qd-leaving body{opacity:0;transition:opacity .3s ease}
+html.qd-leaving{background:#060607}

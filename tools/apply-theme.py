@@ -80,7 +80,7 @@ def set_theme_link(s):
 
 
 def bump_chat(s):
-    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=6"', s)
+    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=7"', s)
     return re.sub(r'/chatbot/chatbot\.js(\?v=\d+)?"', '/chatbot/chatbot.js?v=2"', s)
 
 
