@@ -141,7 +141,7 @@ html[lang="ar"] :is(.wd-hero,.ai-hero,.bd-hero,.nf-hero,.ev-hero) h1{letter-spac
   .qd-chat-nudge-text{font-size:13px!important;padding:10px 4px 10px 12px!important}
   .qd-chat-nudge-name{display:none!important}
 }
-@media(prefers-reduced-motion:reduce){.qd-nav-cta,.button,.qd-close-btn{transition:none!important}}
+
 
 /* legal pages */
 .legal-page .site-foot .wrap{max-width:1180px}

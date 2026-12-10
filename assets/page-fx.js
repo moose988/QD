@@ -20,7 +20,7 @@
   /* back/forward cache restore — never leave the veil or a service overlay up */
   addEventListener('pageshow', function (e) { if (e.persisted) cleanup(); });
 
-  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if (false) return;
 
   /* product pages read these flags in their <head> and skip their own logo intro when already set */
   var INTRO_KEYS = { '/website-development': 'qd_wd_intro', '/ai-automation': 'qd_ai_intro', '/business-dashboards': 'qd_bd_intro', '/restaurant-nfc': 'qd_nfc_intro', '/event-management': 'qd_ev_intro' };

@@ -3,7 +3,7 @@
    runs the services tabs, the steps rail, the sticky booking pill, FAQ, menu and the booking form. */
 (function(){
 'use strict';
-var reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var reduceMotion=false;
 var body=document.body;
 function onFrame(fn){var t=false;return function(){if(t)return;t=true;requestAnimationFrame(function(){t=false;fn();});};}
 

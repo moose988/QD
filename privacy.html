@@ -47,7 +47,7 @@ html.is-ar .ar{display:block}
 header{animation:pgFadeIn .7s cubic-bezier(.22,1,.36,1) .04s both}
 .updated{animation:pgFadeIn .75s cubic-bezier(.22,1,.36,1) .22s both}
 </style>
-<link rel="stylesheet" href="/assets/brand.css?v=17">
+<link rel="stylesheet" href="/assets/brand.css?v=18">
 </head>
 <body class="legal-page">
 <header><div class="wrap head-in">
@@ -165,7 +165,7 @@ header{animation:pgFadeIn .7s cubic-bezier(.22,1,.36,1) .04s both}
       scrollTick=false;
     });
   },{passive:true});
-  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  if(false)return;
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}

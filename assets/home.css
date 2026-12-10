@@ -570,17 +570,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 }
 
 /* ---------- reduced motion: show final states, no loops ---------- */
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .js .hero-copy>*,.js .stage,.js .rv{opacity:1!important;transform:none!important}
-  .ps-book{opacity:1}
-  .mk-ai .c-body>*{opacity:1}.mk-ai .typing{display:none}
-  .mk-book .day.pick,.mk-book .time.pick{background:var(--blue-btn);color:var(--on-accent)}
-  .mk-book .done{opacity:1;transform:none}
-  .mk-nfc .mscreen>*{opacity:1}
-  .mk-dash .chart i{transform:none}.mk-dash .chart path{stroke-dashoffset:0}
-  .mk-ev .gauge .fg{stroke-dashoffset:39}.mk-ev .rsvp svg{opacity:1}
-}
+
 
 /* ---------- gold accent: icon contrast + service dividers ---------- */
 .ps-book .tick,.mk-book .done i,.qa.open .pl,.msuccess .ic,.mk-web .lang::before{color:var(--on-accent)}
@@ -683,14 +673,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 @keyframes pb2{0%,32.9%{transform:scaleX(0)}55.9%{transform:scaleX(1)}56%,100%{transform:scaleX(0)}}
 @keyframes pb3{0%,55.9%{transform:scaleX(0)}95.9%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}
 @media(max-width:600px){.phases li{padding:10px 9px 12px;font-size:12.5px;gap:6px}.phases svg{width:15px;height:15px}.cv{border-radius:14px}.cv .live,.cv .who{font-size:10.5px;padding:5px 8px}}
-@media(prefers-reduced-motion:reduce){
-  .craft .sk .d{stroke-dashoffset:0;opacity:.16;animation:none!important}
-  .craft .shot{clip-path:none;animation:none!important}
-  .craft .shot img,.craft .blk i{animation:none!important}
-  .craft .live,.craft .who{opacity:1;animation:none!important}
-  .craft .phases li{animation:none!important}
-  .craft .phases .p3{color:var(--fg);border-color:rgba(214,215,221,0.34);background:rgba(201,203,210,0.084)}
-}
+
 [dir="rtl"] .craft .phases{direction:rtl}[dir="rtl"] .craft .phases b::after{transform-origin:right}
 
 /* Footer v2: four groups, icon contact links, follow rows for QD Systems and QD Events */
