@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/service-pages.css">
 <link rel="stylesheet" href="/assets/service-header.css">
-<link rel="stylesheet" href="/chatbot/chatbot.css?v=3">
+<link rel="stylesheet" href="/chatbot/chatbot.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.qdsystems.ae/#organization","name":"QD Systems","url":"https://www.qdsystems.ae/","logo":"https://www.qdsystems.ae/assets/qd-logo.jpeg","telephone":"+971504611123","areaServed":[{"@type":"City","name":"Dubai"},{"@type":"City","name":"Abu Dhabi"},{"@type":"Country","name":"United Arab Emirates"}]},{"@type":"WebSite","@id":"https://www.qdsystems.ae/#website","url":"https://www.qdsystems.ae/","name":"QD Systems","publisher":{"@id":"https://www.qdsystems.ae/#organization"}},{"@type":"WebPage","@id":"https://www.qdsystems.ae/restaurant-nfc#webpage","url":"https://www.qdsystems.ae/restaurant-nfc","name":"Restaurant NFC Tags & Digital Menus in Dubai, UAE | QD Systems","description":"NFC tags for restaurants and cafés in Dubai and the UAE. One tap opens your digital menu, ordering, table service, loyalty or review page. No app needed.","inLanguage":"en","isPartOf":{"@id":"https://www.qdsystems.ae/#website"},"about":{"@id":"https://www.qdsystems.ae/restaurant-nfc#service"},"breadcrumb":{"@id":"https://www.qdsystems.ae/restaurant-nfc#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.qdsystems.ae/assets/og-card.png"}},{"@type":"Service","@id":"https://www.qdsystems.ae/restaurant-nfc#service","name":"Restaurant and café NFC experiences","serviceType":"NFC tags and digital customer experiences for restaurants and cafés","description":"NFC tags placed at a table, counter or entrance that open a digital menu, ordering flow, table-service request, loyalty experience, review page or another agreed web destination, without requiring a customer app.","provider":{"@id":"https://www.qdsystems.ae/#organization"},"areaServed":{"@type":"Country","name":"United Arab Emirates"},"audience":{"@type":"BusinessAudience","name":"Restaurants, cafés and hospitality businesses"},"url":"https://www.qdsystems.ae/restaurant-nfc","hasOfferCatalog":{"@type":"OfferCatalog","name":"Restaurant NFC","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital menu for cafés"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Ordering and service"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Loyalty and repeat visits"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Reviews and custom actions"}}]}},{"@type":"BreadcrumbList","@id":"https://www.qdsystems.ae/restaurant-nfc#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.qdsystems.ae/"},{"@type":"ListItem","position":2,"name":"Restaurant NFC","item":"https://www.qdsystems.ae/restaurant-nfc"}]},{"@type":"FAQPage","@id":"https://www.qdsystems.ae/restaurant-nfc#faq","mainEntity":[{"@type":"Question","name":"What can an NFC tag do for a restaurant or café?","acceptedAnswer":{"@type":"Answer","text":"A tap can open a digital menu, ordering or loyalty experience, a table-service request, a review page or another agreed web action. The destination is chosen to fit the venue’s customer journey."}},{"@type":"Question","name":"Do customers need to install an app to use the NFC menu?","acceptedAnswer":{"@type":"Answer","text":"QD Systems’ NFC tags open a digital experience without requiring a customer app. A compatible phone with NFC enabled can open the linked web destination."}},{"@type":"Question","name":"Where should NFC tags go in a restaurant or café?","acceptedAnswer":{"@type":"Answer","text":"That depends on how guests use the space. A tag can sit on each table, on the counter, at the entrance or in a takeaway area. Placement is mapped with the venue during setup so the tap is easy to find."}},{"@type":"Question","name":"Can different tables link to different actions?","acceptedAnswer":{"@type":"Answer","text":"QD Systems supports customizable tags and actions. During scoping, the venue can discuss whether table-specific destinations or a shared destination are appropriate."}},{"@type":"Question","name":"Do NFC tags work on every phone?","acceptedAnswer":{"@type":"Answer","text":"A tag opens its linked web destination on a compatible phone with NFC enabled. QD Systems checks the tag and destination on compatible phones and confirms the path is clear in the venue’s setting."}}]}]}</script>
 <script>(function(){var d=document.documentElement;try{var l=localStorage.getItem("qd_lang");if(["en","ar","zh","ru"].indexOf(l)>=0){d.lang=l;d.dir=l==="ar"?"rtl":"ltr"}}catch(e){}try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("qd_nfc_intro")){d.classList.add("qd-intro");sessionStorage.setItem("qd_nfc_intro","1")}}catch(e){}})();</script>
 
@@ -26,7 +26,7 @@
    Signal = ice (the NFC field). Venue = warm amber (table light).
    ════════════════════════════════════════════════════════════════ */
 :root{
-  --ice:#D99AA7;--ice-line:rgba(217,154,167,.32);
+  --ice:#D6D7DD;--ice-line:rgba(214,215,221,0.272);
   --amber:#f3c98e;--amber-soft:rgba(243,201,142,.16);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
@@ -36,7 +36,7 @@ html,body{overflow-x:clip}
 body{position:relative}
 .wrap{width:auto;max-width:1160px;margin-inline:auto;padding-inline:var(--gutter)}
 main{position:relative;z-index:1}
-::selection{background:rgba(217,154,167,.32);color:#fff}
+::selection{background:rgba(214,215,221,0.272);color:#fff}
 :where(a,button,summary,[tabindex]):focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:10px}
 
 /* ─── ambient background: one faint dot grid, static ─── */
@@ -89,7 +89,7 @@ main{position:relative;z-index:1}
 /* the table top: a warm pool of light, drawn flat (no 3D intersections) */
 .nf-table{position:absolute;left:-4%;right:-4%;top:60%;height:38%;border-radius:50%;background:radial-gradient(ellipse 55% 50% at 34% 50%,rgba(243,201,142,.3),rgba(243,201,142,.07) 48%,transparent 72%),repeating-linear-gradient(100deg,rgba(255,255,255,.03) 0 2px,transparent 2px 22px);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 55%,transparent 100%)}
 .nf-field{position:absolute;left:27%;top:80%;width:0;height:0;transform:scaleY(.42)}
-.nf-field i{position:absolute;left:-70px;top:-70px;width:140px;height:140px;border-radius:50%;border:2px solid rgba(217,154,167,.8);opacity:0;transform:scale(.25);animation:nfField 10s var(--ease-out) infinite}
+.nf-field i{position:absolute;left:-70px;top:-70px;width:140px;height:140px;border-radius:50%;border:2px solid rgba(214,215,221,0.68);opacity:0;transform:scale(.25);animation:nfField 10s var(--ease-out) infinite}
 .nf-field i:nth-child(2){animation-delay:.22s}
 .nf-field i:nth-child(3){animation-delay:.44s}
 @keyframes nfField{0%,21%{opacity:0;transform:scale(.25)}23%{opacity:.95}48%,100%{opacity:0;transform:scale(2.4)}}
@@ -109,12 +109,12 @@ main{position:relative;z-index:1}
 .nf-notch{position:absolute;top:6px;left:50%;width:30%;height:7px;margin-left:-15%;border-radius:4px;background:#000;z-index:3}
 .nf-idle{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;animation:nfIdle 10s infinite}
 @keyframes nfIdle{0%,22%{opacity:1;transform:none}27%,92%{opacity:0;transform:scale(.9)}100%{opacity:1;transform:none}}
-.nf-idle-ring{width:46%;aspect-ratio:1;border-radius:50%;border:1px dashed rgba(217,154,167,.5);display:grid;place-items:center}
+.nf-idle-ring{width:46%;aspect-ratio:1;border-radius:50%;border:1px dashed rgba(214,215,221,0.425);display:grid;place-items:center}
 .nf-idle-ring svg{width:52%;height:52%}
-.nf-idle-ring .t-arc{fill:none;stroke:#D99AA7;stroke-width:2.4;stroke-linecap:round}
+.nf-idle-ring .t-arc{fill:none;stroke:#D6D7DD;stroke-width:2.4;stroke-linecap:round}
 .nf-idle-bar{width:44%;height:5px;border-radius:3px;background:rgba(255,255,255,.12)}
 @keyframes nfSpin{to{transform:rotate(1turn)}}
-.nf-flash{position:absolute;inset:0;background:radial-gradient(circle at 30% 100%,rgba(217,154,167,.55),transparent 65%);opacity:0;animation:nfFlash 10s infinite}
+.nf-flash{position:absolute;inset:0;background:radial-gradient(circle at 30% 100%,rgba(214,215,221,0.468),transparent 65%);opacity:0;animation:nfFlash 10s infinite}
 @keyframes nfFlash{0%,22%{opacity:0}25%{opacity:1}34%,100%{opacity:0}}
 .nf-menu{position:absolute;inset:0;padding:22% 9% 9%;display:flex;flex-direction:column;gap:5.5%}
 .nf-menu > *{opacity:0;animation:nfRow 10s var(--ease-out) infinite}
@@ -130,12 +130,12 @@ main{position:relative;z-index:1}
 .nf-m-item:nth-of-type(4){animation-delay:.46s!important}
 .nf-m-item:nth-of-type(5){animation-delay:.6s!important}
 .nf-m-img{aspect-ratio:1;border-radius:9px;background:radial-gradient(circle at 35% 35%,rgba(243,201,142,.75),rgba(243,201,142,.12) 46%,transparent 62%),linear-gradient(140deg,#2a221a,#141210)}
-.nf-m-item:nth-of-type(4) .nf-m-img{background:radial-gradient(circle at 60% 40%,rgba(217,154,167,.6),transparent 55%),linear-gradient(140deg,#1b2140,#11131d)}
+.nf-m-item:nth-of-type(4) .nf-m-img{background:radial-gradient(circle at 60% 40%,rgba(214,215,221,0.51),transparent 55%),linear-gradient(140deg,#1b2140,#11131d)}
 .nf-m-lines{display:grid;gap:6px}
 .nf-m-lines i{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.2)}
 .nf-m-lines i+i{width:64%;height:4px;background:rgba(255,255,255,.1)}
 .nf-m-cta{margin-top:auto;height:24px;border-radius:9px;background:var(--silver);animation-delay:.74s!important}
-.nf-toast{position:absolute;left:8%;right:8%;top:10%;display:flex;align-items:center;gap:7px;padding:7px 9px;border-radius:11px;background:rgba(28,30,40,.96);border:1px solid rgba(217,154,167,.35);opacity:0;transform:translateY(-14px);animation:nfToast 10s var(--ease-out) infinite;z-index:2}
+.nf-toast{position:absolute;left:8%;right:8%;top:10%;display:flex;align-items:center;gap:7px;padding:7px 9px;border-radius:11px;background:rgba(28,30,40,.96);border:1px solid rgba(214,215,221,0.297);opacity:0;transform:translateY(-14px);animation:nfToast 10s var(--ease-out) infinite;z-index:2}
 .nf-toast b{flex:none;width:14px;height:14px;border-radius:50%;background:var(--ice);position:relative}
 .nf-toast b::after{content:"";position:absolute;left:5px;top:2.5px;width:3px;height:6px;border:solid #0b0b0e;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
 .nf-toast i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.3)}
@@ -156,7 +156,7 @@ main{position:relative;z-index:1}
 .nf-card:hover{border-color:rgba(255,255,255,.22)}
 .nf-ill{position:relative;height:168px;border-bottom:1px solid rgba(255,255,255,.07);overflow:hidden;direction:ltr}
 .nf-card-body{padding:20px 20px 24px}
-.nf-idx{display:block;font:500 11px/1 var(--mono);color:#D99AA7;letter-spacing:.12em;margin-bottom:12px}
+.nf-idx{display:block;font:500 11px/1 var(--mono);color:#D6D7DD;letter-spacing:.12em;margin-bottom:12px}
 .nf-card h3{margin:0 0 10px;font-size:1.3rem}
 .nf-card p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .nf-dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
@@ -175,7 +175,7 @@ main{position:relative;z-index:1}
 .ill-tag{position:absolute;left:50%;top:62px;margin-left:-112px;width:56px;height:56px;border-radius:15px;background:linear-gradient(150deg,#26262c,#111114);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center}
 .ill-tag svg{width:28px;height:28px}
 .ill-tag .t-arc{fill:none;stroke:#dfe6fb;stroke-width:2.4;stroke-linecap:round}
-.ill-tag::before,.ill-tag::after{content:"";position:absolute;inset:-1px;border-radius:15px;border:1px solid rgba(217,154,167,.6);animation:nfPing 2.6s var(--ease-out) infinite}
+.ill-tag::before,.ill-tag::after{content:"";position:absolute;inset:-1px;border-radius:15px;border:1px solid rgba(214,215,221,0.51);animation:nfPing 2.6s var(--ease-out) infinite}
 .ill-tag::after{animation-delay:1.3s}
 @keyframes nfPing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
 /* card 2: order + service */
@@ -184,7 +184,7 @@ main{position:relative;z-index:1}
 .ill-ticket i{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.14)}
 .ill-ticket i:first-child{width:50%;height:8px;background:var(--silver)}
 .ill-ticket i:nth-child(3){width:80%}.ill-ticket i:nth-child(4){width:60%}
-.ill-ticket i:last-child{height:16px;margin-top:4px;border-radius:7px;background:rgba(217,154,167,.18);border:1px solid rgba(217,154,167,.4)}
+.ill-ticket i:last-child{height:16px;margin-top:4px;border-radius:7px;background:rgba(214,215,221,0.153);border:1px solid rgba(214,215,221,0.34)}
 @keyframes nfTicket{0%,15%{transform:translateY(0)}40%,70%{transform:translateY(-8px)}100%{transform:translateY(0)}}
 .ill-bell{position:absolute;left:50%;top:58px;margin-left:46px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(243,201,142,.1);border:1px solid rgba(243,201,142,.4)}
 .ill-bell svg{width:26px;height:26px;fill:none;stroke:var(--amber);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transform-origin:50% 20%;animation:nfRing 5s ease-in-out infinite}
@@ -198,7 +198,7 @@ main{position:relative;z-index:1}
 .ill-stamps b{aspect-ratio:1;border-radius:50%;border:1px dashed rgba(255,255,255,.22);position:relative}
 .ill-stamps b::after{content:"";position:absolute;inset:3px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--amber) 55%,#b98b4f);transform:scale(0);animation:nfStamp 6s var(--d) var(--ease-out) infinite}
 @keyframes nfStamp{0%{transform:scale(0)}8%,86%{transform:scale(1)}94%,100%{transform:scale(0)}}
-.ill-stamps b:last-child{border-color:rgba(217,154,167,.5)}
+.ill-stamps b:last-child{border-color:rgba(214,215,221,0.425)}
 .ill-stamps b:last-child::after{background:radial-gradient(circle at 35% 30%,#fff,var(--ice) 60%)}
 /* card 4: review */
 .ill-review{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px}
@@ -235,7 +235,7 @@ main{position:relative;z-index:1}
 .nf-step h3{margin:0 0 8px;font-size:1.3rem}
 .nf-step p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .nf-motion .nf-step:not(.is-on) .nf-step-card{opacity:.45}
-.nf-step.is-on .nf-node{border-color:rgba(217,154,167,.6);background:#151a2c;color:#fff;transform:scale(1.06)}
+.nf-step.is-on .nf-node{border-color:rgba(214,215,221,0.51);background:#151a2c;color:#fff;transform:scale(1.06)}
 .nf-step.is-on .nf-step-card{border-color:rgba(255,255,255,.2)}
 .nf-stage{display:none}
 
@@ -253,7 +253,7 @@ main{position:relative;z-index:1}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;list-style:none;font:600 1.06rem/1.4 "Space Grotesk",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(currentColor,currentColor) center/11px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 11px no-repeat;color:#dfe2ea;transition:transform .4s var(--ease-out),background-color .3s}
-.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(217,154,167,.12)}
+.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(214,215,221,0.102)}
 .faq details p{margin:0;padding:0 0 20px;color:var(--muted);font-size:1rem;line-height:1.7;max-width:68ch}
 .faq details[open] p{animation:nfAns .45s var(--ease-out)}
 @keyframes nfAns{from{opacity:0;transform:translateY(-6px)}}
@@ -340,7 +340,7 @@ html:not([lang="en"]) .nf-en-only{display:none!important}
 /* stage frames (desktop) */
 .nf-frame{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96);transition:opacity .55s var(--ease-out),transform .7s var(--ease-out)}
 .nf-stage[data-active="1"] [data-frame="1"],.nf-stage[data-active="2"] [data-frame="2"],.nf-stage[data-active="3"] [data-frame="3"],.nf-stage[data-active="4"] [data-frame="4"]{opacity:1;transform:none}
-.nf-stage-count{position:absolute;inset-inline-start:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D99AA7;z-index:2}
+.nf-stage-count{position:absolute;inset-inline-start:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D6D7DD;z-index:2}
 .nf-stage-count b{color:#fff;font-weight:500}
 .nf-stage-bar{position:absolute;left:18px;right:18px;bottom:16px;height:2px;background:rgba(255,255,255,.08);border-radius:2px;z-index:2}
 .nf-stage-bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--sp,.25));background:linear-gradient(90deg,var(--ice),#fff);border-radius:2px;transition:transform .6s var(--ease-out)}
@@ -349,7 +349,7 @@ html:not([lang="en"]) .nf-en-only{display:none!important}
 .fr-actions span{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;background:#121218;border:1px solid rgba(255,255,255,.1);transform:scale(.8);opacity:.3;transition:transform .5s var(--ease-out),opacity .5s,border-color .4s,background .4s}
 .fr-actions svg{width:28px;height:28px;fill:none;stroke:#dfe4f3;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 [data-active="1"] .fr-actions span{transform:none;opacity:1}
-[data-active="1"] .fr-actions span:nth-child(1){border-color:rgba(217,154,167,.7);background:#151a2c}
+[data-active="1"] .fr-actions span:nth-child(1){border-color:rgba(214,215,221,0.595);background:#151a2c}
 .fr-actions span:nth-child(2){transition-delay:.06s}.fr-actions span:nth-child(3){transition-delay:.12s}.fr-actions span:nth-child(4){transition-delay:.18s}.fr-actions span:nth-child(5){transition-delay:.24s}.fr-actions span:nth-child(6){transition-delay:.3s}
 /* 2 — placement */
 .fr-plan{width:70%;aspect-ratio:16/10;position:relative}
@@ -373,7 +373,7 @@ html:not([lang="en"]) .nf-en-only{display:none!important}
 .fr-c-page i:last-child{height:16px;border-radius:7px;background:var(--silver);margin-top:4px}
 /* 4 — test */
 .fr-test{position:relative;width:110px;aspect-ratio:9/18;border-radius:20px;border:1px solid rgba(255,255,255,.2);background:#0d0d11;display:grid;place-items:center}
-.fr-check{width:52px;height:52px;border-radius:50%;background:rgba(217,154,167,.12);border:1px solid rgba(217,154,167,.5);display:grid;place-items:center}
+.fr-check{width:52px;height:52px;border-radius:50%;background:rgba(214,215,221,0.102);border:1px solid rgba(214,215,221,0.425);display:grid;place-items:center}
 .fr-check svg{width:24px;height:24px}
 .fr-check path{fill:none;stroke:var(--ice);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s .25s var(--ease-out)}
 [data-active="4"] .fr-check path{stroke-dashoffset:0}
@@ -475,7 +475,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 @keyframes mxTapRing{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(3.4)}}
 @media(min-width:921px){.mx-checks .mx-item{min-height:0;padding-block:22px}}
 </style>
-<link rel="stylesheet" href="/assets/brand.css?v=13">
+<link rel="stylesheet" href="/assets/brand.css?v=14">
 </head>
 <body data-service-page="nfc">
 

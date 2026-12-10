@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/service-pages.css">
 <link rel="stylesheet" href="/assets/service-header.css">
-<link rel="stylesheet" href="/chatbot/chatbot.css?v=3">
+<link rel="stylesheet" href="/chatbot/chatbot.css?v=4">
 <script>(function(){var d=document.documentElement;try{var l=localStorage.getItem("qd_lang");if(["en","ar","zh","ru"].indexOf(l)>=0){d.lang=l;d.dir=l==="ar"?"rtl":"ltr"}}catch(e){}try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("qd_ai_intro")){d.classList.add("qd-intro");sessionStorage.setItem("qd_ai_intro","1")}}catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.qdsystems.ae/#organization","name":"QD Systems","url":"https://www.qdsystems.ae/","logo":"https://www.qdsystems.ae/assets/qd-logo.jpeg","telephone":"+971504611123","areaServed":[{"@type":"City","name":"Dubai"},{"@type":"City","name":"Abu Dhabi"},{"@type":"Country","name":"United Arab Emirates"}]},{"@type":"WebSite","@id":"https://www.qdsystems.ae/#website","url":"https://www.qdsystems.ae/","name":"QD Systems","publisher":{"@id":"https://www.qdsystems.ae/#organization"}},{"@type":"WebPage","@id":"https://www.qdsystems.ae/ai-automation#webpage","url":"https://www.qdsystems.ae/ai-automation","name":"AI Chatbots & Business Automation in Dubai, UAE | QD Systems","description":"AI chatbots and business automation for companies in Dubai and the UAE: answer customer questions, capture leads, run WhatsApp flows and booking requests.","inLanguage":"en","isPartOf":{"@id":"https://www.qdsystems.ae/#website"},"about":{"@id":"https://www.qdsystems.ae/ai-automation#service"},"breadcrumb":{"@id":"https://www.qdsystems.ae/ai-automation#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.qdsystems.ae/assets/og-card.png"}},{"@type":"Service","@id":"https://www.qdsystems.ae/ai-automation#service","name":"AI chatbots and business automation","serviceType":"AI chat assistants and business automation workflows","description":"AI chat for common customer questions, lead capture and routing, booking requests and WhatsApp flows, planned around each business's information and team handoffs.","provider":{"@id":"https://www.qdsystems.ae/#organization"},"areaServed":{"@type":"Country","name":"United Arab Emirates"},"url":"https://www.qdsystems.ae/ai-automation","hasOfferCatalog":{"@type":"OfferCatalog","name":"AI chat and automation","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chat for common customer questions"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lead capture and routing"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking request automation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"WhatsApp flows and repetitive-step automation"}}]}},{"@type":"BreadcrumbList","@id":"https://www.qdsystems.ae/ai-automation#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.qdsystems.ae/"},{"@type":"ListItem","position":2,"name":"AI chat and automation","item":"https://www.qdsystems.ae/ai-automation"}]},{"@type":"FAQPage","@id":"https://www.qdsystems.ae/ai-automation#faq","mainEntity":[{"@type":"Question","name":"What can an AI chatbot do for a business?","acceptedAnswer":{"@type":"Answer","text":"A chatbot can answer common questions, capture lead details or help a visitor request a booking using configured information and workflows. Suitable tasks and handoffs should be agreed for the project."}},{"@type":"Question","name":"Can a chatbot support WhatsApp or booking enquiries?","acceptedAnswer":{"@type":"Answer","text":"QD Systems offers WhatsApp flows, lead capture, AI chat and booking. Integrations and the exact enquiry flow depend on the business’s tools and agreed scope."}},{"@type":"Question","name":"Does an AI chatbot replace my team?","acceptedAnswer":{"@type":"Answer","text":"No. The workflow is planned so the assistant handles agreed tasks and a person can take over the cases it cannot resolve. Handoff points are defined during scoping, before anything is built."}},{"@type":"Question","name":"How do you make business automation useful?","acceptedAnswer":{"@type":"Answer","text":"Start with a repeated task or handoff, clarify required information and recipients, then agree the steps and exceptions. A person should handle cases the workflow cannot resolve."}},{"@type":"Question","name":"Can I try an AI assistant before starting a project?","acceptedAnswer":{"@type":"Answer","text":"Yes. The QD Systems website has a live assistant demo you can try to get a feel for an AI chat experience before discussing your own use case."}}]}]}</script>
 
@@ -25,8 +25,8 @@
    enhance. Motion animates transform/opacity (+ SVG dash) only.
    ════════════════════════════════════════════════════════════════ */
 :root{
-  --sig:#D99AA7;--sig-soft:rgba(217,154,167,.14);--sig-line:rgba(217,154,167,.3);
-  --ice:#D99AA7;
+  --sig:#D6D7DD;--sig-soft:rgba(214,215,221,0.119);--sig-line:rgba(214,215,221,0.255);
+  --ice:#D6D7DD;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
   --gutter:max(18px,env(safe-area-inset-left),env(safe-area-inset-right));
@@ -36,7 +36,7 @@ html,body{overflow-x:clip}
 body{position:relative}
 .wrap{width:auto;max-width:1160px;margin-inline:auto;padding-inline:var(--gutter)}
 main{position:relative;z-index:1}
-::selection{background:rgba(217,154,167,.3);color:#fff}
+::selection{background:rgba(214,215,221,0.255);color:#fff}
 :where(a,button,summary,[tabindex]):focus-visible{outline:2px solid var(--sig);outline-offset:3px;border-radius:10px}
 
 /* ─── ambient background: one faint dot grid, static ─── */
@@ -87,9 +87,9 @@ main{position:relative;z-index:1}
 .ai-scene-float{will-change:transform}
 .ai-scene{position:relative;width:100%;max-width:560px;margin-inline:auto;aspect-ratio:400/360;direction:ltr;perspective:1200px}
 .ai-rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(10deg + var(--ry,0deg))) rotateY(var(--rx,0deg))}
-.ai-floor{position:absolute;inset:4% 0;border-radius:28px;background-image:linear-gradient(rgba(217,154,167,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(217,154,167,.09) 1px,transparent 1px);background-size:25px 25px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 25%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 50%,#000 25%,transparent 70%);transform:translateZ(-60px)}
+.ai-floor{position:absolute;inset:4% 0;border-radius:28px;background-image:linear-gradient(rgba(214,215,221,0.076) 1px,transparent 1px),linear-gradient(90deg,rgba(214,215,221,0.076) 1px,transparent 1px);background-size:25px 25px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 25%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 50%,#000 25%,transparent 70%);transform:translateZ(-60px)}
 .ai-edges{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.ai-edges .e-base{fill:none;stroke:rgba(217,154,167,.26);stroke-width:1.3;stroke-dasharray:3 5}
+.ai-edges .e-base{fill:none;stroke:rgba(214,215,221,0.221);stroke-width:1.3;stroke-dasharray:3 5}
 .ai-edges .e-glow,.ai-edges .e-run{fill:none;stroke-linecap:round;stroke-dasharray:14 200;stroke-dashoffset:14;opacity:0;animation:aiRun var(--loop) var(--d,0s) linear infinite}
 .ai-edges .e-glow{display:none}
 .ai-edges .e-run{stroke:#e9fbff;stroke-width:2}
@@ -97,17 +97,17 @@ main{position:relative;z-index:1}
 .ai-node{position:absolute;left:var(--x);top:var(--y);width:0;height:0}
 .ai-node-in{position:absolute;left:0;top:0;transform:translate(-50%,-26px);display:flex;flex-direction:column;align-items:center;gap:7px;width:120px}
 .ai-ic{position:relative;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#0f1015;border:1px solid rgba(255,255,255,.15);box-shadow:0 10px 24px rgba(0,0,0,.4)}
-.ai-ic::after{content:"";position:absolute;inset:-1px;border-radius:inherit;border:1px solid rgba(217,154,167,.6);opacity:0;animation:aiLit var(--loop) var(--d,0s) ease infinite}
+.ai-ic::after{content:"";position:absolute;inset:-1px;border-radius:inherit;border:1px solid rgba(214,215,221,0.51);opacity:0;animation:aiLit var(--loop) var(--d,0s) ease infinite}
 .ai-ic svg{width:22px;height:22px;fill:none;stroke:#e7ecf6;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .ai-lbl{font:500 10px/1.2 var(--mono);color:#cbd6e6;letter-spacing:.02em;text-align:center;white-space:nowrap;padding:3px 7px;border-radius:7px;background:rgba(10,11,15,.8)}
-.ai-sub{display:block;font-size:8.5px;color:#D99AA7;margin-top:2px}
+.ai-sub{display:block;font-size:8.5px;color:#D6D7DD;margin-top:2px}
 @keyframes aiLit{0%{opacity:0}4%{opacity:1}55%{opacity:1}64%,100%{opacity:0}}
 .ai-badge{position:absolute;top:-7px;right:-9px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;display:grid;place-items:center;background:var(--silver);color:#0b0b0e;font:700 10px/1 Inter,sans-serif;box-shadow:0 6px 16px rgba(0,0,0,.5);opacity:0;transform:scale(.4);animation:aiPop var(--loop) var(--d,0s) var(--ease-out) infinite}
 @keyframes aiPop{0%{opacity:0;transform:scale(.4)}5%{opacity:1;transform:none}55%{opacity:1;transform:none}62%,100%{opacity:0;transform:scale(.6)}}
 /* core */
 .ai-node--core .ai-node-in{transform:translate(-50%,-46px)}
 .ai-core{position:relative;width:92px;height:92px;display:grid;place-items:center}
-.ai-core::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(217,154,167,.9),#fff,transparent 55%);-webkit-mask:radial-gradient(circle,transparent 63%,#000 64.5%);mask:radial-gradient(circle,transparent 63%,#000 64.5%);opacity:.5}
+.ai-core::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(214,215,221,0.765),#fff,transparent 55%);-webkit-mask:radial-gradient(circle,transparent 63%,#000 64.5%);mask:radial-gradient(circle,transparent 63%,#000 64.5%);opacity:.5}
 .ai-core-disc{position:absolute;inset:9px;border-radius:50%;background:#0e1016;border:1px solid rgba(255,255,255,.12)}
 .ai-core img{position:relative;width:40px;height:40px;border-radius:11px;object-fit:cover}
 .ai-think{display:none!important;position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);display:flex;gap:3px;padding:5px 7px;border-radius:9px;background:#16181f;border:1px solid rgba(255,255,255,.12);opacity:0;animation:aiThink var(--loop) 1.5s ease infinite}
@@ -118,7 +118,7 @@ main{position:relative;z-index:1}
 @keyframes aiSpin{to{transform:rotate(1turn)}}
 /* incoming message */
 .ai-msg{position:absolute;left:3%;top:1%;max-width:62%;padding:9px 12px;border-radius:14px 14px 14px 4px;background:rgba(24,27,36,.95);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 24px rgba(0,0,0,.4);font:500 11.5px/1.35 Inter,sans-serif;color:#eef2f8;opacity:0;transform:translateY(8px) scale(.92);transform-origin:0 100%;animation:aiMsg var(--loop) ease infinite}
-.ai-msg b{display:block;font:500 8.5px/1 var(--mono);color:#D99AA7;letter-spacing:.08em;margin-bottom:5px}
+.ai-msg b{display:block;font:500 8.5px/1 var(--mono);color:#D6D7DD;letter-spacing:.08em;margin-bottom:5px}
 @keyframes aiMsg{0%{opacity:0;transform:translateY(8px) scale(.92)}5%{opacity:1;transform:none}78%{opacity:1;transform:none}86%,100%{opacity:0;transform:translateY(-6px)}}
 
 /* ─── use cases: swipe carousel on phones, bento on desktop ─── */
@@ -129,7 +129,7 @@ main{position:relative;z-index:1}
 .ai-card:hover{border-color:rgba(255,255,255,.22)}
 .ai-ill{position:relative;height:168px;border-bottom:1px solid rgba(255,255,255,.07);overflow:hidden;direction:ltr}
 .ai-card-body{padding:20px 20px 24px}
-.ai-idx{display:block;font:500 11px/1 var(--mono);color:#D99AA7;letter-spacing:.12em;margin-bottom:12px}
+.ai-idx{display:block;font:500 11px/1 var(--mono);color:#D6D7DD;letter-spacing:.12em;margin-bottom:12px}
 .ai-card h3{margin:0 0 10px;font-size:1.3rem}
 .ai-card p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .ai-dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
@@ -141,7 +141,7 @@ main{position:relative;z-index:1}
 .ill-chat>span{display:block;max-width:72%;padding:8px 11px;border-radius:12px;font:500 10.5px/1.3 Inter,sans-serif;opacity:0;transform:translateY(8px);animation:aiChatIn 6s var(--ease-out) infinite}
 .ill-chat .q{align-self:flex-end;background:rgba(255,255,255,.1);color:#eef1f7;border-bottom-right-radius:4px}
 .ill-chat .a span{display:inline}
-.ill-chat .a{align-self:flex-start;background:linear-gradient(140deg,rgba(217,154,167,.2),rgba(217,154,167,.06));border:1px solid rgba(217,154,167,.25);color:#e6f8ff;border-bottom-left-radius:4px;animation-delay:1.1s}
+.ill-chat .a{align-self:flex-start;background:linear-gradient(140deg,rgba(214,215,221,0.17),rgba(214,215,221,0.051));border:1px solid rgba(214,215,221,0.212);color:#e6f8ff;border-bottom-left-radius:4px;animation-delay:1.1s}
 .ill-chat .a i{display:block;height:6px;border-radius:3px;background:rgba(230,248,255,.35);margin-top:5px;width:80%}
 .ill-chat .a i+i{width:55%}
 @keyframes aiChatIn{0%{opacity:0;transform:translateY(8px)}10%{opacity:1;transform:none}80%{opacity:1;transform:none}92%,100%{opacity:0;transform:none}}
@@ -156,8 +156,8 @@ main{position:relative;z-index:1}
 .ill-route .p-base{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.5;stroke-dasharray:4 6}
 .ill-route .p-run{fill:none;stroke:var(--sig);stroke-width:2;stroke-linecap:round;stroke-dasharray:22 200;stroke-dashoffset:22;animation:aiRoute 6s 1.1s linear infinite}
 @keyframes aiRoute{0%{stroke-dashoffset:22;opacity:1}22%{stroke-dashoffset:-100;opacity:1}23%,100%{opacity:0;stroke-dashoffset:-100}}
-.ill-inbox{position:absolute;right:22px;top:96px;padding:9px 12px;border-radius:10px;background:var(--silver);color:#111;font:600 10.5px/1 "Space Grotesk",sans-serif;box-shadow:0 0 0 0 rgba(217,154,167,.5);animation:aiPing 6s 2.4s ease-out infinite}
-@keyframes aiPing{0%{box-shadow:0 0 0 0 rgba(217,154,167,.55)}18%,100%{box-shadow:0 0 0 14px rgba(217,154,167,0)}}
+.ill-inbox{position:absolute;right:22px;top:96px;padding:9px 12px;border-radius:10px;background:var(--silver);color:#111;font:600 10.5px/1 "Space Grotesk",sans-serif;box-shadow:0 0 0 0 rgba(214,215,221,0.425);animation:aiPing 6s 2.4s ease-out infinite}
+@keyframes aiPing{0%{box-shadow:0 0 0 0 rgba(214,215,221,0.468)}18%,100%{box-shadow:0 0 0 14px rgba(214,215,221,0.0)}}
 /* ill 3: booking */
 .ill-cal{position:absolute;left:50%;top:22px;width:190px;margin-left:-95px;padding:11px;border-radius:12px;background:#0e0f14;border:1px solid rgba(255,255,255,.12)}
 .ill-cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font:500 9px/1 var(--mono);color:#9fb2c4}
@@ -165,11 +165,11 @@ main{position:relative;z-index:1}
 .ill-cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .ill-cal-g i{aspect-ratio:1;border-radius:5px;background:rgba(255,255,255,.06)}
 .ill-cal-g i.off{opacity:.35}
-.ill-cal-g i.pick{background:rgba(217,154,167,.12);box-shadow:inset 0 0 0 1px rgba(217,154,167,.55);animation:aiPick 6s var(--ease-out) infinite}
-@keyframes aiPick{0%,12%{background:rgba(255,255,255,.06);box-shadow:none}20%,82%{background:#dff6ff;box-shadow:0 0 14px rgba(217,154,167,.6)}94%,100%{background:rgba(255,255,255,.06);box-shadow:none}}
+.ill-cal-g i.pick{background:rgba(214,215,221,0.102);box-shadow:inset 0 0 0 1px rgba(214,215,221,0.468);animation:aiPick 6s var(--ease-out) infinite}
+@keyframes aiPick{0%,12%{background:rgba(255,255,255,.06);box-shadow:none}20%,82%{background:#dff6ff;box-shadow:0 0 14px rgba(214,215,221,0.51)}94%,100%{background:rgba(255,255,255,.06);box-shadow:none}}
 .ill-slot{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px}
 .ill-slot span{padding:6px 9px;border-radius:8px;border:1px solid rgba(255,255,255,.14);font:500 9.5px/1 var(--mono);color:#cbd5e3;opacity:0;animation:aiSlot 6s var(--ease-out) infinite}
-.ill-slot span:nth-child(1){animation-delay:.9s}.ill-slot span:nth-child(2){animation-delay:1.05s;border-color:rgba(217,154,167,.6);color:#fff}.ill-slot span:nth-child(3){animation-delay:1.2s}
+.ill-slot span:nth-child(1){animation-delay:.9s}.ill-slot span:nth-child(2){animation-delay:1.05s;border-color:rgba(214,215,221,0.51);color:#fff}.ill-slot span:nth-child(3){animation-delay:1.2s}
 @keyframes aiSlot{0%{opacity:0;transform:translateY(6px)}10%,70%{opacity:1;transform:none}82%,100%{opacity:0}}
 /* ill 4: chained steps */
 .ill-chain{position:absolute;inset:0;width:100%;height:100%}
@@ -178,7 +178,7 @@ main{position:relative;z-index:1}
 @keyframes aiChain{0%{stroke-dashoffset:18}60%,100%{stroke-dashoffset:-100}}
 .ill-chain rect{fill:#0f1015;stroke:rgba(255,255,255,.22);stroke-width:1.2;animation:aiStep 5s ease infinite}
 .ill-chain rect:nth-of-type(2){animation-delay:1s}.ill-chain rect:nth-of-type(3){animation-delay:2s}.ill-chain rect:nth-of-type(4){animation-delay:3s}
-@keyframes aiStep{0%,100%{stroke:rgba(255,255,255,.22)}8%,30%{stroke:#D99AA7}}
+@keyframes aiStep{0%,100%{stroke:rgba(255,255,255,.22)}8%,30%{stroke:#D6D7DD}}
 .ill-chain text{font:500 8.5px var(--mono);fill:#9fb2c4}
 /* illustrations are static: a finished state, no loops */
 /* card illustrations loop only while their card is on screen (JS toggles .is-live; no JS = they just run) */
@@ -212,7 +212,7 @@ main{position:relative;z-index:1}
 .ai-step h3{margin:0 0 8px;font-size:1.3rem}
 .ai-step p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .ai-motion .ai-step:not(.is-on) .ai-step-card{opacity:.45}
-.ai-step.is-on .ai-snode{border-color:rgba(217,154,167,.65);background:#102029;color:#fff;transform:scale(1.06);box-shadow:0 0 0 5px rgba(217,154,167,.08)}
+.ai-step.is-on .ai-snode{border-color:rgba(214,215,221,0.552);background:#102029;color:#fff;transform:scale(1.06);box-shadow:0 0 0 5px rgba(214,215,221,0.068)}
 .ai-step.is-on .ai-step-card{border-color:rgba(255,255,255,.2)}
 .ai-stage{display:none}
 
@@ -224,7 +224,7 @@ main{position:relative;z-index:1}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;list-style:none;font:600 1.06rem/1.4 "Space Grotesk",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(currentColor,currentColor) center/11px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 11px no-repeat;color:#dfe2ea;transition:transform .4s var(--ease-out),background-color .3s}
-.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(217,154,167,.12)}
+.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(214,215,221,0.102)}
 .faq details p{margin:0;padding:0 0 20px;color:var(--muted);font-size:1rem;line-height:1.7;max-width:68ch}
 .faq details[open] p{animation:aiAns .45s var(--ease-out)}
 @keyframes aiAns{from{opacity:0;transform:translateY(-6px)}}
@@ -311,7 +311,7 @@ html:not([lang="en"]) .ai-en-only{display:none!important}
 /* stage frames (desktop) */
 .ai-frame{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96);transition:opacity .55s var(--ease-out),transform .7s var(--ease-out)}
 .ai-stage[data-active="1"] [data-frame="1"],.ai-stage[data-active="2"] [data-frame="2"],.ai-stage[data-active="3"] [data-frame="3"],.ai-stage[data-active="4"] [data-frame="4"]{opacity:1;transform:none}
-.ai-stage-count{position:absolute;left:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D99AA7;z-index:2}
+.ai-stage-count{position:absolute;left:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D6D7DD;z-index:2}
 .ai-stage-count b{color:#fff;font-weight:500}
 .ai-stage-bar{position:absolute;left:18px;right:18px;bottom:16px;height:2px;background:rgba(255,255,255,.08);border-radius:2px;z-index:2}
 .ai-stage-bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--sp,.25));background:linear-gradient(90deg,var(--sig),#fff);border-radius:2px;transition:transform .6s var(--ease-out)}
@@ -319,22 +319,22 @@ html:not([lang="en"]) .ai-en-only{display:none!important}
 .fr-pick{width:62%;display:grid;gap:10px}
 .fr-pick div{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:#121218;border:1px solid rgba(255,255,255,.1);font:500 11px/1 var(--mono);color:#a7b4c4;transition:transform .6s var(--ease-out),border-color .5s,background .5s,color .5s}
 .fr-pick div::before{content:"";width:8px;height:8px;border-radius:50%;border:1px solid rgba(255,255,255,.35);transition:background .5s,border-color .5s}
-[data-active="1"] .fr-pick div:nth-child(2){transform:scale(1.06);border-color:rgba(217,154,167,.6);background:#102029;color:#fff;transition-delay:.25s}
+[data-active="1"] .fr-pick div:nth-child(2){transform:scale(1.06);border-color:rgba(214,215,221,0.51);background:#102029;color:#fff;transition-delay:.25s}
 [data-active="1"] .fr-pick div:nth-child(2)::before{background:var(--sig);border-color:var(--sig);transition-delay:.25s}
 /* f2: prepare information */
 .fr-doc{width:56%;padding:20px;border-radius:14px;background:#121218;border:1px solid rgba(255,255,255,.12);display:grid;gap:10px}
 .fr-doc span{display:flex;align-items:center;gap:10px}
-.fr-doc em{flex:none;width:74px;font:500 9px/1 var(--mono);font-style:normal;color:#D99AA7;letter-spacing:.06em}
+.fr-doc em{flex:none;width:74px;font:500 9px/1 var(--mono);font-style:normal;color:#D6D7DD;letter-spacing:.06em}
 .fr-doc i{flex:1;display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.14);transform-origin:0 50%;transform:scaleX(0);transition:transform .8s var(--ease-out)}
 [data-active="2"] .fr-doc i{transform:scaleX(1)}
 .fr-doc span:nth-child(2) i{transition-delay:.15s}.fr-doc span:nth-child(3) i{transition-delay:.3s}.fr-doc span:nth-child(4) i{transition-delay:.45s}
 /* f3: map questions & handoffs */
 .fr-map{width:78%;height:auto;overflow:visible}
-.fr-map path{fill:none;stroke:rgba(217,154,167,.7);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s var(--ease-out)}
+.fr-map path{fill:none;stroke:rgba(214,215,221,0.595);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s var(--ease-out)}
 [data-active="3"] .fr-map path{stroke-dashoffset:0}
 .fr-map path:nth-of-type(2){transition-delay:.25s}.fr-map path:nth-of-type(3){transition-delay:.4s}
 .fr-map rect{fill:#121218;stroke:rgba(255,255,255,.2)}
-.fr-map .dia{fill:#102029;stroke:rgba(217,154,167,.7)}
+.fr-map .dia{fill:#102029;stroke:rgba(214,215,221,0.595)}
 .fr-map text{font:500 10px var(--mono);fill:#d4dde8;text-anchor:middle}
 /* f4: test scenarios */
 .fr-list{width:62%;display:grid;gap:10px}
@@ -442,7 +442,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 @keyframes mxTapRing{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(3.4)}}
 @media(min-width:921px){.mx-checks .mx-item{min-height:0;padding-block:22px}}
 </style>
-<link rel="stylesheet" href="/assets/brand.css?v=13">
+<link rel="stylesheet" href="/assets/brand.css?v=14">
 </head>
 <body data-service-page="automation">
 

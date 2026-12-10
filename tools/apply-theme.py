@@ -7,7 +7,7 @@ Safe to run more than once. Run after editing the footer or nav on index.html:
 import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME = '<link rel="stylesheet" href="/assets/brand.css?v=13">'
+THEME = '<link rel="stylesheet" href="/assets/brand.css?v=14">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),
@@ -80,12 +80,12 @@ def set_theme_link(s):
 
 
 def bump_chat(s):
-    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=3"', s)
+    s = re.sub(r'/chatbot/chatbot\.css(\?v=\d+)?"', '/chatbot/chatbot.css?v=4"', s)
     return re.sub(r'/chatbot/chatbot\.js(\?v=\d+)?"', '/chatbot/chatbot.js?v=2"', s)
 
 
-ACC = (217, 154, 167)      # --blue-hi
-MUTED = (176, 150, 158)    # muted pink-grey for small counters and notes
+ACC = (214, 215, 221)      # silver highlight
+MUTED = (160, 161, 168)    # muted grey for small counters and notes
 
 
 def _is_cool(r, g, b):
@@ -104,7 +104,7 @@ def recolor(text):
     def hx(m):
         h = m.group(1)
         r, g, b = int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
-        return '#D99AA7' if _is_cool(r, g, b) else m.group(0)
+        return '#D6D7DD' if _is_cool(r, g, b) else m.group(0)
     return re.sub(r'#([0-9a-fA-F]{6})\b', hx, text)
 
 

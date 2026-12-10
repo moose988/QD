@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/service-pages.css">
 <link rel="stylesheet" href="/assets/service-header.css">
-<link rel="stylesheet" href="/chatbot/chatbot.css?v=3">
+<link rel="stylesheet" href="/chatbot/chatbot.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.qdsystems.ae/#organization","name":"QD Systems","url":"https://www.qdsystems.ae/","logo":"https://www.qdsystems.ae/assets/qd-logo.jpeg","telephone":"+971504611123","areaServed":[{"@type":"City","name":"Dubai"},{"@type":"City","name":"Abu Dhabi"},{"@type":"Country","name":"United Arab Emirates"}]},{"@type":"WebSite","@id":"https://www.qdsystems.ae/#website","url":"https://www.qdsystems.ae/","name":"QD Systems","publisher":{"@id":"https://www.qdsystems.ae/#organization"}},{"@type":"WebPage","@id":"https://www.qdsystems.ae/business-dashboards#webpage","url":"https://www.qdsystems.ae/business-dashboards","name":"Custom Business Dashboards & Systems, Dubai & UAE | QD Systems","description":"Custom business dashboards and systems for companies in Dubai and the UAE: booking systems, order tracking, portals and clear views of daily work.","inLanguage":"en","isPartOf":{"@id":"https://www.qdsystems.ae/#website"},"about":{"@id":"https://www.qdsystems.ae/business-dashboards#service"},"breadcrumb":{"@id":"https://www.qdsystems.ae/business-dashboards#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.qdsystems.ae/assets/og-card.png"}},{"@type":"Service","@id":"https://www.qdsystems.ae/business-dashboards#service","name":"Custom business dashboards and systems","serviceType":"Custom business dashboards, portals, booking and order tracking systems","provider":{"@id":"https://www.qdsystems.ae/#organization"},"areaServed":{"@type":"Country","name":"United Arab Emirates"},"url":"https://www.qdsystems.ae/business-dashboards","hasOfferCatalog":{"@type":"OfferCatalog","name":"Business dashboards and systems","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Operational dashboards"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Order tracking"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Portals and workflows"}}]},"description":"Custom dashboards, booking systems, order tracking and portals planned around a business workflow, its users and the tools it already uses."},{"@type":"BreadcrumbList","@id":"https://www.qdsystems.ae/business-dashboards#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.qdsystems.ae/"},{"@type":"ListItem","position":2,"name":"Business dashboards and systems","item":"https://www.qdsystems.ae/business-dashboards"}]},{"@type":"FAQPage","@id":"https://www.qdsystems.ae/business-dashboards#faq","mainEntity":[{"@type":"Question","name":"What is a custom business dashboard?","acceptedAnswer":{"@type":"Answer","text":"It is an interface planned around the business information and tasks a team needs to see or manage. The scope depends on workflow, data sources, access needs and decisions the dashboard should support."}},{"@type":"Question","name":"Can a dashboard connect with booking or order tracking?","acceptedAnswer":{"@type":"Answer","text":"QD Systems offers booking systems, order tracking, portals and dashboards. Which parts can be connected depends on existing tools and project scope."}},{"@type":"Question","name":"Do we need to replace the tools we already use?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Scoping reviews the tools and data sources a team already uses. Which of them a new system works alongside or connects with is agreed for the project."}},{"@type":"Question","name":"How do you scope a dashboard project?","acceptedAnswer":{"@type":"Answer","text":"QD Systems discusses the process, information and user actions the system should support, then agrees the scope and quote in writing before work begins."}},{"@type":"Question","name":"How much does a custom dashboard or business system cost?","acceptedAnswer":{"@type":"Answer","text":"Cost depends on scope: the workflow, the number of users and views, the information sources and any connections required. QD Systems agrees the scope and quote in writing before work begins."}}]}]}</script>
 <script>(function(){var d=document.documentElement;try{var l=localStorage.getItem("qd_lang");if(["en","ar","zh","ru"].indexOf(l)>=0){d.lang=l;d.dir=l==="ar"?"rtl":"ltr"}}catch(e){}try{if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("qd_bd_intro")){d.classList.add("qd-intro");sessionStorage.setItem("qd_bd_intro","1")}}catch(e){}})();</script>
 
@@ -26,7 +26,7 @@
    (plus SVG stroke-dashoffset for line drawing).
    ════════════════════════════════════════════════════════════════ */
 :root{
-  --ice:#D99AA7;--ice-soft:rgba(217,154,167,.16);--ice-line:rgba(217,154,167,.32);
+  --ice:#D6D7DD;--ice-soft:rgba(214,215,221,0.136);--ice-line:rgba(214,215,221,0.272);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
   --gutter:max(18px,env(safe-area-inset-left),env(safe-area-inset-right));
@@ -35,7 +35,7 @@ html,body{overflow-x:clip}
 body{position:relative}
 .wrap{width:auto;max-width:1160px;margin-inline:auto;padding-inline:var(--gutter)}
 main{position:relative;z-index:1}
-::selection{background:rgba(217,154,167,.32);color:#fff}
+::selection{background:rgba(214,215,221,0.272);color:#fff}
 :where(a,button,summary,[tabindex]):focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:10px}
 
 /* ─── ambient background: one faint dot grid, static ─── */
@@ -84,7 +84,7 @@ main{position:relative;z-index:1}
 .bd-scene-wrap{position:relative;margin:14px -6px -24px}
 .bd-scene{position:relative;width:100%;max-width:620px;margin-inline:auto;aspect-ratio:1/.86;perspective:1100px;direction:ltr}
 .bd-rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(15deg + var(--ry,0deg))) rotateY(calc(-20deg + var(--rx,0deg))) rotateZ(2deg)}
-.bd-plane{position:absolute;inset:6% -4% -2% 2%;transform:translateZ(-120px);border-radius:24px;background-image:linear-gradient(rgba(217,154,167,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(217,154,167,.12) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%)}
+.bd-plane{position:absolute;inset:6% -4% -2% 2%;transform:translateZ(-120px);border-radius:24px;background-image:linear-gradient(rgba(214,215,221,0.102) 1px,transparent 1px),linear-gradient(90deg,rgba(214,215,221,0.102) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 72%)}
 .bd-win{position:absolute;left:2%;top:11%;width:86%;border-radius:14px;background:#0d0d11;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;transform:translateZ(0)}
 .bd-win-bar{display:flex;align-items:center;gap:6px;height:24px;padding:0 10px;background:#15151a;border-bottom:1px solid rgba(255,255,255,.07)}
 .bd-win-bar i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.14)}
@@ -104,8 +104,8 @@ main{position:relative;z-index:1}
 .bd-panel{position:relative;border-radius:8px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);overflow:hidden}
 .bd-bars{position:absolute;inset:16% 6% 12%;display:flex;align-items:flex-end;gap:6%}
 .bd-bars::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/100% 33.3%}
-.bd-bars i{position:relative;flex:1;height:100%;border-radius:3px 3px 1px 1px;background:linear-gradient(180deg,#f2f3f7,#9a9aa3 70%,rgba(217,154,167,.3));transform-origin:50% 100%;transform:scaleY(var(--h));animation:bdBar 11s var(--d,0s) var(--ease-io) infinite}
-.bd-bars i:nth-child(5){background:linear-gradient(180deg,#dfe8ff,var(--ice) 60%,rgba(217,154,167,.3))}
+.bd-bars i{position:relative;flex:1;height:100%;border-radius:3px 3px 1px 1px;background:linear-gradient(180deg,#f2f3f7,#9a9aa3 70%,rgba(214,215,221,0.255));transform-origin:50% 100%;transform:scaleY(var(--h));animation:bdBar 11s var(--d,0s) var(--ease-io) infinite}
+.bd-bars i:nth-child(5){background:linear-gradient(180deg,#dfe8ff,var(--ice) 60%,rgba(214,215,221,0.255))}
 @keyframes bdBar{0%{transform:scaleY(.04)}16%,46%{transform:scaleY(var(--h))}58%,88%{transform:scaleY(var(--h2))}100%{transform:scaleY(.04)}}
 .bd-trend{position:absolute;inset:16% 6% 12%;width:88%;height:72%;overflow:visible}
 .bd-trend path{fill:none;stroke:var(--ice);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:bdTrend 11s .2s var(--ease-io) infinite}
@@ -134,7 +134,7 @@ main{position:relative;z-index:1}
 .bd-phone{position:absolute;right:-1%;bottom:2%;width:22%;aspect-ratio:9/18.5;border-radius:20px;padding:5px;background:#0b0b0e;border:1px solid rgba(255,255,255,.2);box-shadow:0 24px 48px rgba(0,0,0,.45);transform:translateZ(80px)}
 .bd-phone-screen{position:relative;height:100%;border-radius:15px;overflow:hidden;background:#0e0e13;padding:24% 12% 10%}
 .bd-notch{position:absolute;top:5px;left:50%;width:32%;height:6px;margin-left:-16%;border-radius:4px;background:#000}
-.bd-ph-card{height:15%;border-radius:8px;background:linear-gradient(140deg,rgba(217,154,167,.35),rgba(255,255,255,.04));margin-bottom:14%}
+.bd-ph-card{height:15%;border-radius:8px;background:linear-gradient(140deg,rgba(214,215,221,0.297),rgba(255,255,255,.04));margin-bottom:14%}
 .bd-track{position:relative;display:grid;gap:22%;height:56%;padding-inline-start:4px}
 .bd-track::before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:1.5px;background:rgba(255,255,255,.12)}
 .bd-track-fill{position:absolute;left:7px;top:4px;bottom:4px;width:1.5px;background:linear-gradient(var(--ice),#fff);transform-origin:50% 0;transform:scaleY(.66)}
@@ -148,7 +148,7 @@ main{position:relative;z-index:1}
 .bd-chip-in b{font-weight:500;color:#fff}
 .bd-chip--a{left:6%;top:4%;--z:60px}
 .bd-dot{width:7px;height:7px;border-radius:50%;background:var(--ice)}
-.bd-note{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 0;font:500 10.5px/1.4 var(--mono);letter-spacing:.08em;color:#D99AA7;text-align:center}
+.bd-note{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 0;font:500 10.5px/1.4 var(--mono);letter-spacing:.08em;color:#D6D7DD;text-align:center}
 .bd-note::before{content:"";width:5px;height:5px;transform:rotate(45deg);border:1px solid var(--ice)}
 
 /* ─── features: swipe carousel on phones, bento on desktop ─── */
@@ -159,7 +159,7 @@ main{position:relative;z-index:1}
 .bd-card:hover{border-color:rgba(255,255,255,.22)}
 .bd-ill{position:relative;height:168px;border-bottom:1px solid rgba(255,255,255,.07);overflow:hidden;direction:ltr}
 .bd-card-body{padding:20px 20px 24px}
-.bd-idx{display:block;font:500 11px/1 var(--mono);color:#D99AA7;letter-spacing:.12em;margin-bottom:12px}
+.bd-idx{display:block;font:500 11px/1 var(--mono);color:#D6D7DD;letter-spacing:.12em;margin-bottom:12px}
 .bd-card h3{margin:0 0 10px;font-size:1.3rem}
 .bd-card p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .bd-dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
@@ -176,15 +176,15 @@ main{position:relative;z-index:1}
 .ill-dash .b i{flex:1;height:100%;border-radius:3px 3px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.08));transform-origin:50% 100%;transform:scaleY(.08);transition:transform .9s var(--ease-out)}
 .bd-card.in .ill-dash .b i{transform:scaleY(var(--h))}
 .ill-dash .b i:nth-child(2){transition-delay:.06s}.ill-dash .b i:nth-child(3){transition-delay:.12s}.ill-dash .b i:nth-child(4){transition-delay:.18s}.ill-dash .b i:nth-child(5){transition-delay:.24s}.ill-dash .b i:nth-child(6){transition-delay:.3s}.ill-dash .b i:nth-child(7){transition-delay:.36s}
-.ill-dash .b i:nth-child(6){background:linear-gradient(180deg,#dfe8ff,rgba(217,154,167,.15))}
+.ill-dash .b i:nth-child(6){background:linear-gradient(180deg,#dfe8ff,rgba(214,215,221,0.128))}
 /* card 2: booking calendar */
 .ill-cal{position:absolute;left:50%;top:22px;width:236px;margin-left:-118px;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .ill-cal i{aspect-ratio:1;border-radius:7px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);animation:bdSlot 6s var(--d,0s) ease-in-out infinite}
 .ill-cal i.x{background:transparent;border-style:dashed;animation:none;opacity:.5}
-@keyframes bdSlot{0%,100%{background:rgba(255,255,255,.05)}8%,30%{background:rgba(217,154,167,.22);border-color:rgba(217,154,167,.4)}}
+@keyframes bdSlot{0%,100%{background:rgba(255,255,255,.05)}8%,30%{background:rgba(214,215,221,0.187);border-color:rgba(214,215,221,0.34)}}
 .ill-cal i.pick{position:relative;background:var(--silver);border:0;animation:bdPick 6s ease-in-out infinite}
 .ill-cal i.pick::after{content:"";position:absolute;left:36%;top:22%;width:22%;height:40%;border:solid #111;border-width:0 2px 2px 0;transform:rotate(45deg)}
-@keyframes bdPick{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(217,154,167,.5)}50%{transform:scale(1.12);box-shadow:0 0 0 8px rgba(217,154,167,0)}}
+@keyframes bdPick{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(214,215,221,0.425)}50%{transform:scale(1.12);box-shadow:0 0 0 8px rgba(214,215,221,0.0)}}
 /* card 3: order tracking */
 .ill-track{position:absolute;inset:0;width:100%;height:100%}
 .ill-track .base{fill:none;stroke:rgba(255,255,255,.14);stroke-width:2;stroke-linecap:round}
@@ -194,7 +194,7 @@ main{position:relative;z-index:1}
 .ill-track .ndf{fill:var(--ice);opacity:0;transform-box:fill-box;transform-origin:center;animation:bdTrackNode 5s var(--d) infinite}
 @keyframes bdTrackNode{0%{opacity:0;transform:scale(.3)}6%,88%{opacity:1;transform:none}100%{opacity:0}}
 .ill-track-card{position:absolute;left:50%;bottom:24px;width:150px;margin-left:-75px;padding:10px 12px;border-radius:12px;background:#121218;border:1px solid rgba(255,255,255,.12);display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center}
-.ill-track-card b{width:22px;height:22px;border-radius:7px;background:rgba(217,154,167,.15);border:1px solid rgba(217,154,167,.4)}
+.ill-track-card b{width:22px;height:22px;border-radius:7px;background:rgba(214,215,221,0.128);border:1px solid rgba(214,215,221,0.34)}
 .ill-track-card span{display:grid;gap:5px}
 .ill-track-card span i{display:block;height:5px;border-radius:3px;background:rgba(255,255,255,.18)}
 .ill-track-card span i+i{width:60%;background:rgba(255,255,255,.1)}
@@ -205,7 +205,7 @@ main{position:relative;z-index:1}
 .ill-portal .sd i:first-child{width:60%;height:12px;border-radius:4px;background:var(--silver)}
 .ill-portal .md{padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
 .ill-portal .md i{height:44px;border-radius:8px;background:linear-gradient(150deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06);animation:bdMod 6s var(--d,0s) ease-in-out infinite}
-@keyframes bdMod{0%,100%{border-color:rgba(255,255,255,.06);transform:none}6%,22%{border-color:rgba(217,154,167,.55);transform:translateY(-3px)}}
+@keyframes bdMod{0%,100%{border-color:rgba(255,255,255,.06);transform:none}6%,22%{border-color:rgba(214,215,221,0.468);transform:translateY(-3px)}}
 /* illustrations are static: a finished state, no loops */
 /* card illustrations loop only while their card is on screen (JS toggles .is-live; no JS = they just run) */
 .ill-gate .bd-ill:not(.is-live) *,.ill-gate .bd-ill:not(.is-live) *::before,.ill-gate .bd-ill:not(.is-live) *::after{animation-play-state:paused!important}
@@ -226,7 +226,7 @@ main{position:relative;z-index:1}
 /* ─── one "why" list ─── */
 .bd-incl{display:grid;gap:10px;margin-top:28px;list-style:none;padding:0}
 .bd-inc{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:22px 20px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025)}
-.bd-check{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(217,154,167,.08);border:1px solid rgba(217,154,167,.25)}
+.bd-check{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(214,215,221,0.068);border:1px solid rgba(214,215,221,0.212)}
 .bd-check svg{width:14px;height:14px}
 .bd-check path{stroke:var(--ice);stroke-dasharray:1;stroke-dashoffset:0}
 .bd-motion .bd-inc .bd-check path{stroke-dashoffset:1;transition:stroke-dashoffset .6s .25s var(--ease-out)}
@@ -252,7 +252,7 @@ main{position:relative;z-index:1}
 .bd-step h3{margin:0 0 8px;font-size:1.3rem}
 .bd-step p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
 .bd-motion .bd-step:not(.is-on) .bd-step-card{opacity:.45}
-.bd-step.is-on .bd-node{border-color:rgba(217,154,167,.6);background:#151a2c;color:#fff;transform:scale(1.06)}
+.bd-step.is-on .bd-node{border-color:rgba(214,215,221,0.51);background:#151a2c;color:#fff;transform:scale(1.06)}
 .bd-step.is-on .bd-step-card{border-color:rgba(255,255,255,.2)}
 .bd-stage{display:none}
 
@@ -264,7 +264,7 @@ main{position:relative;z-index:1}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;list-style:none;font:600 1.06rem/1.4 "Space Grotesk",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(currentColor,currentColor) center/11px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 11px no-repeat;color:#dfe2ea;transition:transform .4s var(--ease-out),background-color .3s}
-.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(217,154,167,.12)}
+.faq details[open] summary::after{transform:rotate(135deg);background-color:rgba(214,215,221,0.102)}
 .faq details p{margin:0;padding:0 0 20px;color:var(--muted);font-size:1rem;line-height:1.7;max-width:68ch}
 .faq details[open] p{animation:bdAns .45s var(--ease-out)}
 @keyframes bdAns{from{opacity:0;transform:translateY(-6px)}}
@@ -353,7 +353,7 @@ html:not([lang="en"]) .bd-en-only{display:none!important}
 /* stage frames (desktop) */
 .bd-frame{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96);transition:opacity .55s var(--ease-out),transform .7s var(--ease-out)}
 .bd-stage[data-active="1"] [data-frame="1"],.bd-stage[data-active="2"] [data-frame="2"],.bd-stage[data-active="3"] [data-frame="3"],.bd-stage[data-active="4"] [data-frame="4"]{opacity:1;transform:none}
-.bd-stage-count{position:absolute;left:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D99AA7;z-index:2}
+.bd-stage-count{position:absolute;left:18px;top:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:#D6D7DD;z-index:2}
 .bd-stage-count b{color:#fff;font-weight:500}
 .bd-stage-bar{position:absolute;left:18px;right:18px;bottom:16px;height:2px;background:rgba(255,255,255,.08);border-radius:2px;z-index:2}
 .bd-stage-bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--sp,.25));background:linear-gradient(90deg,var(--ice),#fff);border-radius:2px;transition:transform .6s var(--ease-out)}
@@ -365,7 +365,7 @@ html:not([lang="en"]) .bd-en-only{display:none!important}
 [data-active="1"] .fr-map .ok{stroke-dashoffset:0}
 .fr-map .n{fill:#121218;stroke:rgba(255,255,255,.3);stroke-width:1.4}
 .fr-map .hot{fill:#121218;stroke:var(--ice);stroke-width:1.8}
-.fr-ping{position:absolute;left:52%;top:30%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid rgba(217,154,167,.6)}
+.fr-ping{position:absolute;left:52%;top:30%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid rgba(214,215,221,0.51)}
 /* 2: users and what they see */
 .fr-users{width:62%;display:grid;gap:10px}
 .fr-users div{display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;padding:11px 12px;border-radius:12px;background:#121218;border:1px solid rgba(255,255,255,.1)}
@@ -385,7 +385,7 @@ html:not([lang="en"]) .bd-en-only{display:none!important}
 .fr-src{position:absolute;left:0;width:24%;height:20%;border-radius:9px;background:#121218;border:1px solid rgba(255,255,255,.14)}
 .fr-src::before{content:"";position:absolute;left:14%;top:50%;width:46%;height:5px;margin-top:-2.5px;border-radius:3px;background:rgba(255,255,255,.2)}
 .fr-src:nth-child(2){top:6%}.fr-src:nth-child(3){top:40%}.fr-src:nth-child(4){top:74%}
-.fr-hub{position:absolute;right:0;top:22%;width:34%;height:56%;border-radius:14px;background:linear-gradient(150deg,rgba(217,154,167,.2),rgba(255,255,255,.03));border:1px solid rgba(217,154,167,.45);display:grid;place-items:center}
+.fr-hub{position:absolute;right:0;top:22%;width:34%;height:56%;border-radius:14px;background:linear-gradient(150deg,rgba(214,215,221,0.17),rgba(255,255,255,.03));border:1px solid rgba(214,215,221,0.383);display:grid;place-items:center}
 .fr-hub img{width:34%;border-radius:9px}
 /* 4: the built dashboard */
 .fr-build{width:68%;aspect-ratio:16/10;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:.55fr 1.5fr;gap:8px}
@@ -394,7 +394,7 @@ html:not([lang="en"]) .bd-en-only{display:none!important}
 .fr-build>i:nth-child(2)::after{transition-delay:.1s}.fr-build>i:nth-child(3)::after{transition-delay:.2s}
 [data-active="4"] .fr-build>i::after{transform:none}
 .fr-build .ch{grid-column:span 3;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#111117;display:flex;align-items:flex-end;gap:5%;padding:6% 6% 0}
-.fr-build .ch b{flex:1;height:var(--h);border-radius:4px 4px 0 0;background:linear-gradient(180deg,#fff,rgba(217,154,167,.25));transform-origin:50% 100%;transform:scaleY(0);transition:transform .8s var(--ease-out)}
+.fr-build .ch b{flex:1;height:var(--h);border-radius:4px 4px 0 0;background:linear-gradient(180deg,#fff,rgba(214,215,221,0.212));transform-origin:50% 100%;transform:scaleY(0);transition:transform .8s var(--ease-out)}
 [data-active="4"] .fr-build .ch b{transform:none}
 .fr-build .ch b:nth-child(2){transition-delay:.3s}.fr-build .ch b:nth-child(3){transition-delay:.38s}.fr-build .ch b:nth-child(4){transition-delay:.46s}.fr-build .ch b:nth-child(5){transition-delay:.54s}.fr-build .ch b:nth-child(6){transition-delay:.62s}.fr-build .ch b:nth-child(1){transition-delay:.22s}
 
@@ -498,7 +498,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
 @keyframes mxTapRing{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(3.4)}}
 @media(min-width:921px){.mx-checks .mx-item{min-height:0;padding-block:22px}}
 </style>
-<link rel="stylesheet" href="/assets/brand.css?v=13">
+<link rel="stylesheet" href="/assets/brand.css?v=14">
 </head>
 <body data-service-page="systems">
 
@@ -552,7 +552,7 @@ ul.mx-checks,div.mx-checks{position:relative;display:grid;grid-template-columns:
                       </div>
                       <div class="bd-panel bd-asm" style="--a:.55s">
                         <span class="bd-ptag">Status</span>
-                        <div class="bd-donut"><svg viewBox="0 0 36 36"><defs><linearGradient id="bdDonutGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D99AA7"/></linearGradient></defs><circle class="tr" cx="18" cy="18" r="14"/><circle class="vl" cx="18" cy="18" r="14" pathLength="100"/></svg><b data-count="72" data-suffix="%">72%</b></div>
+                        <div class="bd-donut"><svg viewBox="0 0 36 36"><defs><linearGradient id="bdDonutGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D6D7DD"/></linearGradient></defs><circle class="tr" cx="18" cy="18" r="14"/><circle class="vl" cx="18" cy="18" r="14" pathLength="100"/></svg><b data-count="72" data-suffix="%">72%</b></div>
                       </div>
                     </div>
                     <div class="bd-rows">
