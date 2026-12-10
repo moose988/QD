@@ -142,15 +142,19 @@
 
   var running = false, visible = true, raf = 0;
   // Frame-rate guard: if frames are slow, render fewer pixels; if still slow, hold a still frame.
-  var times = [], prev = 0, held = false;
+  // Frame-rate guard. 30 fps (iPhone Low Power Mode, Android battery saver, 30 Hz screens) is fine;
+  // only a device that can't reach ~20 fps renders fewer pixels, and below ~12 fps it holds a still frame.
+  var times = [], prev = 0, held = false, warm = 40;
   function guard(now) {
-    if (prev) times.push(now - prev); prev = now;
-    if (times.length < 45) return;
-    var med = times.sort(function (x, y) { return x - y; })[22]; times = [];
-    if (med > 26) { if (quality > 0.6) { quality = 0.6; W = 0; } else { held = true; stop(); } }
+    if (prev && warm-- <= 0) times.push(now - prev);
+    prev = now;
+    if (times.length < 60) return;
+    var med = times.sort(function (x, y) { return x - y; })[30]; times = [];
+    if (med > 50 && quality > 0.6) { quality = 0.6; W = 0; }
+    else if (med > 85) { held = true; stop(); }
   }
   function loop(now) { if (!running) return; draw(now); guard(now); raf = requestAnimationFrame(loop); }
-  function start() { if (running || reduce || held) return; running = true; prev = 0; times = []; last = performance.now(); raf = requestAnimationFrame(loop); }
+  function start() { if (running || reduce || held) return; running = true; prev = 0; times = []; warm = 20; last = performance.now(); raf = requestAnimationFrame(loop); }
   function stop() { running = false; cancelAnimationFrame(raf); }
   function shown() { stage.classList.add('gl-on'); }
 
