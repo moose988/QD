@@ -11,10 +11,10 @@ THEME = '<link rel="stylesheet" href="/assets/brand.css?v=18">'
 MAP = 'https://www.google.com/maps/search/?api=1&amp;query=25.185528%2C55.262111'
 
 SERVICES = [('/website-development', 'build.more.web', 'Website development'),
+            ('/event-management', 'hm.foot.events', 'Event management'),
             ('/ai-automation', 'build.more.ai', 'AI chat &amp; automation'),
-            ('/business-dashboards', 'build.more.systems', 'Dashboards &amp; systems'),
             ('/restaurant-nfc', 'build.more.nfc', 'Restaurant NFC'),
-            ('/event-management', 'hm.foot.events', 'Event management')]
+            ('/business-dashboards', 'build.more.systems', 'Dashboards &amp; systems')]
 
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" '
          'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/>'
