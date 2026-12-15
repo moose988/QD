@@ -28,7 +28,14 @@
     '.qdbk-sub{margin:8px 0 20px;color:#a3a3ad;font-size:14.5px;line-height:1.55}' +
     '.qdbk-x{position:absolute;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:none;color:#f4f4f6;cursor:pointer;font-size:15px}' +
     '.qdbk-m label{display:block;margin:14px 0 6px;color:#d6d6dc;font-size:13.5px;font-weight:500}' +
-    '.qdbk-m input,.qdbk-m select{box-sizing:border-box;width:100%;height:50px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#f4f4f6;font:16px Inter,system-ui,sans-serif;color-scheme:dark}' +
+    '.qdbk-m *{box-sizing:border-box}' +
+    '.qdbk-row>div{min-width:0}' +
+    '.qdbk-m input[type=date],.qdbk-m input[type=time]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;line-height:48px;text-align:start}' +
+    '.qdbk-m input::-webkit-date-and-time-value{text-align:start;margin:0}' +
+    '.qdbk-m input::-webkit-calendar-picker-indicator{opacity:.7}' +
+    '.qdbk-m select{-webkit-appearance:none;appearance:none;padding-inline-end:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23c9cbd2%27 stroke-width=%272%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M7 10l5 5 5-5%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}' +
+    '[dir=rtl] .qdbk-m select{background-position:left 14px center}' +
+    '.qdbk-m input,.qdbk-m select{box-sizing:border-box;width:100%;height:50px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background-color:rgba(255,255,255,.04);color:#f4f4f6;font:16px Inter,system-ui,sans-serif;color-scheme:dark}' +
     '.qdbk-m input:focus,.qdbk-m select:focus{outline:none;border-color:#c9cbd2;box-shadow:0 0 0 3px rgba(201,203,210,.15)}' +
     '.qdbk-m select option{background:#16161b}' +
     '.qdbk-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}' +
@@ -42,7 +49,16 @@
     '.qdbk-done{display:none;text-align:center}' +
     '.qdbk-done .ic{width:60px;height:60px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#c9cbd2);color:#0a0a0b;font-size:24px;box-shadow:0 0 0 10px rgba(201,203,210,.09)}' +
     'body.qdbk-open{overflow:hidden}' +
-    '@media (max-width:640px){.qdbk{place-items:end center;padding:0}.qdbk-m{border-radius:22px 22px 0 0;padding:26px 20px calc(22px + env(safe-area-inset-bottom,0px));max-height:92svh}.qdbk-row{grid-template-columns:1fr;gap:0}}';
+    'body.qdbk-open .qd-chat-launcher,body.qdbk-open [class*="-bar"][id$="Bar"],body.qdbk-open .ev-mbar{visibility:hidden}' +
+    '@media (max-width:640px){.qdbk{place-items:end center;padding:0}' +
+    '.qdbk-m{width:100%;border-radius:24px 24px 0 0;padding:14px 18px calc(18px + env(safe-area-inset-bottom,0px));max-height:94svh;max-height:94dvh;border-bottom:0}' +
+    '.qdbk-m::before{content:"";display:block;width:40px;height:5px;margin:0 auto 14px;border-radius:3px;background:rgba(255,255,255,.18)}' +
+    '.qdbk-x{top:20px;width:38px;height:38px;border-radius:50%}' +
+    '.qdbk-m h3{font-size:1.4rem}.qdbk-sub{font-size:13.5px;margin:6px 0 6px}' +
+    '.qdbk-m label{margin:12px 0 5px;font-size:13px}' +
+    '.qdbk-m input,.qdbk-m select{height:48px}' +
+    '.qdbk-row{grid-template-columns:1fr;gap:0}.qdbk-row--pair{grid-template-columns:1fr 1fr;gap:10px}' +
+    '.qdbk-go{margin-top:18px}}';
 
   var html = '' +
     '<div class="qdbk" id="qdBook" role="dialog" aria-modal="true" aria-labelledby="qdBookTitle">' +
@@ -58,7 +74,7 @@
     '<label for="qdbPurpose" data-i18n="book.purpose">What\'s it about?</label><select id="qdbPurpose" required>' +
     OPTS.map(function (o) { return '<option value="' + esc(o[0]) + '" data-i18n="' + o[1] + '">' + esc(o[2]) + '</option>'; }).join('') +
     '</select>' +
-    '<div class="qdbk-row"><div><label for="qdbDate" data-i18n="book.date">Preferred date</label><input id="qdbDate" type="date" required></div>' +
+    '<div class="qdbk-row qdbk-row--pair"><div><label for="qdbDate" data-i18n="book.date">Preferred date</label><input id="qdbDate" type="date" required></div>' +
     '<div><label for="qdbTime" data-i18n="book.time">Preferred time</label><input id="qdbTime" type="time" required></div></div>' +
     '<button type="submit" class="qdbk-go" id="qdbSubmit" data-i18n="book.submit">Send my request →</button>' +
     '<div class="qdbk-err" id="qdbErr" role="alert"><span data-i18n="book.error">We couldn\'t send your request. Please try again shortly, or contact us on WhatsApp:</span> <a href="https://wa.me/971504611123" target="_blank" rel="noopener noreferrer">WhatsApp →</a></div>' +

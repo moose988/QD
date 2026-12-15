@@ -6,6 +6,7 @@
   window.QD_SERVICE_PAGE_CONTENT = window.QD_SERVICE_PAGE_CONTENT || {};
   window.QD_SERVICE_PAGE_CONTENT.events = {
     en: {
+      inviteCta: 'Get your invitation',
       title: 'Digital Invitations & Event Management UAE | QD Events',
       description: 'Digital invitations for weddings and celebrations in Dubai and the UAE. Collect RSVPs, plan seating and check in guests with QR codes, and collect every guest’s photos with QD Photo Bucket.',
       ogTitle: 'QD Events | Digital invitations, RSVPs and seating in the UAE',
@@ -57,6 +58,7 @@
       sceneSample: 'Sample', sceneArrivals: 'Arrivals', sceneAttending: 'Attending', sceneDecline: 'Decline', sceneChecked: 'Checked in', sceneScan: 'Scan to check in', sceneInvite: 'You’re invited', barWhatsapp: 'WhatsApp', cardsAria: 'Guest journey cards', demoHint: 'Load the interactive demo to open the fictional sample invitation inside this phone.'
     },
     ar: {
+      inviteCta: 'اطلب دعوتك',
       title: 'QD Events | دعوات رقمية وإدارة المناسبات',
       description: 'أنشئ دعوة رقمية شخصية، واستقبل ردود الضيوف، وخطط للمقاعد، ونظّم استقبال الحضور مع QD Events.',
       ogTitle: 'QD Events | الدعوات وتنظيم الاحتفالات',
@@ -108,6 +110,7 @@
       sceneSample: 'نموذج', sceneArrivals: 'الحضور', sceneAttending: 'سأحضر', sceneDecline: 'أعتذر', sceneChecked: 'تم تسجيل الحضور', sceneScan: 'امسح لتسجيل الحضور', sceneInvite: 'أنتم مدعوون', barWhatsapp: 'واتساب', cardsAria: 'بطاقات رحلة الضيف', demoHint: 'حمّلوا العرض التفاعلي لفتح نموذج الدعوة الخيالي داخل هذا الهاتف.'
     },
     zh: {
+      inviteCta: '定制你的请柬',
       title: 'QD Events | 数字请柬与活动管理',
       description: '使用 QD Events 创建个性化数字请柬、收集宾客回复、安排座位并管理活动签到。',
       ogTitle: 'QD Events | 请柬与庆典筹备',
@@ -159,6 +162,7 @@
       sceneSample: '示例', sceneArrivals: '到场', sceneAttending: '出席', sceneDecline: '婉拒', sceneChecked: '已签到', sceneScan: '扫码签到', sceneInvite: '诚挚邀请', barWhatsapp: 'WhatsApp', cardsAria: '宾客体验卡片', demoHint: '加载交互演示，即可在此手机画面中打开虚构的样例请柬。'
     },
     ru: {
+      inviteCta: 'Заказать приглашение',
       title: 'QD Events | Цифровые приглашения и управление событиями',
       description: 'Создавайте персональные цифровые приглашения, собирайте ответы гостей, планируйте рассадку и отмечайте прибытие с QD Events.',
       ogTitle: 'QD Events | Приглашения и подготовка праздника',
