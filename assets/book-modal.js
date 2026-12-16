@@ -57,15 +57,20 @@
     '.qdbk-done .ic{width:60px;height:60px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#fff,#c9cbd2);color:#0a0a0b;font-size:24px;box-shadow:0 0 0 10px rgba(201,203,210,.09)}' +
     'body.qdbk-open{overflow:hidden}' +
     'body.qdbk-open .qd-chat-launcher,body.qdbk-open [class*="-bar"][id$="Bar"],body.qdbk-open .ev-mbar{visibility:hidden}' +
-    '@media (max-width:640px){.qdbk{place-items:end center;padding:0}' +
-    '.qdbk-m{width:100%;border-radius:24px 24px 0 0;padding:14px 18px calc(18px + env(safe-area-inset-bottom,0px));max-height:94svh;max-height:94dvh;border-bottom:0}' +
-    '.qdbk-m::before{content:"";display:block;width:40px;height:5px;margin:0 auto 14px;border-radius:3px;background:rgba(255,255,255,.18)}' +
-    '.qdbk-x{top:20px;width:38px;height:38px;border-radius:50%}' +
-    '.qdbk-m h3{font-size:1.4rem}.qdbk-sub{font-size:13.5px;margin:6px 0 6px}' +
-    '.qdbk-m label{margin:12px 0 5px;font-size:13px}' +
-    '.qdbk-m input,.qdbk-m select{height:48px}' +
-    '.qdbk-row{grid-template-columns:1fr;gap:0}.qdbk-row--pair{grid-template-columns:1fr 1fr;gap:10px}' +
-    '.qdbk-go{margin-top:18px}}';
+    '@media (max-width:640px){.qdbk{place-items:end center;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(0,0,0,.5);transition:opacity .28s ease,visibility .28s}' +
+    '.qdbk-m{width:100%;border-radius:22px 22px 0 0;padding:10px 16px calc(14px + env(safe-area-inset-bottom,0px));max-height:90svh;max-height:90dvh;border-bottom:0;transform:translate3d(0,100%,0);transition:transform .38s cubic-bezier(.2,.8,.2,1);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}' +
+    '.qdbk.open .qdbk-m{transform:translate3d(0,0,0)}' +
+    '.qdbk-m::before{content:"";display:block;width:36px;height:4px;margin:0 auto 12px;border-radius:3px;background:rgba(255,255,255,.18)}' +
+    '.qdbk-x{top:14px;width:36px;height:36px;border-radius:50%;font-size:13px}' +
+    '.qdbk-m h3{font-size:1.25rem;padding-inline-end:44px}.qdbk-sub{font-size:12.5px;line-height:1.45;margin:4px 0 2px}' +
+    '.qdbk-m label{margin:10px 0 4px;font-size:12.5px}' +
+    '.qdbk-m input,.qdbk-m select{height:44px;border-radius:11px;padding:0 12px}' +
+    '.qdbk-m select{padding-inline-end:36px;background-position:right 12px center}' +
+    '[dir=rtl] .qdbk-m select{background-position:left 12px center}' +
+    '.qdbk-m input[type=date],.qdbk-m input[type=time]{line-height:44px}' +
+    '.qdbk-row{grid-template-columns:1fr 1fr;gap:10px}' +
+    '.qdbk-go{min-height:48px;margin-top:16px;font-size:14.5px}.qdbk-hint{margin-top:10px;font-size:12px}' +
+    '.qdbk-done .ic{width:52px;height:52px;margin-bottom:12px}}';
 
   var html = '' +
     '<div class="qdbk" id="qdBook" role="dialog" aria-modal="true" aria-labelledby="qdBookTitle">' +
@@ -76,7 +81,7 @@
     '<p class="qdbk-sub" data-i18n="book.sub">15 minutes, no obligation. Send your details and we\'ll email to confirm we received your request. Our team will contact you to arrange the call.</p>' +
     '<form id="qdBForm" novalidate>' +
     '<div class="qdbk-row"><div><label for="qdbName" data-i18n="book.name">Name</label><input id="qdbName" required autocomplete="name" placeholder="e.g. Ahmed" data-i18n-ph="book.name.ph"></div>' +
-    '<div><label for="qdbPhone" data-i18n="book.phone">Phone number</label><input id="qdbPhone" type="tel" inputmode="numeric" pattern="[0-9]+" autocomplete="tel" placeholder="971501234567" minlength="7" maxlength="15" required></div></div>' +
+    '<div><label for="qdbPhone" data-i18n="book.phone">Phone number</label><input id="qdbPhone" type="tel" inputmode="numeric" pattern="[0-9]+" autocomplete="tel" placeholder="971501234567" minlength="7" required></div></div>' +
     '<label for="qdbEmail" data-i18n="book.email">Email</label><input id="qdbEmail" type="email" autocomplete="email" required placeholder="you@business.com">' +
     '<label for="qdbPurpose" data-i18n="book.purpose">What\'s it about?</label><select id="qdbPurpose" required>' +
     OPTS.map(function (o) { return '<option value="' + esc(o[0]) + '" data-i18n="' + o[1] + '">' + esc(o[2]) + '</option>'; }).join('') +

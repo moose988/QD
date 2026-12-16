@@ -618,3 +618,14 @@ body.at .qdbk-err a{color:#8a3b25;border-color:#8a3b25}
 body.at .qdbk-done .ic{background:linear-gradient(135deg,#f6ead3,#d6c09a 45%,#a8854f);color:var(--esp);box-shadow:0 0 0 10px rgba(214,192,154,.18)}
 body.at .qdbk-m::before{background:var(--line-2)}
 .at [hidden]{display:none!important}
+@media (max-width:640px){
+  body.at .qdbk-m h3{font-size:1.55rem}
+  body.at .qdbk{background:rgba(42,33,28,.42)}
+}
+
+/* ── v5 performance: composited animations only ── */
+.at-paper::after{mix-blend-mode:normal;opacity:.18}
+.at-chip{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(251,247,240,.96);will-change:transform}
+.at-marquee{will-change:transform}
+.at-scrollcue i::after{top:0;height:40%;transform:translateY(-100%);animation:atCue2 2.2s ease-in-out infinite;will-change:transform}
+@keyframes atCue2{to{transform:translateY(250%)}}
