@@ -228,7 +228,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invYes2": "Yes, I’ll be there.",
   "invNo2": "Can’t make it.",
   "invBless": "May God bless you both, and bless your life together.",
-  "invCome": "Come as you are; the evening is waiting for you."
+  "invCome": "Come as you are; the evening is waiting for you.",
+  "chatReply": "We’ll be there! Mabrook 🤍"
  },
  "ar": {
   "title": "QD Events | دعوات رقمية وإدارة المناسبات",
@@ -457,7 +458,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invYes2": "نعم، سأحضر.",
   "invNo2": "لا أستطيع الحضور.",
   "invBless": "بارك الله لكما وبارك عليكما.",
-  "invCome": "تعالوا كما أنتم؛ الأمسية بانتظاركم."
+  "invCome": "تعالوا كما أنتم؛ الأمسية بانتظاركم.",
+  "chatReply": "سنكون هناك! مبروك 🤍"
  },
  "zh": {
   "title": "QD Events | 数字请柬与活动管理",
@@ -686,7 +688,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invYes2": "是的，我会到场。",
   "invNo2": "无法出席。",
   "invBless": "愿主赐福你们，赐福你们共同的生活。",
-  "invCome": "随心而来，这个夜晚在等您。"
+  "invCome": "随心而来，这个夜晚在等您。",
+  "chatReply": "我们一定到场！恭喜 🤍"
  },
  "ru": {
   "title": "QD Events | Цифровые приглашения и управление событиями",
@@ -915,6 +918,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invYes2": "Да, я приду.",
   "invNo2": "Не смогу.",
   "invBless": "Да благословит Бог вас обоих и вашу совместную жизнь.",
-  "invCome": "Приходите такими, какие вы есть: вечер ждёт вас."
+  "invCome": "Приходите такими, какие вы есть: вечер ждёт вас.",
+  "chatReply": "Обязательно будем! Поздравляем 🤍"
  }
 };

@@ -78,7 +78,13 @@
   /* interactive sample invitation (Shiraa: veil → film → living sea → details) */
   var inv = $('#atInv'), env = $('#atEnv'), sc = $('#atInvScroll'), film = $('#atFilm'), loop = $('#atLoop');
   var chs = $$('.at-ch'), filmTimer = null;
-  function setCh(n) { chs.forEach(function (c) { c.classList.toggle('is-on', +c.getAttribute('data-ch') === n); }); }
+  var chRow = $('#atChs');
+  function setCh(n) {
+    chs.forEach(function (c) {
+      var on = +c.getAttribute('data-ch') === n; c.classList.toggle('is-on', on);
+      if (on && chRow && innerWidth < 980) { var li = c.parentNode; chRow.scrollTo({ left: li.offsetLeft - (chRow.clientWidth - li.offsetWidth) / 2, behavior: 'smooth' }); }
+    });
+  }
   function loadVid(v) { if (!v) return; var src = v.querySelector('source[data-src]'); if (src && !src.getAttribute('src')) { src.setAttribute('src', src.getAttribute('data-src')); v.load(); } }
   function playLoop() { loadVid(loop); if (loop) { var pr = loop.play(); if (pr && pr.catch) pr.catch(function () {}); } }
   function showInvitation(cb) {
@@ -118,7 +124,7 @@
         if (t) sc.scrollTo({ top: t.offsetTop, behavior: 'smooth' });
         setCh(n);
       });
-      if (innerWidth < 980) { var ph = $('#atPhone'); if (ph) ph.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      if (innerWidth < 980) { var ph = $('#atPhone'), r = ph && ph.getBoundingClientRect(); if (r && (r.top < 60 || r.bottom > innerHeight)) ph.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
     });
   });
   if (sc) sc.addEventListener('scroll', function () {
@@ -213,11 +219,18 @@
 
   if (innerWidth < 700) { var mb = $('[data-ws="mobile"]'); if (mb) mb.click(); }
 
+  /* WhatsApp chat plays only on screen */
+  var chat = $('#atChat');
+  if (chat && 'IntersectionObserver' in window) new IntersectionObserver(function (e) { chat.classList.toggle('is-play', e[0].isIntersecting); }, { threshold: .25 }).observe(chat);
+  else if (chat) chat.classList.add('is-play');
+
   /* mobile bar: after the hero, hidden at the closing card */
   var bar = $('#atBar'), hero = $('.at-hero'), end = $('#event-contact');
   if (bar && 'IntersectionObserver' in window) {
-    var heroOut = false, endIn = false;
-    var upd = function () { bar.classList.toggle('is-on', heroOut && !endIn); };
+    var heroOut = false, endIn = false, expIn = false;
+    var upd = function () { bar.classList.toggle('is-on', heroOut && !endIn && !expIn); };
+    var exp = $('#atPhone');
+    if (exp) new IntersectionObserver(function (e) { expIn = e[0].isIntersecting; upd(); }, { threshold: .15 }).observe(exp);
     new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; upd(); }).observe(hero);
     new IntersectionObserver(function (e) { endIn = e[0].isIntersecting; upd(); }).observe(end);
   }

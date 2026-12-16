@@ -497,3 +497,70 @@ body.qdbk-open .at-bar{visibility:hidden}
 .at-sh-close{margin-top:34px;padding-top:26px;border-top:1px solid rgba(191,149,80,.2)}
 .at-sh-ayah{margin:0 0 6px;font:500 1.25rem/1.6 "Noto Naskh Arabic",serif;color:#8d6e43}
 .at-sh-come{margin:4px 0 0;font:italic 400 1.05rem/1.4 var(--serif)}
+
+/* ── v3: one bottom bar, compact phone, animated chat ── */
+.at-bar{left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));align-items:center;gap:0;padding:4px;border-radius:999px;background:rgba(28,22,18,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 18px 40px -16px rgba(28,22,18,.7),0 0 0 1px rgba(214,192,154,.25)}
+[dir="rtl"] .at-bar{left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right))}
+.at-bar-book{min-height:50px;background:none;box-shadow:none;font-size:15px;letter-spacing:.01em}
+.at-bar-sep{width:1px;height:24px;background:rgba(214,192,154,.3)}
+.at-bar-wa{width:50px;height:50px;background:none;border:0;box-shadow:none;color:var(--champ-2)}
+.at-bar-wa svg{width:22px;height:22px}
+
+/* experience: head, phone, chapters */
+.at-exp-in{grid-template-areas:"head" "stage" "chs"}
+.at-exp-head{grid-area:head}.at-exp-stage{grid-area:stage}.at-chs{grid-area:chs}
+.at-phone{width:min(70vw,calc(66svh * 9 / 19.4),300px);padding:9px;border-radius:44px}
+.at-phone::before{border-radius:42px}
+.at-inv{border-radius:35px}
+.at-phone-island{top:16px;height:20px}
+.at-inv-scroll{touch-action:pan-y;-webkit-overflow-scrolling:touch}
+.at-exp-in{gap:28px}
+.at-chs{margin:0 calc(var(--gutter)*-1);gap:8px}
+.at-ch{width:auto;padding:10px 16px;align-items:center;border-radius:999px;min-height:46px}
+.at-ch-d{display:none}
+.at-ch-n{font-size:1rem;min-width:0}
+.at-ch-h{font-size:1.05rem;white-space:nowrap}
+@media (min-width:980px){
+  .at-exp-in{grid-template-columns:1fr 1fr;grid-template-areas:"head stage" "chs stage";align-items:start;column-gap:60px;row-gap:0}
+  .at-exp-head{align-self:end}
+  .at-exp-stage{align-self:center}
+  .at-chs{margin:30px 0 0;flex-direction:column;gap:10px}
+  .at-ch{width:100%;align-items:flex-start;padding:16px 18px;border-radius:18px}
+  .at-ch-d{display:block}
+  .at-ch-n{font-size:1.25rem;min-width:24px}
+  .at-phone{width:320px;padding:11px;border-radius:52px}
+  .at-phone::before{border-radius:50px}.at-inv{border-radius:42px}
+}
+
+/* animated WhatsApp chat (transform/opacity only) */
+.at-chat-body{position:relative;min-height:470px}
+.at-chat-typing{position:absolute;top:58px;inset-inline-start:16px;display:flex;gap:4px;padding:12px 14px;border-radius:14px 14px 14px 4px;background:#fff;box-shadow:0 2px 4px rgba(60,40,20,.12);opacity:0}
+.at-chat-typing i{width:7px;height:7px;border-radius:50%;background:#b9a98f;animation:atDot 1s ease-in-out infinite}
+.at-chat-typing i:nth-child(2){animation-delay:.15s}.at-chat-typing i:nth-child(3){animation-delay:.3s}
+@keyframes atDot{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.at-chat-msg{animation:none;will-change:transform,opacity}
+.at-chat-prev img{transform-origin:50% 45%}
+.at-chat-ticks{position:relative;display:inline-block;width:16px;height:11px}
+.at-chat-ticks svg{position:absolute;inset:0;width:16px;height:11px}
+.at-chat-ticks .g{color:#a99a85}.at-chat-ticks .b{color:#4fa3e0;opacity:0}
+.at-chat-reply{align-self:flex-end;display:flex;flex-direction:column;max-width:78%;padding:9px 12px 5px;border-radius:14px 14px 4px 14px;background:#e7dcc6;box-shadow:0 2px 4px rgba(60,40,20,.12);font-size:14.5px;color:var(--ink);opacity:0;will-change:transform,opacity}
+[dir="rtl"] .at-chat-reply{border-radius:14px 14px 14px 4px}
+.at-chat-reply .at-chat-time{padding:2px 0 0}
+.at-chat-msg,.at-chat-reply{opacity:0}
+.at-chat.is-play .at-chat-typing{animation:atTyping 10s var(--ease) infinite}
+.at-chat.is-play .at-chat-msg{animation:atMsgIn 10s var(--ease) infinite}
+.at-chat.is-play .at-chat-prev img{animation:atKen 10s ease-in-out infinite}
+.at-chat.is-play .at-chat-ticks .b{animation:atTick 10s linear infinite}
+.at-chat.is-play .at-chat-ticks .g{animation:atTickG 10s linear infinite}
+.at-chat.is-play .at-chat-reply{animation:atReply 10s var(--ease) infinite}
+@keyframes atTyping{0%{opacity:0;transform:translateY(8px) scale(.9)}4%,14%{opacity:1;transform:none}17%,100%{opacity:0;transform:scale(.9)}}
+@keyframes atMsgIn{0%,15%{opacity:0;transform:translateY(18px) scale(.94)}22%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes atKen{0%,20%{transform:scale(1)}90%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes atTick{0%,36%{opacity:0}40%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes atTickG{0%,36%{opacity:1}40%,100%{opacity:0}}
+@keyframes atReply{0%,50%{opacity:0;transform:translateY(14px) scale(.94)}57%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-6px)}}
+/* WhatsApp icons in the page palette */
+.at-head-wa{color:var(--ink)}
+.at-btn--line svg{color:var(--champ)}
+.at-btn--ghost svg{color:var(--champ-2)}
+.at-tpl--custom .at-btn svg{color:var(--esp)}
