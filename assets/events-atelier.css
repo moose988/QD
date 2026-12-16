@@ -617,3 +617,4 @@ body.at .qdbk-err{background:#fbefe9;border-color:#e6c2b4;color:#8a3b25}
 body.at .qdbk-err a{color:#8a3b25;border-color:#8a3b25}
 body.at .qdbk-done .ic{background:linear-gradient(135deg,#f6ead3,#d6c09a 45%,#a8854f);color:var(--esp);box-shadow:0 0 0 10px rgba(214,192,154,.18)}
 body.at .qdbk-m::before{background:var(--line-2)}
+.at [hidden]{display:none!important}
