@@ -75,112 +75,40 @@
     });
   }
 
-  /* interactive sample invitation (Shiraa: veil → film → living sea → details) */
-  var inv = $('#atInv'), env = $('#atEnv'), sc = $('#atInvScroll'), film = $('#atFilm'), loop = $('#atLoop');
-  var chs = $$('.at-ch'), filmTimer = null;
-  var chRow = $('#atChs');
-  function setCh(n) {
-    chs.forEach(function (c) {
-      var on = +c.getAttribute('data-ch') === n; c.classList.toggle('is-on', on);
-      if (on && chRow && innerWidth < 980) { var li = c.parentNode; chRow.scrollTo({ left: li.offsetLeft - (chRow.clientWidth - li.offsetWidth) / 2, behavior: 'smooth' }); }
-    });
+  /* the real Shiraa sample, embedded. events.qdsystems.ae only allows framing on www.qdsystems.ae,
+     so other hosts (previews) show the poster and open the sample in a new tab. */
+  var inv = $('#atInv'), frame = $('#atFrame'), scaleBox = $('#atScale');
+  var LIVE = location.hostname === 'www.qdsystems.ae';
+  var sampleUrl = inv ? inv.getAttribute('data-src') : '';
+  function fit() {
+    if (!inv || !frame) return;
+    var w = inv.clientWidth, h = inv.clientHeight, v = 390, s = w / v;
+    frame.style.width = v + 'px'; frame.style.height = Math.ceil(h / s) + 'px';
+    frame.style.transform = 'scale(' + s + ')';
   }
-  function loadVid(v) { if (!v) return; var src = v.querySelector('source[data-src]'); if (src && !src.getAttribute('src')) { src.setAttribute('src', src.getAttribute('data-src')); v.load(); } }
-  function playLoop() { loadVid(loop); if (loop) { var pr = loop.play(); if (pr && pr.catch) pr.catch(function () {}); } }
-  function showInvitation(cb) {
-    if (!inv) return;
-    clearTimeout(filmTimer);
-    if (film) { try { film.pause(); } catch (_) {} }
-    var wasOpen = inv.getAttribute('data-state') === 'open';
-    inv.setAttribute('data-state', 'open'); if (!wasOpen) setCh(2);
-    playLoop();
-    setTimeout(function () { if (cb) cb(); }, wasOpen ? 0 : 500);
+  if (inv && frame) {
+    fit(); addEventListener('resize', fit);
+    if (LIVE) {
+      var poster = $('#atPoster'); if (poster) poster.addEventListener('click', function (e) { e.preventDefault(); });
+      frame.addEventListener('load', function () { if (frame.getAttribute('src')) inv.classList.add('is-live'); });
+      var startFrame = function () { if (!frame.getAttribute('src')) frame.setAttribute('src', sampleUrl); };
+      if ('IntersectionObserver' in window) {
+        var fio = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { startFrame(); fio.disconnect(); } }, { rootMargin: '500px' });
+        fio.observe(inv);
+      } else startFrame();
+      var rl = $('#atReload'); if (rl) { rl.hidden = false; rl.addEventListener('click', function () { inv.classList.remove('is-live'); frame.setAttribute('src', 'about:blank'); setTimeout(function () { frame.setAttribute('src', sampleUrl); }, 60); }); }
+    }
   }
-  function liftVeil() {
-    if (!inv || inv.getAttribute('data-state') !== 'closed') return;
-    if (!film) { showInvitation(); return; }
-    loadVid(film); loadVid(loop);
-    inv.setAttribute('data-state', 'film'); setCh(1);
-    try { film.currentTime = 0; } catch (_) {}
-    var pr = film.play();
-    if (pr && pr.catch) pr.catch(function () { showInvitation(); });
-    filmTimer = setTimeout(showInvitation, 14000);
-  }
-  if (film) { film.addEventListener('ended', function () { showInvitation(); }); film.addEventListener('error', function () { if (inv.getAttribute('data-state') === 'film') showInvitation(); }, true); }
-  function closeInv() {
-    if (!inv) return; clearTimeout(filmTimer);
-    [film, loop].forEach(function (v) { if (v) { try { v.pause(); v.currentTime = 0; } catch (_) {} } });
-    sc.scrollTop = 0; inv.setAttribute('data-state', 'closed'); setCh(1);
-  }
-  if (env) env.addEventListener('click', liftVeil);
-  var fskip = $('#atFilmSkip'); if (fskip) fskip.addEventListener('click', function () { showInvitation(); });
-  var reseal = $('#atReseal'); if (reseal) reseal.addEventListener('click', closeInv);
-  chs.forEach(function (c) {
-    c.addEventListener('click', function () {
-      var n = +c.getAttribute('data-ch');
-      if (n === 1) { closeInv(); liftVeil(); }
-      else showInvitation(function () {
-        var t = sc.querySelector('[data-sec="' + n + '"]');
-        if (t) sc.scrollTo({ top: t.offsetTop, behavior: 'smooth' });
-        setCh(n);
-      });
-      if (innerWidth < 980) { var ph = $('#atPhone'), r = ph && ph.getBoundingClientRect(); if (r && (r.top < 60 || r.bottom > innerHeight)) ph.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-    });
+  var sheet = $('#atSheet'), sheetFrame = $('#atSheetFrame'), fullBtn = $('#atFull');
+  function closeSheet() { if (!sheet) return; sheet.hidden = true; document.body.classList.remove('at-sheet-open'); if (fullBtn) fullBtn.focus(); }
+  if (fullBtn) fullBtn.addEventListener('click', function () {
+    if (!LIVE || !sheet) { window.open(sampleUrl, '_blank', 'noopener'); return; }
+    if (!sheetFrame.getAttribute('src')) sheetFrame.setAttribute('src', sampleUrl);
+    sheet.hidden = false; document.body.classList.add('at-sheet-open');
+    var c = $('#atSheetClose'); if (c) c.focus();
   });
-  if (sc) sc.addEventListener('scroll', function () {
-    if (inv.getAttribute('data-state') !== 'open') return;
-    var best = 2, top = sc.scrollTop + sc.clientHeight * .35;
-    $$('[data-sec]', sc).forEach(function (s) { if (s.offsetTop <= top) best = +s.getAttribute('data-sec'); });
-    if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 8) best = 6;
-    setCh(best);
-  }, { passive: true });
-  setCh(1);
-  /* pause the sea loop when the phone is off screen */
-  if (loop && 'IntersectionObserver' in window) new IntersectionObserver(function (e) {
-    if (!e[0].isIntersecting) { try { loop.pause(); } catch (_) {} } else if (inv.getAttribute('data-state') === 'open') playLoop();
-  }).observe(inv);
-
-  /* the sample's date: Friday 19 March 2027, 8:00 PM Dubai */
-  var target = new Date('2027-03-19T20:00:00+04:00');
-  function fmtDate() {
-    var txt;
-    try {
-      var loc = { en: 'en-GB', ar: 'ar-AE', zh: 'zh-CN', ru: 'ru-RU' }[lang()] || 'en-GB';
-      txt = new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Dubai' }).format(target) + ' · ' +
-        new Intl.DateTimeFormat(loc === 'en-GB' ? 'en-US' : loc, { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Dubai' }).format(target);
-    } catch (_) { txt = 'Friday, 19 March 2027 · 8:00 PM'; }
-    ['#atInvDate', '#atInvDate2'].forEach(function (id) { var el = $(id); if (el) el.textContent = txt; });
-  }
-  fmtDate(); addEventListener('qd:langchange', function () { setTimeout(fmtDate, 0); });
-  var cd = $('#atCd');
-  function tick() {
-    if (!cd) return;
-    var s = Math.max(0, Math.floor((target - Date.now()) / 1000));
-    var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
-    $$('[data-cd]', cd).forEach(function (b) { var k = b.getAttribute('data-cd'); b.textContent = (v[k] < 10 ? '0' : '') + v[k]; });
-  }
-  tick(); setInterval(tick, 1000);
-
-  /* sample RSVP (nothing is sent) */
-  var form = $('#atRsvp');
-  if (form) {
-    var choice = 'yes', n = 2, out = $('#atGuestN'), guests = $('#atGuests'), done = $('#atRsvpDone');
-    $$('[data-rsvp]', form).forEach(function (b) {
-      b.addEventListener('click', function () {
-        choice = b.getAttribute('data-rsvp');
-        $$('[data-rsvp]', form).forEach(function (x) { var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-checked', on ? 'true' : 'false'); });
-        guests.classList.toggle('is-off', choice === 'no'); done.hidden = true;
-      });
-    });
-    $$('[data-step]', form).forEach(function (b) {
-      b.addEventListener('click', function () { n = Math.min(6, Math.max(1, n + +b.getAttribute('data-step'))); out.textContent = n; done.hidden = true; });
-    });
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      done.textContent = choice === 'yes' ? copy('invThanks', 'Thank you, your reply is in.') : copy('invThanksNo', 'Thank you for letting us know.');
-      done.hidden = false;
-    });
-  }
+  var sc2 = $('#atSheetClose'); if (sc2) sc2.addEventListener('click', closeSheet);
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet && !sheet.hidden) closeSheet(); });
 
   /* wax seal tilt */
   var seal = $('#atSeal');

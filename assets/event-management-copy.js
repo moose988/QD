@@ -77,7 +77,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "expKicker": "Try it yourself",
   "expA": "Open the",
   "expB": "invitation.",
-  "expSub": "A fictional sample. Lift the veil, scroll, find your seat and reply.",
+  "expSub": "Our real Shiraa sample, live. Swipe up to lift the veil, then scroll, find your seat and reply.",
   "ch1": "The opening",
   "ch1d": "Lift the veil to play a short film.",
   "ch2": "Your names",
@@ -229,7 +229,10 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invNo2": "Can’t make it.",
   "invBless": "May God bless you both, and bless your life together.",
   "invCome": "Come as you are; the evening is waiting for you.",
-  "chatReply": "We’ll be there! Mabrook 🤍"
+  "chatReply": "We’ll be there! Mabrook 🤍",
+  "liveOpen": "Open the invitation",
+  "liveFull": "View full screen",
+  "liveRestart": "Restart"
  },
  "ar": {
   "title": "QD Events | دعوات رقمية وإدارة المناسبات",
@@ -307,7 +310,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "expKicker": "جرّبها بنفسك",
   "expA": "افتح",
   "expB": "الدعوة.",
-  "expSub": "دعوة تجريبية بأسماء خيالية. ارفع الطرحة، تصفّح، اعرف مقعدك وأرسل ردّك.",
+  "expSub": "نموذج «شراع» الحقيقي، مباشرة. اسحب للأعلى لرفع الطرحة، ثم تصفّح، اعرف مقعدك وأرسل ردّك.",
   "ch1": "الافتتاح",
   "ch1d": "ارفع الطرحة لتشاهد فيلماً قصيراً.",
   "ch2": "الأسماء",
@@ -459,7 +462,10 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invNo2": "لا أستطيع الحضور.",
   "invBless": "بارك الله لكما وبارك عليكما.",
   "invCome": "تعالوا كما أنتم؛ الأمسية بانتظاركم.",
-  "chatReply": "سنكون هناك! مبروك 🤍"
+  "chatReply": "سنكون هناك! مبروك 🤍",
+  "liveOpen": "افتح الدعوة",
+  "liveFull": "عرض بملء الشاشة",
+  "liveRestart": "إعادة"
  },
  "zh": {
   "title": "QD Events | 数字请柬与活动管理",
@@ -537,7 +543,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "expKicker": "亲自体验",
   "expA": "打开",
   "expB": "请柬。",
-  "expSub": "虚构样例。揭开头纱，滑动浏览，找到座位并回复。",
+  "expSub": "真实的 Shiraa 样例，实时体验。向上滑动揭开头纱，然后浏览、找到座位并回复。",
   "ch1": "开场",
   "ch1d": "揭开头纱，播放一段短片。",
   "ch2": "姓名",
@@ -689,7 +695,10 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invNo2": "无法出席。",
   "invBless": "愿主赐福你们，赐福你们共同的生活。",
   "invCome": "随心而来，这个夜晚在等您。",
-  "chatReply": "我们一定到场！恭喜 🤍"
+  "chatReply": "我们一定到场！恭喜 🤍",
+  "liveOpen": "打开请柬",
+  "liveFull": "全屏查看",
+  "liveRestart": "重新开始"
  },
  "ru": {
   "title": "QD Events | Цифровые приглашения и управление событиями",
@@ -767,7 +776,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "expKicker": "Попробуйте сами",
   "expA": "Откройте",
   "expB": "приглашение.",
-  "expSub": "Вымышленный образец. Поднимите фату, листайте, найдите своё место и ответьте.",
+  "expSub": "Настоящий образец Shiraa вживую. Смахните вверх, чтобы поднять фату, листайте, найдите место и ответьте.",
   "ch1": "Открытие",
   "ch1d": "Поднимите фату — и начнётся короткий фильм.",
   "ch2": "Имена",
@@ -919,6 +928,9 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "invNo2": "Не смогу.",
   "invBless": "Да благословит Бог вас обоих и вашу совместную жизнь.",
   "invCome": "Приходите такими, какие вы есть: вечер ждёт вас.",
-  "chatReply": "Обязательно будем! Поздравляем 🤍"
+  "chatReply": "Обязательно будем! Поздравляем 🤍",
+  "liveOpen": "Открыть приглашение",
+  "liveFull": "На весь экран",
+  "liveRestart": "Заново"
  }
 };

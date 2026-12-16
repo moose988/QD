@@ -17,6 +17,13 @@
     ['Business dashboard & systems', 'book.opt.dash', 'Business dashboard & systems'],
     ['Not sure yet', 'book.opt.unsure', 'Not sure yet — I\'d like advice']
   ];
+  /* a page can list services to show first: <body data-book-first="Digital invitations|QD Photo Bucket"> */
+  var first = (document.body.getAttribute('data-book-first') || '').split('|').filter(Boolean);
+  if (first.length) OPTS.sort(function (a, b) {
+    var ia = first.indexOf(a[0]), ib = first.indexOf(b[0]);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
   var css = '' +
