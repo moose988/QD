@@ -270,7 +270,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link as="image" href="/assets/knot-still.webp" rel="preload" type="image/webp"/>
-<link href="/assets/home.css?v=17" rel="stylesheet"/>
+<link href="/assets/home.css?v=18" rel="stylesheet"/>
 <link href="/chatbot/chatbot.css?v=7" rel="stylesheet"/>
 </head>
 <body>
@@ -392,12 +392,13 @@
 <div class="mock mk-ev">
 <div class="invite"><small data-i18n="hm.mk.invite">أنتم مدعوون</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span data-i18n="hm.mk.attend">سأحضر</span></span></div>
 <div class="card counter"><div class="gauge"><svg viewbox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"></circle><circle class="fg" cx="50" cy="50" r="42"></circle></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">ضيوف أكّدوا الحضور</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
+<div class="card pbk"><span class="pbk-h"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"></path><circle cx="12" cy="13" r="3.4"></circle></svg><span data-i18n="hm.mk.pbk">Photo Bucket</span></span><div class="pbk-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div><small><b data-count="86">86</b> <span data-i18n="hm.mk.pbk.n">صورة من الضيوف</span></small></div>
 </div>
 </div>
 <div class="svc-text">
 <span class="svc-name"><span class="ic"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg></span><span data-i18n="home.svc.events.k">الفعاليات</span></span>
 <h3 data-i18n="home.svc.events.h">نظّم فعالياتك</h3>
-<p data-i18n="home.svc.events.p">دعوات رقمية مع ردود الضيوف وتوزيع المقاعد وتنظيم الوصول، في مكان واحد.</p>
+<p data-i18n="home.svc.events.p">دعوات رقمية مع ردود الضيوف وتوزيع المقاعد وتنظيم الوصول، ومعها QD Photo Bucket: رمز QR على كل طاولة يجمع صور ضيوفك في ألبوم خاص واحد.</p>
 <a class="svc-link" href="/event-management"><span data-i18n="home.svc.more">اعرف المزيد</span><span class="sr-only" data-i18n="home.svc.events.sr"> عن إدارة الفعاليات</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </article>
@@ -619,7 +620,7 @@
 </div>
 <label data-i18n="book.email" for="bEmail">البريد الإلكتروني</label><input id="bEmail" placeholder="you@business.com" required="" type="email"/>
 <label data-i18n="book.purpose" for="bPurpose">ما الموضوع؟</label>
-<select id="bPurpose" required=""><option data-i18n="book.opt1">موقع جديد</option><option data-i18n="book.opt2">نظام كامل (حجز / أتمتة / لوحة تحكم)</option><option data-i18n="book.opt3">حلول NFC</option><option data-i18n="book.opt4">لست متأكداً بعد — أريد استشارة</option></select>
+<select id="bPurpose" required=""><option data-i18n="book.opt.web" value="Website development">موقع جديد</option><option data-i18n="book.opt.invite" value="Digital invitations">الدعوات الرقمية</option><option data-i18n="book.opt.photobucket" value="QD Photo Bucket">QD Photo Bucket</option><option data-i18n="book.opt.ai" value="AI chatbot &amp; automation">روبوت محادثة ذكي وأتمتة</option><option data-i18n="book.opt.booking" value="Online booking system">نظام حجز إلكتروني</option><option data-i18n="book.opt.nfc" value="NFC solutions">حلول NFC (قوائم الطعام، بطاقات العمل)</option><option data-i18n="book.opt.dash" value="Business dashboard &amp; systems">لوحة تحكم وأنظمة للأعمال</option><option data-i18n="book.opt.unsure" value="Not sure yet">لست متأكداً بعد — أريد استشارة</option></select>
 <div class="mrow" style="margin-top:0">
 <div><label data-i18n="book.date" for="bDate">التاريخ المفضل</label><input id="bDate" required="" type="date"/></div>
 <div><label data-i18n="book.time" for="bTime">الوقت المفضل</label><input id="bTime" required="" type="time"/></div>

@@ -177,7 +177,7 @@ if(window.visualViewport){visualViewport.addEventListener('resize',qdSyncMobileO
 addEventListener('resize',qdSyncMobileOverlayLayout);
 window.qdOpenBooking=openBooking;
 document.querySelectorAll('[data-book]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();openBooking();}));
-const bookingRouteParams=new URLSearchParams(location.search);if(bookingRouteParams.get('book')==='1'){bookingRouteParams.delete('book');history.replaceState(null,'',location.pathname+(bookingRouteParams.size?'?'+bookingRouteParams.toString():'')+location.hash);setTimeout(openBooking,0);}
+const bookingRouteParams=new URLSearchParams(location.search);if(bookingRouteParams.get('book')==='1'){const bookTopic=(bookingRouteParams.get('topic')||'').toLowerCase();bookingRouteParams.delete('book');bookingRouteParams.delete('topic');if(bookTopic){const sel=document.getElementById('bPurpose');const opt=sel&&Array.from(sel.options).find(o=>o.value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')===bookTopic);if(opt)sel.value=opt.value;}history.replaceState(null,'',location.pathname+(bookingRouteParams.size?'?'+bookingRouteParams.toString():'')+location.hash);setTimeout(openBooking,0);}
 const bookClose=document.getElementById('bookClose');if(bookClose)bookClose.addEventListener('click',closeBooking);
 if(bookModal){bookModal.addEventListener('click',e=>{if(e.target===bookModal)closeBooking();});}
 addEventListener('keydown',e=>{if(e.key==='Escape'&&bookModal&&bookModal.classList.contains('open'))closeBooking();});

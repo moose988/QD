@@ -270,7 +270,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/assets/knot-still.webp" type="image/webp">
-<link rel="stylesheet" href="assets/home.css?v=17">
+<link rel="stylesheet" href="assets/home.css?v=18">
 <link rel="stylesheet" href="/chatbot/chatbot.css?v=7">
 </head>
 <body>
@@ -399,6 +399,7 @@
             <div class="mock mk-ev">
               <div class="invite"><small data-i18n="hm.mk.invite">You are invited</small><b>Layla &amp; Zaid</b><small>20 · 12 · 2026</small><div class="seal"></div><span class="rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hm.mk.attend">Attending</span></span></div>
               <div class="card counter"><div class="gauge"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42"/></svg><b><span data-count="128">128</span><small>/150</small></b></div><small data-i18n="hm.mk.rsvp">Guests attending</small><div class="faces"><i></i><i></i><i></i><i></i></div></div>
+              <div class="card pbk"><span class="pbk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span data-i18n="hm.mk.pbk">Photo Bucket</span></span><div class="pbk-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div><small><b data-count="86">86</b> <span data-i18n="hm.mk.pbk.n">photos from guests</span></small></div>
             </div>
           </div>
           <div class="svc-text">
@@ -634,7 +635,7 @@
         </div>
         <label for="bEmail" data-i18n="book.email">Email</label><input id="bEmail" type="email" required placeholder="you@business.com">
         <label for="bPurpose" data-i18n="book.purpose">What's it about?</label>
-        <select id="bPurpose" required><option data-i18n="book.opt1">A new website</option><option data-i18n="book.opt2">A full system (booking / automation / dashboard)</option><option data-i18n="book.opt3">NFC solutions</option><option data-i18n="book.opt4">Not sure yet — I'd like advice</option></select>
+        <select id="bPurpose" required><option value="Website development" data-i18n="book.opt.web">A new website</option><option value="Digital invitations" data-i18n="book.opt.invite">Digital invitations</option><option value="QD Photo Bucket" data-i18n="book.opt.photobucket">QD Photo Bucket</option><option value="AI chatbot &amp; automation" data-i18n="book.opt.ai">AI chatbot &amp; automation</option><option value="Online booking system" data-i18n="book.opt.booking">Online booking system</option><option value="NFC solutions" data-i18n="book.opt.nfc">NFC solutions (menus, business cards)</option><option value="Business dashboard &amp; systems" data-i18n="book.opt.dash">Business dashboard &amp; systems</option><option value="Not sure yet" data-i18n="book.opt.unsure">Not sure yet — I'd like advice</option></select>
         <div class="mrow" style="margin-top:0">
           <div><label for="bDate" data-i18n="book.date">Preferred date</label><input id="bDate" type="date" required></div>
           <div><label for="bTime" data-i18n="book.time">Preferred time</label><input id="bTime" type="time" required></div>
@@ -672,7 +673,7 @@
 </script>
 <script src="i18n.js?v=6"></script>
 <script src="assets/knot.js?v=4" defer></script>
-<script src="assets/home.js?v=3" defer></script>
+<script src="assets/home.js?v=4" defer></script>
 <script src="/chatbot/chatbot.js?v=2" defer></script>
 </body>
 </html>
