@@ -233,7 +233,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "liveOpen": "Open the invitation",
   "liveFull": "View full screen",
   "liveRestart": "Restart",
-  "introSub": "Invitation atelier · Dubai"
+  "introSub": "Invitations to remember · Memories to keep"
  },
  "ar": {
   "title": "QD Events | دعوات رقمية وإدارة المناسبات",
@@ -467,7 +467,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "liveOpen": "افتح الدعوة",
   "liveFull": "عرض بملء الشاشة",
   "liveRestart": "إعادة",
-  "introSub": "أتيليه الدعوات · دبي"
+  "introSub": "دعوات لا تُنسى · وذكريات تبقى"
  },
  "zh": {
   "title": "QD Events | 数字请柬与活动管理",
@@ -701,7 +701,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "liveOpen": "打开请柬",
   "liveFull": "全屏查看",
   "liveRestart": "重新开始",
-  "introSub": "请柬工作室 · 迪拜"
+  "introSub": "难忘的请柬 · 珍藏的回忆"
  },
  "ru": {
   "title": "QD Events | Цифровые приглашения и управление событиями",
@@ -935,6 +935,6 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "liveOpen": "Открыть приглашение",
   "liveFull": "На весь экран",
   "liveRestart": "Заново",
-  "introSub": "Ателье приглашений · Дубай"
+  "introSub": "Приглашения, которые помнят · Воспоминания, которые хранят"
  }
 };
