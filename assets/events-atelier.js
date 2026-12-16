@@ -75,48 +75,75 @@
     });
   }
 
-  /* interactive sample invitation */
-  var inv = $('#atInv'), env = $('#atEnv'), sc = $('#atInvScroll');
-  var chs = $$('.at-ch');
+  /* interactive sample invitation (Shiraa: veil → film → living sea → details) */
+  var inv = $('#atInv'), env = $('#atEnv'), sc = $('#atInvScroll'), film = $('#atFilm'), loop = $('#atLoop');
+  var chs = $$('.at-ch'), filmTimer = null;
   function setCh(n) { chs.forEach(function (c) { c.classList.toggle('is-on', +c.getAttribute('data-ch') === n); }); }
-  function openInv(cb) {
+  function loadVid(v) { if (!v) return; var src = v.querySelector('source[data-src]'); if (src && !src.getAttribute('src')) { src.setAttribute('src', src.getAttribute('data-src')); v.load(); } }
+  function playLoop() { loadVid(loop); if (loop) { var pr = loop.play(); if (pr && pr.catch) pr.catch(function () {}); } }
+  function showInvitation(cb) {
     if (!inv) return;
-    if (inv.getAttribute('data-state') === 'open') { if (cb) cb(); return; }
-    inv.setAttribute('data-state', 'open'); setCh(2);
-    setTimeout(function () { if (cb) cb(); }, 650);
+    clearTimeout(filmTimer);
+    if (film) { try { film.pause(); } catch (_) {} }
+    var wasOpen = inv.getAttribute('data-state') === 'open';
+    inv.setAttribute('data-state', 'open'); if (!wasOpen) setCh(2);
+    playLoop();
+    setTimeout(function () { if (cb) cb(); }, wasOpen ? 0 : 500);
   }
-  function closeInv() { if (!inv) return; sc.scrollTop = 0; inv.setAttribute('data-state', 'closed'); setCh(1); }
-  if (env) env.addEventListener('click', function () { openInv(); });
+  function liftVeil() {
+    if (!inv || inv.getAttribute('data-state') !== 'closed') return;
+    if (!film) { showInvitation(); return; }
+    loadVid(film); loadVid(loop);
+    inv.setAttribute('data-state', 'film'); setCh(1);
+    try { film.currentTime = 0; } catch (_) {}
+    var pr = film.play();
+    if (pr && pr.catch) pr.catch(function () { showInvitation(); });
+    filmTimer = setTimeout(showInvitation, 14000);
+  }
+  if (film) { film.addEventListener('ended', function () { showInvitation(); }); film.addEventListener('error', function () { if (inv.getAttribute('data-state') === 'film') showInvitation(); }, true); }
+  function closeInv() {
+    if (!inv) return; clearTimeout(filmTimer);
+    [film, loop].forEach(function (v) { if (v) { try { v.pause(); v.currentTime = 0; } catch (_) {} } });
+    sc.scrollTop = 0; inv.setAttribute('data-state', 'closed'); setCh(1);
+  }
+  if (env) env.addEventListener('click', liftVeil);
+  var fskip = $('#atFilmSkip'); if (fskip) fskip.addEventListener('click', function () { showInvitation(); });
   var reseal = $('#atReseal'); if (reseal) reseal.addEventListener('click', closeInv);
   chs.forEach(function (c) {
     c.addEventListener('click', function () {
       var n = +c.getAttribute('data-ch');
-      if (n === 1) { closeInv(); return; }
-      openInv(function () {
+      if (n === 1) { closeInv(); liftVeil(); }
+      else showInvitation(function () {
         var t = sc.querySelector('[data-sec="' + n + '"]');
-        if (t) sc.scrollTo({ top: t.offsetTop - (n === 2 ? 0 : 20), behavior: 'smooth' });
+        if (t) sc.scrollTo({ top: t.offsetTop, behavior: 'smooth' });
         setCh(n);
       });
       if (innerWidth < 980) { var ph = $('#atPhone'); if (ph) ph.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
     });
   });
   if (sc) sc.addEventListener('scroll', function () {
+    if (inv.getAttribute('data-state') !== 'open') return;
     var best = 2, top = sc.scrollTop + sc.clientHeight * .35;
     $$('[data-sec]', sc).forEach(function (s) { if (s.offsetTop <= top) best = +s.getAttribute('data-sec'); });
     if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 8) best = 6;
     setCh(best);
   }, { passive: true });
   setCh(1);
+  /* pause the sea loop when the phone is off screen */
+  if (loop && 'IntersectionObserver' in window) new IntersectionObserver(function (e) {
+    if (!e[0].isIntersecting) { try { loop.pause(); } catch (_) {} } else if (inv.getAttribute('data-state') === 'open') playLoop();
+  }).observe(inv);
 
-  /* sample date (always ~6 weeks ahead) + countdown */
-  var target = new Date(); target.setDate(target.getDate() + 45); target.setHours(20, 0, 0, 0);
+  /* the sample's date: Friday 19 March 2027, 8:00 PM Dubai */
+  var target = new Date('2027-03-19T20:00:00+04:00');
   function fmtDate() {
-    var el = $('#atInvDate'); if (!el) return;
+    var txt;
     try {
       var loc = { en: 'en-GB', ar: 'ar-AE', zh: 'zh-CN', ru: 'ru-RU' }[lang()] || 'en-GB';
-      el.textContent = new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(target) + ' · ' +
-        new Intl.DateTimeFormat(loc, { hour: 'numeric', minute: '2-digit' }).format(target);
-    } catch (_) { el.textContent = target.toDateString(); }
+      txt = new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Dubai' }).format(target) + ' · ' +
+        new Intl.DateTimeFormat(loc === 'en-GB' ? 'en-US' : loc, { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Dubai' }).format(target);
+    } catch (_) { txt = 'Friday, 19 March 2027 · 8:00 PM'; }
+    ['#atInvDate', '#atInvDate2'].forEach(function (id) { var el = $(id); if (el) el.textContent = txt; });
   }
   fmtDate(); addEventListener('qd:langchange', function () { setTimeout(fmtDate, 0); });
   var cd = $('#atCd');
