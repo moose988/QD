@@ -103,6 +103,7 @@
   if (sc) sc.addEventListener('scroll', function () {
     var best = 2, top = sc.scrollTop + sc.clientHeight * .35;
     $$('[data-sec]', sc).forEach(function (s) { if (s.offsetTop <= top) best = +s.getAttribute('data-sec'); });
+    if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 8) best = 6;
     setCh(best);
   }, { passive: true });
   setCh(1);
