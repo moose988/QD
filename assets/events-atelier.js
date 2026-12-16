@@ -15,7 +15,7 @@
   var intro = $('#atIntro');
   function endIntro() { html.classList.remove('at-intro'); if (intro) intro.classList.add('is-gone'); }
   if (html.classList.contains('at-intro')) {
-    setTimeout(endIntro, 2600);
+    setTimeout(endIntro, 3150);
     var skip = $('#atSkip'); if (skip) skip.addEventListener('click', endIntro);
   }
 

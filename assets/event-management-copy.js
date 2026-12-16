@@ -31,7 +31,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "navBucket": "Photo Bucket",
   "navHow": "How it works",
   "navBook": "Book a call",
-  "skip": "Skip intro",
+  "skip": "Skip",
   "heroKicker": "QD Events · Invitation atelier · Dubai",
   "heroA": "Invitations your guests",
   "heroB": "can’t wait to open.",
@@ -232,7 +232,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "chatReply": "We’ll be there! Mabrook 🤍",
   "liveOpen": "Open the invitation",
   "liveFull": "View full screen",
-  "liveRestart": "Restart"
+  "liveRestart": "Restart",
+  "introSub": "Invitation atelier · Dubai"
  },
  "ar": {
   "title": "QD Events | دعوات رقمية وإدارة المناسبات",
@@ -264,7 +265,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "navBucket": "Photo Bucket",
   "navHow": "كيف نعمل",
   "navBook": "احجز مكالمة",
-  "skip": "تخطي المقدمة",
+  "skip": "تخطَّ",
   "heroKicker": "QD Events · أتيليه الدعوات · دبي",
   "heroA": "دعوات ينتظر ضيوفك",
   "heroB": "لحظة فتحها.",
@@ -465,7 +466,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "chatReply": "سنكون هناك! مبروك 🤍",
   "liveOpen": "افتح الدعوة",
   "liveFull": "عرض بملء الشاشة",
-  "liveRestart": "إعادة"
+  "liveRestart": "إعادة",
+  "introSub": "أتيليه الدعوات · دبي"
  },
  "zh": {
   "title": "QD Events | 数字请柬与活动管理",
@@ -497,7 +499,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "navBucket": "Photo Bucket",
   "navHow": "流程",
   "navBook": "预约通话",
-  "skip": "跳过开场",
+  "skip": "跳过",
   "heroKicker": "QD Events · 请柬工作室 · 迪拜",
   "heroA": "让宾客",
   "heroB": "迫不及待打开的请柬。",
@@ -698,7 +700,8 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "chatReply": "我们一定到场！恭喜 🤍",
   "liveOpen": "打开请柬",
   "liveFull": "全屏查看",
-  "liveRestart": "重新开始"
+  "liveRestart": "重新开始",
+  "introSub": "请柬工作室 · 迪拜"
  },
  "ru": {
   "title": "QD Events | Цифровые приглашения и управление событиями",
@@ -931,6 +934,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "chatReply": "Обязательно будем! Поздравляем 🤍",
   "liveOpen": "Открыть приглашение",
   "liveFull": "На весь экран",
-  "liveRestart": "Заново"
+  "liveRestart": "Заново",
+  "introSub": "Ателье приглашений · Дубай"
  }
 };
