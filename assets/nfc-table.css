@@ -447,3 +447,6 @@ body.ts .qdbk-m::before{background:var(--line)}
 }
 @media(min-width:1000px){.ts-hero,.ts-walnut,.ts-sec.ts-walnut{background-size:max(1500px,100vw) auto}}
 @media(min-width:1000px) and (max-width:1199px){.ts-no{max-width:340px}}
+
+/* closed from the first paint, before i18n.js adds its own styles */
+.lang-menu{position:absolute;opacity:0;pointer-events:none}

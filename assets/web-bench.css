@@ -399,3 +399,6 @@ body.wb .qdbk-m::before{background:#b9c0ba}
 @media(min-width:1024px) and (max-width:1279px){html[lang="ru"] .wb-chips{gap:4px;flex-wrap:nowrap;overflow-x:auto}html[lang="ru"] .wb-chips button{padding:0 8px;font-size:14px}html[lang="ru"] .wb-field .wb-btn{padding:0 12px;font-size:15px}}
 /* the frame is sized from the stage, so it must never size the stage back */
 @media(min-width:1024px){.wb-area{contain:size}}
+
+/* closed from the first paint, before i18n.js adds its own styles */
+.lang-menu{position:absolute;opacity:0;pointer-events:none}
