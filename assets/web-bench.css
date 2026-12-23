@@ -397,3 +397,5 @@ body.wb .qdbk-m::before{background:#b9c0ba}
 @media(min-width:1900px){html:not([lang="ar"]):not([lang="ru"]) .wb-hero h1.wb-h{font-size:3.45rem}}
 @media(min-width:1024px) and (max-width:1279px) and (max-height:800px){html[lang="ru"] .wb-tool small{display:none}html[lang="ru"] .wb-again{white-space:nowrap}html[lang="ru"] .wb-form{margin-top:10px}html[lang="ru"] .wb-hero .wb-lead{font-size:16px;margin-top:8px}}
 @media(min-width:1024px) and (max-width:1279px){html[lang="ru"] .wb-chips{gap:4px;flex-wrap:nowrap;overflow-x:auto}html[lang="ru"] .wb-chips button{padding:0 8px;font-size:14px}html[lang="ru"] .wb-field .wb-btn{padding:0 12px;font-size:15px}}
+/* the frame is sized from the stage, so it must never size the stage back */
+@media(min-width:1024px){.wb-area{contain:size}}
