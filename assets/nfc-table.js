@@ -238,8 +238,9 @@
   var rv = $$('.ts-rv');
   if ('IntersectionObserver' in window) {
     html.classList.add('ts-js');
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
-    rv.forEach(function (el) { io.observe(el); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { (e.target.__rv || e.target).classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+    /* the ticket waits hidden behind its slot, so watch the slot, not the ticket */
+    rv.forEach(function (el) { var w = el.closest('.ts-slot') || el; w.__rv = el; io.observe(w); });
   }
 
   /* floor plan + layers share one pattern: a list of buttons lights a part */

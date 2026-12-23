@@ -418,3 +418,32 @@ body.ts .qdbk-m::before{background:var(--line)}
 [dir="rtl"] .ts-logo{margin:0 0 0 auto}
 @media(min-width:700px){.cv-call svg{width:104px;height:104px}.cv-rev svg{width:34px;height:34px}.cv-loyal{grid-template-columns:repeat(4,40px)}.cv-loyal i{width:40px;height:40px}}
 @media(min-width:1000px){.ts-end-tag{top:64px}}
+
+/* narrow desktop windows and landscape tablets */
+@media(min-width:1000px) and (max-width:1199px){
+  .ts-spot{inset-inline-start:-4px;width:150px;height:150px;margin-top:-40px}
+  .ts-tag,.ts-ring{width:142px;height:142px}
+  .ts-phonebox{inset-inline-end:0;width:300px}
+  .ts-plate{width:206px;top:26px}.ts-glass{width:144px;left:0}
+  [dir="rtl"] .ts-glass{right:0}
+  .ts-nav{gap:20px}
+}
+/* short laptop screens */
+@media(min-width:1000px) and (max-height:700px){
+  .ts-hero-in{padding-top:76px;padding-bottom:18px}
+  .ts-stage{height:max(500px,calc(100svh - 96px))}
+  .ts-phone{--ph:max(460px,calc(100svh - 136px))}
+  .ts-name{margin-top:24px}
+  .ts-hero h1.ts-h{font-size:clamp(2.7rem,3.9vw,3.4rem)}
+  .ts-plate{width:190px;top:0}.ts-glass{display:none!important}
+  .ts-hero .ts-btns{margin-top:20px}
+}
+/* very large screens */
+@media(min-width:1900px){
+  .ts-wrap{max-width:1360px}
+  .ts-hero,.ts-walnut,.ts-sec.ts-walnut{background-size:2000px auto}
+  .ts-hero-in{min-height:min(980px,100svh)}
+  .ts-hero h1.ts-h{font-size:5rem}
+}
+@media(min-width:1000px){.ts-hero,.ts-walnut,.ts-sec.ts-walnut{background-size:max(1500px,100vw) auto}}
+@media(min-width:1000px) and (max-width:1199px){.ts-no{max-width:340px}}
