@@ -277,3 +277,5 @@ html[lang="ar"] :is(.wd-hero,.ai-hero,.bd-hero,.nf-hero,.ev-hero) h1{letter-spac
 
 h1,h2,.h2{text-wrap:balance}
 @media(min-width:941px){.ev-hero h1{font-size:clamp(2.9rem,2.3vw + 1.2rem,4.2rem)!important;max-width:22ch!important}}
+/* the language menu stays closed from the first paint */
+.lang-menu{position:absolute;opacity:0;pointer-events:none}

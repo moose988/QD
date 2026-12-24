@@ -686,7 +686,7 @@ body.at .qdbk-m::before{background:var(--line-2)}
 @keyframes atCue3r{from{transform:translateX(100%)}to{transform:translateX(-260%)}}
 /* wordmark: no round logo, "Events" sits right beside "QD" */
 .at-logo span{font-size:1.5rem;letter-spacing:.01em}
-.at-logo em{margin-inline-start:.22em}
+.at-logo span{direction:ltr;unicode-bidi:isolate}.at-logo em{margin:0}
 .ai-word{letter-spacing:.02em}
 .ai-word em{margin-inline-start:.2em;letter-spacing:0}
 .ai-sub{font:italic 400 1.08rem/1.4 var(--serif);letter-spacing:.02em;text-transform:none;color:#8b6a3e;padding:0 24px}
@@ -697,3 +697,5 @@ body.at .qdbk-m::before{background:var(--line-2)}
 html[lang="ru"] body.at main :is(h1.at-display,h2.at-h2){font-family:var(--serif)}
 /* small gold labels: a deeper gold on the ivory paper so they are easy to read */
 body.at .at-kicker:not(.at-kicker--light),body.at .site-foot h4{color:#7d5d2c}
+/* the language menu stays closed from the first paint */
+.lang-menu{position:absolute;opacity:0;pointer-events:none}
