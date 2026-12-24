@@ -450,3 +450,6 @@ body.ts .qdbk-m::before{background:var(--line)}
 
 /* closed from the first paint, before i18n.js adds its own styles */
 .lang-menu{position:absolute;opacity:0;pointer-events:none}
+
+/* the shared translation script sets its own heading font for Russian and Chinese; keep this page’s */
+html[lang] body.ts main :is(h1,h2,h3){font-family:var(--serif)}html[lang="zh"] body.ts{font-family:var(--sans)}

@@ -402,3 +402,8 @@ body.wb .qdbk-m::before{background:#b9c0ba}
 
 /* closed from the first paint, before i18n.js adds its own styles */
 .lang-menu{position:absolute;opacity:0;pointer-events:none}
+
+/* the shared translation script sets its own heading font for Russian and Chinese; keep this page’s */
+html[lang] body.wb main :is(h1,h2,h3){font-family:var(--disp)}html[lang="zh"] body.wb{font-family:var(--sans)}
+@media(max-width:350px){html[lang="ru"] body.wb main .wb-h{font-size:1.400rem}}
+@media(max-width:350px){html[lang="ru"] .wb-seg button{font-size:12px;padding:0 1px}html[lang="ru"] .wb-seg--sw i{display:none}}

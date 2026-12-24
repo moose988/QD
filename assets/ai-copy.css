@@ -291,3 +291,6 @@ body.dp .qdbk-done .ic{background:var(--carbon);color:var(--sheet);box-shadow:no
 body.qd-chat-open .dp-bar{visibility:hidden}
 html[lang="en"] body.dp .qdbk-m label,html[lang="ru"] body.dp .qdbk-m label{font:500 11px/1.4 var(--mono);letter-spacing:.03em;text-transform:uppercase;color:var(--soft)}
 .dp .qd-chat-gate-btn{color:#0a0a0b;font-weight:600}.dp .qd-chat-root,.dp .qd-chat-panel{letter-spacing:normal}
+
+/* the shared translation script sets its own heading font for Russian and Chinese; keep this page’s */
+html[lang] body.dp main :is(h1,h2,h3){font-family:var(--disp)}html[lang="zh"] body.dp{font-family:var(--sans)}
