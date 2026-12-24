@@ -40,7 +40,7 @@ html[lang="ar"] .lb-tag{font:600 12px/1.4 "IBM Plex Sans Arabic",sans-serif;lett
 .lang-menu{position:absolute;opacity:0;pointer-events:none}
 .lb .lang-btn{min-height:42px;border-radius:3px!important;border:1.5px solid var(--ink)!important;background:var(--enamel)!important;color:var(--ink)!important}
 .lb .lang-menu{background:var(--enamel)!important;border:2px solid var(--ink)!important;border-radius:3px!important;box-shadow:none!important}
-.lb .lang-menu button{min-height:44px;color:var(--ink)!important}.lb .lang-menu button:hover,.lb .lang-menu button.active{background:var(--shade)!important}
+.lb .lang-menu a{min-height:44px;color:var(--ink)!important}.lb .lang-menu a:hover,.lb .lang-menu a.active{background:var(--shade)!important}
 
 /* hero */
 .lb-hero{padding:66px 10px 0}
@@ -328,3 +328,6 @@ html[lang="zh"] body.lb{font-family:var(--sans)}
 @media(max-width:350px){.lb-hero h1.lb-h small.lb-eye{font-size:11px}}
 @media(min-width:768px){.lb-hero h1.lb-h small.lb-eye{top:25px;inset-inline-start:26px}}@media(min-width:1024px){.lb-hero h1.lb-h small.lb-eye{top:27px;inset-inline-start:32px}}@media(min-width:1440px){.lb-hero h1.lb-h small.lb-eye{inset-inline-start:44px}}
 .sh-h strong{font:600 17.500px/1.3 var(--sans)}
+/* the longer Russian label stays on one line */
+:lang(ru) .lb-bar .lb-btn{font-size:14px;white-space:nowrap}
+@media(max-width:374px){:lang(ru) .lb-bar .lb-btn{font-size:12.5px;padding-inline:6px}}

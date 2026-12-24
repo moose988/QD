@@ -48,8 +48,8 @@ html[lang="ru"] .ts-h{font-size:clamp(1.8rem,7.2vw,3.2rem)}
 .ts .lang-btn{min-height:44px;border-radius:12px!important;border:1px solid rgba(247,242,233,.3)!important;background:rgba(35,27,21,.35)!important;color:var(--linen)!important}
 .ts .is-solid .lang-btn{border-color:var(--line)!important;background:var(--linen)!important;color:var(--ink)!important}
 .ts .lang-menu{background:var(--linen)!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:0 20px 40px -18px rgba(35,27,21,.6)!important}
-.ts .lang-menu button{color:var(--ink)!important;min-height:44px}
-.ts .lang-menu button:hover,.ts .lang-menu button.active{background:var(--trav)!important}
+.ts .lang-menu a{color:var(--ink)!important;min-height:44px}
+.ts .lang-menu a:hover,.ts .lang-menu a.active{background:var(--trav)!important}
 
 /* hero */
 .ts-hero,.ts-walnut{background:#33241a url(/assets/nfc/walnut.webp) center top/900px auto;color:var(--linen)}
@@ -456,3 +456,6 @@ html[lang] body.ts main :is(h1,h2,h3){font-family:var(--serif)}html[lang="zh"] b
 /* the keyword line is the first line of the main heading */
 .ts-hero h1.ts-h small.ts-no{font-family:var(--sans);font-weight:400;letter-spacing:normal;text-wrap:wrap}.ts-hero h1.ts-h small.ts-no span{display:inline}
 .ts-intro .ts-hero h1+.ts-rise{animation-delay:2.25s}.ts-intro .ts-hero h1+.ts-rise+.ts-rise{animation-delay:2.4s}
+/* the longer Russian label stays on one line */
+:lang(ru) .ts-bar .ts-btn{font-size:14px;white-space:nowrap}
+@media(max-width:374px){:lang(ru) .ts-bar .ts-btn{font-size:12.5px;padding-inline:6px}}

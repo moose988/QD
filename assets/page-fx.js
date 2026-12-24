@@ -46,7 +46,7 @@
     o.innerHTML = SCENES[kind];
     document.body.appendChild(o);
     var row2 = a.closest('.svc'); if (row2) row2.classList.add('is-press');
-    try { var k = INTRO_KEYS[u.pathname.replace(/\/$/, '').replace(/^\/ar(?=\/)/, '')]; if (k) sessionStorage.setItem(k, '1'); } catch (_) {}
+    try { var k = INTRO_KEYS[u.pathname.replace(/\/$/, '').replace(/^\/(ar|ru|zh)(?=\/)/, '')]; if (k) sessionStorage.setItem(k, '1'); } catch (_) {}
     var done = false;
     function go() { if (done) return; done = true; location.href = u.href; }
     timers.push(setTimeout(go, 840));

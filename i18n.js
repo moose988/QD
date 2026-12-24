@@ -528,10 +528,10 @@
 
   // A page can pin its language (e.g. /ar is always Arabic so Google indexes it in Arabic).
   var FORCED = document.documentElement.getAttribute('data-force-lang');
-  // Page pairs: every Arabic page has its own address (/ and /ar, /restaurant-nfc and /ar/restaurant-nfc),
-  // so switching between English and Arabic moves between the two.
-  var AR_URL = document.documentElement.getAttribute('data-ar-home');
-  var EN_URL = document.documentElement.getAttribute('data-en-home') || '/';
+  // Every page in the set has one address per language: /restaurant-nfc, /ar/restaurant-nfc, /ru/..., /zh/...
+  // so choosing a language moves to that address.
+  var PATH = document.documentElement.getAttribute('data-path');
+  function urlFor(lang) { return ((lang === 'en' ? '' : '/' + lang) + (PATH === '/' ? '' : PATH)) || '/'; }
 
   function currentLang() {
     if (FORCED) return normalize(FORCED);
@@ -636,13 +636,10 @@
 
   function setLang(lang, persist) {
     lang = normalize(lang);
-    if (persist && AR_URL) {
-      var onAr = FORCED === 'ar';
-      if ((onAr && lang !== 'ar') || (!onAr && lang === 'ar')) {
-        try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
-        location.href = onAr ? EN_URL : AR_URL;
-        return;
-      }
+    if (persist && PATH && lang !== normalize(FORCED || 'en')) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+      location.href = urlFor(lang);
+      return;
     }
     window.QD_LANG = lang;
     var d = document.documentElement;
@@ -672,7 +669,10 @@
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
       menu.querySelectorAll('[data-lang]').forEach(function (b) {
-        b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); close(); });
+        b.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey) return; // real links: open in a new tab as usual
+          e.preventDefault(); setLang(b.getAttribute('data-lang'), true); close();
+        });
       });
       document.addEventListener('click', function (e) { if (!sw.contains(e.target)) close(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
@@ -697,7 +697,7 @@
       '.lang-menu{position:absolute;top:calc(100% + 8px);right:0;min-width:158px;padding:6px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(22,22,28,.99),rgba(12,12,14,.99));box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.05);opacity:0;transform:translateY(-8px) scale(.97);pointer-events:none;transition:opacity .2s var(--ease),transform .2s var(--ease);z-index:10001}',
       '[dir="rtl"] .lang-menu{right:auto;left:0}',
       '.lang-switch.open .lang-menu{opacity:1;transform:none;pointer-events:auto}',
-      '.lang-menu [data-lang]{width:100%;text-align:left;padding:10px 12px;border:0;border-radius:9px;background:none;color:var(--muted);font-family:inherit;font-size:14px;cursor:pointer;transition:background .15s,color .15s}',
+      '.lang-menu [data-lang]{text-decoration:none;box-sizing:border-box;width:100%;text-align:left;padding:10px 12px;border:0;border-radius:9px;background:none;color:var(--muted);font-family:inherit;font-size:14px;cursor:pointer;transition:background .15s,color .15s}',
       '[dir="rtl"] .lang-menu [data-lang]{text-align:right}',
       '.lang-menu [data-lang]:hover{background:rgba(255,255,255,.06);color:var(--fg)}',
       '.lang-menu [data-lang].active{color:var(--fg);background:rgba(255,255,255,.04)}',

@@ -592,7 +592,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
 /* ===== audit fixes (Dec 2026) ===== */
 /* 1. tap targets: 44px minimum */
 .nav-links a{min-height:44px;display:inline-flex;align-items:center}
-.lang-menu button{min-height:44px}
+.lang-menu a{min-height:44px}
 .foot-col a,.foot-bottom a{min-height:44px}
 .foot-col a[href^="mailto"]{direction:ltr;unicode-bidi:embed}
 /* 2. hero device stage keeps the same arrangement in Arabic so the phone never hides the laptop screenshot */
@@ -610,7 +610,7 @@ html[lang="ru"] .hero h1{max-width:16ch;font-size:clamp(2.1rem,4.3vw,3.7rem)}
   .svc-panel .mock{font-size:12px}
 }
 @media(min-width:640px) and (max-width:900px){.work-feat{grid-template-columns:1fr 1fr;gap:16px}}
-.lang-menu button{min-height:44px!important}
+.lang-menu a{min-height:44px!important}
 @media(min-width:769px){.foot-bottom{padding-inline-end:88px}}
 
 /* ===== Website card: Design → Build → Run (was the hero visual) ===== */

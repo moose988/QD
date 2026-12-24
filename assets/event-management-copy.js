@@ -478,9 +478,9 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "introSub": "دعوات لا تُنسى · وذكريات تبقى"
  },
  "zh": {
-  "title": "迪拜及阿联酋数字婚礼与活动请柬 | QD Events",
-  "description": "使用 QD Events 创建个性化数字请柬、收集宾客回复、安排座位并管理活动签到。",
-  "ogTitle": "QD Events | 请柬与庆典筹备",
+  "title": "迪拜电子婚礼请柬与活动邀请函 | 阿联酋 | QD Events",
+  "description": "迪拜及阿联酋电子婚礼请柬与活动邀请函：通过 WhatsApp 分享，收集宾客回复，安排座位，二维码签到，并汇集宾客照片。",
+  "ogTitle": "迪拜电子婚礼请柬与活动邀请函 | 阿联酋 | QD Events",
   "ogDescription": "将个性化数字请柬与宾客回复、座位安排和活动管理连接起来。",
   "breadcrumb": "QD Events",
   "whatsappUrl": "https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%E2%80%99d%20like%20to%20ask%20about%20a%20digital%20invitation.",
@@ -515,7 +515,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "heroKicker": "QD Events · 请柬工作室 · 迪拜",
   "heroA": "让宾客",
   "heroB": "迫不及待打开的请柬。",
-  "heroSub": "面向阿联酋婚礼与活动的数字请柬，含回复、座位安排和私密相册。",
+  "heroSub": "面向阿联酋婚礼与活动的电子请柬，含宾客回复、座位安排和私密相册。",
   "heroBook": "预约免费通话",
   "heroWa": "WhatsApp 联系",
   "heroScroll": "打开样例",
@@ -716,9 +716,9 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "introSub": "难忘的请柬 · 珍藏的回忆"
  },
  "ru": {
-  "title": "Цифровые приглашения на свадьбу в Дубае, ОАЭ | QD Events",
-  "description": "Создавайте персональные цифровые приглашения, собирайте ответы гостей, планируйте рассадку и отмечайте прибытие с QD Events.",
-  "ogTitle": "QD Events | Приглашения и подготовка праздника",
+  "title": "Электронные приглашения на свадьбу в Дубае, ОАЭ | QD Events",
+  "description": "Электронные приглашения на свадьбу и праздники в Дубае и ОАЭ: отправка в WhatsApp, ответы гостей, рассадка, вход по QR и общий фотоальбом.",
+  "ogTitle": "Электронные приглашения на свадьбу в Дубае, ОАЭ | QD Events",
   "ogDescription": "Персональные цифровые приглашения связаны с ответами гостей, рассадкой и управлением мероприятием.",
   "breadcrumb": "QD Events",
   "whatsappUrl": "https://wa.me/971504611123?text=Hi%20QD%20%E2%80%94%20I%E2%80%99d%20like%20to%20ask%20about%20a%20digital%20invitation.",
@@ -753,7 +753,7 @@ window.QD_SERVICE_PAGE_CONTENT.events = {
   "heroKicker": "QD Events · Ателье приглашений · Дубай",
   "heroA": "Приглашения, которые гости",
   "heroB": "захотят открыть.",
-  "heroSub": "Цифровые приглашения на свадьбы и праздники в ОАЭ: ответы гостей, рассадка и закрытый фотоальбом.",
+  "heroSub": "Электронные приглашения на свадьбы и праздники в ОАЭ: ответы гостей, рассадка и закрытый фотоальбом.",
   "heroBook": "Бесплатный звонок",
   "heroWa": "Написать в WhatsApp",
   "heroScroll": "Открыть образец",

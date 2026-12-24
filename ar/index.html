@@ -1,6 +1,6 @@
 <!doctype html>
 
-<html data-ar-home="/ar" data-force-lang="ar" dir="rtl" lang="ar">
+<html data-force-lang="ar" data-path="/" dir="rtl" lang="ar">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" name="viewport"/>
@@ -9,6 +9,8 @@
 <link href="https://www.qdsystems.ae/ar" rel="canonical"/>
 <link href="https://www.qdsystems.ae/" hreflang="en" rel="alternate"/>
 <link href="https://www.qdsystems.ae/ar" hreflang="ar" rel="alternate"/>
+<link href="https://www.qdsystems.ae/ru" hreflang="ru" rel="alternate"/>
+<link href="https://www.qdsystems.ae/zh" hreflang="zh" rel="alternate"/>
 <link href="https://www.qdsystems.ae/" hreflang="x-default" rel="alternate"/>
 <meta content="index, follow, max-image-preview:large" name="robots"/>
 <meta content="2oWbQ4a_M-yREsPj9L1PyI6aubpV_lRUwof3ZNpAiq0" name="google-site-verification"/>
@@ -377,7 +379,7 @@
 }</script>
 <script>
 /* Early language detect: runs before paint so RTL and lang are right from the first frame */
-(function(){try{var supported=['en','ar','zh','ru'];var l='ar';if(!l){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('ar')===0?'ar':n.indexOf('zh')===0?'zh':n.indexOf('ru')===0?'ru':'en';}if(supported.indexOf(l)<0)l='en';var d=document.documentElement;if(l==='ar'&&d.hasAttribute('data-ar-home')&&!d.hasAttribute('data-force-lang')){location.replace('/ar'+location.hash);return;}d.lang=l;d.setAttribute('dir',l==='ar'?'rtl':'ltr');window.QD_LANG=l;}catch(e){}document.documentElement.classList.add('js');})();
+(function(){try{var supported=['en','ar','zh','ru'];var l='ar';if(!l){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('ar')===0?'ar':n.indexOf('zh')===0?'zh':n.indexOf('ru')===0?'ru':'en';}if(supported.indexOf(l)<0)l='en';var d=document.documentElement;if(l!=='en'&&!d.hasAttribute('data-force-lang')){location.replace('/'+l+location.search+location.hash);return;}d.lang=l;d.setAttribute('dir',l==='ar'?'rtl':'ltr');window.QD_LANG=l;}catch(e){}document.documentElement.classList.add('js');})();
 </script>
 <link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/assets/qd-logo.jpeg" rel="icon" type="image/jpeg"/>
@@ -386,7 +388,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link as="image" href="/assets/knot-still.webp" rel="preload" type="image/webp"/>
-<link href="/assets/home.css?v=20" rel="stylesheet"/>
+<link href="/assets/home.css?v=21" rel="stylesheet"/>
 <link href="/chatbot/chatbot.css?v=7" rel="stylesheet"/>
 </head>
 <body>
@@ -408,10 +410,10 @@
 <span class="lang-cur" id="langCur"><span aria-hidden="true" class="lang-flag" data-flag-icon="gb"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#012169" height="45" width="60"></rect><path d="M0 0l60 45M60 0L0 45" stroke="#fff" stroke-width="9"></path><path d="M0 0l60 45M60 0L0 45" stroke="#c8102e" stroke-width="5"></path><path d="M30 0v45M0 22.5h60" stroke="#fff" stroke-width="15"></path><path d="M30 0v45M0 22.5h60" stroke="#c8102e" stroke-width="9"></path></svg></span> EN</span>
 </button>
 <div aria-label="Language" class="lang-menu" id="langMenu" role="listbox">
-<button data-lang="en" role="option" type="button"><span aria-hidden="true" class="lang-flag" data-flag-icon="gb"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#012169" height="45" width="60"></rect><path d="M0 0l60 45M60 0L0 45" stroke="#fff" stroke-width="9"></path><path d="M0 0l60 45M60 0L0 45" stroke="#c8102e" stroke-width="5"></path><path d="M30 0v45M0 22.5h60" stroke="#fff" stroke-width="15"></path><path d="M30 0v45M0 22.5h60" stroke="#c8102e" stroke-width="9"></path></svg></span> English</button>
-<button data-lang="ar" role="option" type="button"><span aria-hidden="true" class="lang-flag" data-flag-icon="ae"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#fff" height="45" width="60"></rect><rect fill="#ce1126" height="45" width="15"></rect><rect fill="#009739" height="15" width="45" x="15"></rect><rect fill="#000" height="15" width="45" x="15" y="30"></rect></svg></span> العربية</button>
-<button data-lang="zh" role="option" type="button"><span aria-hidden="true" class="lang-flag" data-flag-icon="cn"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#de2910" height="45" width="60"></rect><path d="M14 8l1.8 5.5h5.8l-4.7 3.4 1.8 5.5L14 19l-4.7 3.4 1.8-5.5-4.7-3.4h5.8z" fill="#ffde00"></path></svg></span> 简体中文</button>
-<button data-lang="ru" role="option" type="button"><span aria-hidden="true" class="lang-flag" data-flag-icon="ru"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#fff" height="45" width="60"></rect><rect fill="#0039a6" height="15" width="60" y="15"></rect><rect fill="#d52b1e" height="15" width="60" y="30"></rect></svg></span> Русский</button>
+<a data-lang="en" href="/" hreflang="en" role="option"><span aria-hidden="true" class="lang-flag" data-flag-icon="gb"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#012169" height="45" width="60"></rect><path d="M0 0l60 45M60 0L0 45" stroke="#fff" stroke-width="9"></path><path d="M0 0l60 45M60 0L0 45" stroke="#c8102e" stroke-width="5"></path><path d="M30 0v45M0 22.5h60" stroke="#fff" stroke-width="15"></path><path d="M30 0v45M0 22.5h60" stroke="#c8102e" stroke-width="9"></path></svg></span> English</a>
+<a data-lang="ar" href="/ar" hreflang="ar" role="option"><span aria-hidden="true" class="lang-flag" data-flag-icon="ae"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#fff" height="45" width="60"></rect><rect fill="#ce1126" height="45" width="15"></rect><rect fill="#009739" height="15" width="45" x="15"></rect><rect fill="#000" height="15" width="45" x="15" y="30"></rect></svg></span> العربية</a>
+<a data-lang="zh" href="/zh" hreflang="zh" role="option"><span aria-hidden="true" class="lang-flag" data-flag-icon="cn"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#de2910" height="45" width="60"></rect><path d="M14 8l1.8 5.5h5.8l-4.7 3.4 1.8 5.5L14 19l-4.7 3.4 1.8-5.5-4.7-3.4h5.8z" fill="#ffde00"></path></svg></span> 简体中文</a>
+<a data-lang="ru" href="/ru" hreflang="ru" role="option"><span aria-hidden="true" class="lang-flag" data-flag-icon="ru"><svg focusable="false" viewbox="0 0 60 45"><rect fill="#fff" height="45" width="60"></rect><rect fill="#0039a6" height="15" width="60" y="15"></rect><rect fill="#d52b1e" height="15" width="60" y="30"></rect></svg></span> Русский</a>
 </div>
 </div>
 <a class="btn btn-blue nav-cta" data-book="" data-i18n="hm.cta.book" href="#contact">احجز مكالمة مجانية</a>
@@ -773,7 +775,7 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
 })();
 </script>
-<script src="/i18n.js?v=7"></script>
+<script src="/i18n.js?v=8"></script>
 <script defer="" src="/assets/knot.js?v=4"></script>
 <script defer="" src="/assets/home.js?v=5"></script>
 <script defer="" src="/chatbot/chatbot.js?v=2"></script>

@@ -4,7 +4,7 @@
 
 - Based in: Dubai, United Arab Emirates
 - Works across: the UAE, including Abu Dhabi and Sharjah
-- Languages: English and Arabic
+- Languages: English and Arabic. The website can also be read in Russian and Simplified Chinese
 - Phone and WhatsApp: +971 50 461 1123 (https://wa.me/971504611123)
 - Email: contact@qdsystems.ae
 - Prices: every project gets one fixed, itemised quote in writing after a free 15-minute call
@@ -21,11 +21,30 @@
 
 ## Arabic pages
 
-- [Website development and web design (Arabic)](https://www.qdsystems.ae/ar/website-development)
-- [AI and WhatsApp chatbots, business automation (Arabic)](https://www.qdsystems.ae/ar/ai-automation)
-- [Restaurant NFC tags and digital menus (Arabic)](https://www.qdsystems.ae/ar/restaurant-nfc)
-- [Business dashboards, booking systems and order tracking (Arabic)](https://www.qdsystems.ae/ar/business-dashboards)
-- [QD Events: digital wedding and event invitations, and QD Photo Bucket (Arabic)](https://www.qdsystems.ae/ar/event-management)
+- [QD Systems](https://www.qdsystems.ae/ar)
+- [تصميم وتطوير المواقع الإلكترونية](https://www.qdsystems.ae/ar/website-development)
+- [شات بوت ذكي وواتساب وأتمتة الأعمال](https://www.qdsystems.ae/ar/ai-automation)
+- [منيو إلكتروني ووسوم NFC للمطاعم](https://www.qdsystems.ae/ar/restaurant-nfc)
+- [داشبورد وأنظمة إدارة أعمال مخصصة](https://www.qdsystems.ae/ar/business-dashboards)
+- [دعوات زواج ومناسبات إلكترونية وإدارة الضيوف](https://www.qdsystems.ae/ar/event-management)
+
+## Russian pages
+
+- [QD Systems](https://www.qdsystems.ae/ru)
+- [Разработка сайтов и веб-дизайн](https://www.qdsystems.ae/ru/website-development)
+- [Чат-боты WhatsApp с ИИ и автоматизация бизнеса](https://www.qdsystems.ae/ru/ai-automation)
+- [NFC-меню и электронное меню для ресторанов](https://www.qdsystems.ae/ru/restaurant-nfc)
+- [Дашборды и бизнес-системы на заказ](https://www.qdsystems.ae/ru/business-dashboards)
+- [Электронные приглашения на свадьбу и мероприятия](https://www.qdsystems.ae/ru/event-management)
+
+## Simplified Chinese pages
+
+- [QD Systems](https://www.qdsystems.ae/zh)
+- [网站开发与网页设计](https://www.qdsystems.ae/zh/website-development)
+- [WhatsApp 与 AI 聊天机器人及业务自动化](https://www.qdsystems.ae/zh/ai-automation)
+- [餐厅 NFC 菜单与电子菜单](https://www.qdsystems.ae/zh/restaurant-nfc)
+- [企业仪表盘与业务系统定制](https://www.qdsystems.ae/zh/business-dashboards)
+- [电子婚礼请柬与活动邀请函](https://www.qdsystems.ae/zh/event-management)
 
 ## Live client work
 

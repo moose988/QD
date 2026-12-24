@@ -85,8 +85,8 @@ main{position:relative;z-index:1}
 .at-head-wa svg{width:19px;height:19px}
 .at .lang-btn{background:rgba(255,255,255,.5)!important;border:1px solid var(--line-2)!important;color:var(--ink)!important;border-radius:999px!important;min-height:42px}
 .at .lang-menu{background:var(--card)!important;border:1px solid var(--line)!important;box-shadow:0 20px 40px -18px rgba(60,40,20,.4)!important;border-radius:16px!important}
-.at .lang-menu button{color:var(--ink)!important}
-.at .lang-menu button:hover,.at .lang-menu button[aria-selected="true"]{background:var(--paper-2)!important}
+.at .lang-menu a{line-height:normal;color:var(--ink)!important}
+.at .lang-menu a:hover,.at .lang-menu a[aria-selected="true"]{background:var(--paper-2)!important}
 
 /* ── intro ── */
 #atIntro,#atSkip{display:none}
@@ -699,3 +699,7 @@ html[lang="ru"] body.at main :is(h1.at-display,h2.at-h2){font-family:var(--serif
 body.at .at-kicker:not(.at-kicker--light),body.at .site-foot h4{color:#7d5d2c}
 /* the language menu stays closed from the first paint */
 .lang-menu{position:absolute;opacity:0;pointer-events:none}
+/* Chinese headings: no slanted characters, and lines that never leave one character alone */
+:lang(zh) .at-display em,:lang(zh) .at-h2 em{font-style:normal}
+:lang(zh) .at-display{font-size:clamp(1.7rem,8.4vw,3.25rem);text-wrap:balance}@media(min-width:881px) and (max-width:1200px){:lang(zh) .at-display{font-size:2.6rem}}
+:lang(zh) .at-h2{text-wrap:balance}
