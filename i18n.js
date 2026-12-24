@@ -227,6 +227,10 @@
     /* faq */
     'faq.tag':        { en: 'Questions', ar: 'أسئلة', zh: '常见问题', ru: 'Вопросы' },
     'faq.h2':         { en: 'Everything owners ask us.', ar: 'كل ما يسألنا عنه أصحاب الأعمال.', zh: '老板们最常问的一切。', ru: 'Всё, о чём спрашивают владельцы.' },
+    'faq.q6': { en: 'What is QD Systems?', ar: 'ما هي QD Systems؟', zh: 'QD Systems 是什么？', ru: 'Что такое QD Systems?' },
+    'faq.a6': { en: 'QD Systems is a Dubai team that designs, builds and runs websites, AI and WhatsApp chatbots, booking systems, restaurant NFC menus, business dashboards and digital event invitations across the UAE.', ar: 'QD Systems فريق في دبي يصمم ويبني ويشغّل المواقع الإلكترونية، والشات بوت الذكي على واتساب، وأنظمة الحجز، ومنيو NFC للمطاعم، ولوحات تحكم الأعمال، والدعوات الإلكترونية في كل الإمارات.', zh: 'QD Systems 是一支迪拜团队，为整个阿联酋设计、开发并运营网站、AI 与 WhatsApp 聊天机器人、预约系统、餐厅 NFC 菜单、业务仪表盘和数字活动请柬。', ru: 'QD Systems — команда из Дубая, которая проектирует, создаёт и ведёт сайты, ИИ- и WhatsApp-чат-ботов, системы записи, NFC-меню для ресторанов, бизнес-дашборды и цифровые приглашения по всем ОАЭ.' },
+    'faq.q7': { en: 'Where are you based, and where do you work?', ar: 'أين مقركم وأين تعملون؟', zh: '你们在哪里？服务哪些地区？', ru: 'Где вы находитесь и где работаете?' },
+    'faq.a7': { en: 'Our office is in Dubai and we work across the UAE, including Abu Dhabi and Sharjah. Call or WhatsApp us on +971 50 461 1123.', ar: 'مكتبنا في دبي ونعمل في كل الإمارات، ومنها أبوظبي والشارقة. اتصل بنا أو راسلنا على واتساب: ‎+971 50 461 1123.', zh: '我们的办公室在迪拜，服务整个阿联酋，包括阿布扎比和沙迦。电话或 WhatsApp：+971 50 461 1123。', ru: 'Наш офис в Дубае, мы работаем по всем ОАЭ, включая Абу-Даби и Шарджу. Звоните или пишите в WhatsApp: +971 50 461 1123.' },
     'faq.q1':         { en: 'How fast can you really deliver?', ar: 'كم تستغرقون فعلاً في التسليم؟', zh: '你们到底能多快交付？', ru: 'Насколько быстро вы реально сдаёте?' },
     'faq.a1':         { en: 'A working demo in 1–3 hours, a full website in 24 hours, and a complete system in 1–3 days — depending on scope. We commit to your exact timeline in writing before we start.',
                         ar: 'نموذج عملي خلال ١–٣ ساعات، موقع كامل خلال ٢٤ ساعة، ونظام متكامل خلال ١–٣ أيام — حسب النطاق. نلتزم بجدولك الزمني المحدد موثّقاً كتابياً قبل أن نبدأ.',
@@ -524,8 +528,10 @@
 
   // A page can pin its language (e.g. /ar is always Arabic so Google indexes it in Arabic).
   var FORCED = document.documentElement.getAttribute('data-force-lang');
-  // Homepage pairs: switching between English and Arabic moves between / and /ar.
-  var ALT_HOME = document.documentElement.getAttribute('data-ar-home');
+  // Page pairs: every Arabic page has its own address (/ and /ar, /restaurant-nfc and /ar/restaurant-nfc),
+  // so switching between English and Arabic moves between the two.
+  var AR_URL = document.documentElement.getAttribute('data-ar-home');
+  var EN_URL = document.documentElement.getAttribute('data-en-home') || '/';
 
   function currentLang() {
     if (FORCED) return normalize(FORCED);
@@ -630,11 +636,11 @@
 
   function setLang(lang, persist) {
     lang = normalize(lang);
-    if (persist && ALT_HOME) {
+    if (persist && AR_URL) {
       var onAr = FORCED === 'ar';
       if ((onAr && lang !== 'ar') || (!onAr && lang === 'ar')) {
         try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
-        location.href = onAr ? '/' : '/ar';
+        location.href = onAr ? EN_URL : AR_URL;
         return;
       }
     }

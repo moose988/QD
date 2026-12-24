@@ -3,7 +3,7 @@
    Ivory paper, espresso ink, champagne accents. Mobile-first.
    ═══════════════════════════════════════════════════════════════ */
 :root{
-  --paper:#f6efe3;--paper-2:#efe5d4;--card:#fbf7f0;--ink:#2a211c;--ink-2:#5c4f46;--muted:#8a7b6e;
+  --paper:#f6efe3;--paper-2:#efe5d4;--card:#fbf7f0;--ink:#2a211c;--ink-2:#5c4f46;--muted:#6f6154;
   --champ:#a8854f;--champ-2:#d6c09a;--champ-3:#efe2c8;--line:rgba(42,33,28,.12);--line-2:rgba(42,33,28,.2);
   --esp:#1c1612;--esp-2:#2a211b;
   --serif:"Cormorant Garamond","Noto Naskh Arabic",Georgia,serif;--script:"Great Vibes","Cormorant Garamond",cursive;
@@ -686,10 +686,16 @@ body.at .qdbk-m::before{background:var(--line-2)}
 @keyframes atCue3r{from{transform:translateX(100%)}to{transform:translateX(-260%)}}
 /* wordmark: no round logo, "Events" sits right beside "QD" */
 .at-logo span{font-size:1.5rem;letter-spacing:.01em}
-.at-logo em{margin-inline-start:.22em}
+.at-logo span{direction:ltr;unicode-bidi:isolate}.at-logo em{margin:0}
 .ai-word{letter-spacing:.02em}
 .ai-word em{margin-inline-start:.2em;letter-spacing:0}
 .ai-sub{font:italic 400 1.08rem/1.4 var(--serif);letter-spacing:.02em;text-transform:none;color:#8b6a3e;padding:0 24px}
 :lang(ar) .ai-sub{font:400 1.02rem/1.6 "Noto Naskh Arabic",serif;letter-spacing:0}
 :lang(zh) .ai-sub,:lang(ru) .ai-sub{font-style:normal;letter-spacing:.02em;font-size:1rem}
 @media (min-width:980px){.ai-sub{font-size:1.3rem}}
+/* the shared translation script sets a plain heading font for Russian; keep this page's serif */
+html[lang="ru"] body.at main :is(h1.at-display,h2.at-h2){font-family:var(--serif)}
+/* small gold labels: a deeper gold on the ivory paper so they are easy to read */
+body.at .at-kicker:not(.at-kicker--light),body.at .site-foot h4{color:#7d5d2c}
+/* the language menu stays closed from the first paint */
+.lang-menu{position:absolute;opacity:0;pointer-events:none}
