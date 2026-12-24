@@ -1,0 +1,154 @@
+# QD Systems
+
+> QD Systems is a Dubai team that designs, builds and runs websites, AI and WhatsApp chatbots, booking systems, restaurant NFC menus, business dashboards and digital event invitations across the UAE, in English and Arabic.
+
+- Based in: Dubai, United Arab Emirates
+- Works across: the UAE, including Abu Dhabi and Sharjah
+- Languages: English and Arabic
+- Phone and WhatsApp: +971 50 461 1123 (https://wa.me/971504611123)
+- Email: contact@qdsystems.ae
+- Prices: every project gets one fixed, itemised quote in writing after a free 15-minute call
+- Events brand: QD Events. Guest photo product: QD Photo Bucket
+- Instagram and TikTok: @qdsystems and @qdevents
+
+## Services
+
+- [Website development and web design](https://www.qdsystems.ae/website-development): Custom website development and web design in Dubai and across the UAE. Mobile-first sites in English and Arabic, with booking and enquiry built in.
+- [AI and WhatsApp chatbots, business automation](https://www.qdsystems.ae/ai-automation): AI and WhatsApp chatbots and business automation in Dubai and the UAE. Answer customers in English and Arabic, capture leads and take booking requests.
+- [Restaurant NFC tags and digital menus](https://www.qdsystems.ae/restaurant-nfc): NFC tags for restaurants and cafés in Dubai and the UAE. One tap opens your digital menu, ordering, table service, loyalty or review page. No app needed.
+- [Business dashboards, booking systems and order tracking](https://www.qdsystems.ae/business-dashboards): Custom business dashboards and systems for companies in Dubai and the UAE: booking systems, order tracking, portals and clear views of daily work.
+- [QD Events: digital wedding and event invitations, and QD Photo Bucket](https://www.qdsystems.ae/event-management): Digital wedding and event invitations in Dubai and the UAE: share on WhatsApp, collect RSVPs, plan seating, check in by QR and gather guest photos.
+
+## Arabic pages
+
+- [Website development and web design (Arabic)](https://www.qdsystems.ae/ar/website-development)
+- [AI and WhatsApp chatbots, business automation (Arabic)](https://www.qdsystems.ae/ar/ai-automation)
+- [Restaurant NFC tags and digital menus (Arabic)](https://www.qdsystems.ae/ar/restaurant-nfc)
+- [Business dashboards, booking systems and order tracking (Arabic)](https://www.qdsystems.ae/ar/business-dashboards)
+- [QD Events: digital wedding and event invitations, and QD Photo Bucket (Arabic)](https://www.qdsystems.ae/ar/event-management)
+
+## Live client work
+
+- [Al Taj Al Malaki order tracking](https://tajalmalaki.ae/track): the order tracking page QD Systems built and runs
+- [Evo Creation](https://evocreation.ae): a luxury events studio website built by QD Systems
+
+## Common questions
+
+### Is my site built from a template?
+No, every site is designed for your business from the start, never fitted into a template.
+
+### Will it work well on phones?
+Yes, we design for phones first and then check every page on desktop.
+
+### Can it be in Arabic too?
+Yes, we build in English and Arabic, with proper right-to-left layout.
+
+### Can customers book or enquire on it?
+Yes, we can add enquiry, booking or call request flows as part of your agreed scope.
+
+### How will I know what I’m paying for?
+Pages, timeline and quote are agreed in writing before any work starts.
+
+### How much does a website cost in Dubai?
+It depends on the pages, languages and features you need, so after a free 15-minute call you get one fixed quote in writing.
+
+### Do you work with businesses outside Dubai?
+Yes, we are based in Dubai and build websites for businesses across the UAE, including Abu Dhabi and Sharjah.
+
+### What will the assistant answer?
+Only what you approve: your services, hours, rules and the answers you sign off.
+
+### What happens when it doesn’t know?
+It says it won’t guess and passes the chat to you or your team.
+
+### Can it take bookings?
+It collects booking requests with the day and time the customer wants, and you confirm them.
+
+### Does it work on WhatsApp and in Arabic?
+Yes, the same approved answers work in your website chat and on WhatsApp, in English and Arabic.
+
+### Can my team still reply themselves?
+Yes, you or your team can take over any chat at any time.
+
+### Can it do more than chat?
+Yes, we can also automate agreed steps, such as a WhatsApp follow-up, when your tools allow it.
+
+### What is an AI chatbot for business?
+It is an assistant on your website and WhatsApp that answers customers from information you approve, collects booking requests and passes the rest to your team.
+
+### How much does a WhatsApp chatbot cost in the UAE?
+It depends on your channels and the questions it needs to handle, so we send one clear quote after a free call.
+
+### What can an NFC tag do for a restaurant or café?
+One tap can open your menu, ordering, loyalty card, waiter call, review page, bookings or any other web page you choose.
+
+### Do customers need to install an app to use the NFC menu?
+No, a compatible phone with NFC turned on opens the page in its browser.
+
+### Where should NFC tags go in a restaurant or café?
+On tables, the counter, the entrance or the takeaway area. We map the spots with you.
+
+### Can different tables link to different actions?
+Yes, each table can open its own page, or all of them can share one.
+
+### Do NFC tags work on every phone?
+They work on compatible phones with NFC turned on, and we test the tags with you before launch.
+
+### What is the difference between an NFC menu and a QR code menu?
+With NFC, guests tap their phone on the tag. With a QR code, they open the camera and scan. Both open a digital menu in the browser.
+
+### How much do NFC menu tags cost in the UAE?
+It depends on how many tags you need and what each one opens, so we send one clear quote after a free call.
+
+### What exactly is a custom business dashboard?
+It is one screen, built around how your business works, that shows your team the bookings, orders and tasks they need to act on.
+
+### Do I have to stop using the tools I already have?
+No, where a connection is possible we link the new system to the tools you already use, and we confirm this before we agree the scope.
+
+### Can it handle bookings and order tracking together?
+Yes, a dashboard can bring bookings, orders and their tracking pages into the same system, like the sample day above.
+
+### How do you work out what we need?
+We map how the work runs today, agree who needs to see and do what, then confirm connections, scope and timeline in writing before we build.
+
+### How much does it cost?
+Every system is quoted after the free call, once we understand your work, and the quote is agreed in writing before anything is built.
+
+### Do you build dashboards for companies outside Dubai?
+Yes, we are based in Dubai and build custom dashboards, booking systems and client portals for companies across the UAE.
+
+### Which celebrations can QD Events be used for?
+Weddings, khutbah and engagements, gender reveals, graduations, birthdays, anniversaries and corporate evenings. If it has guests, we can design for it.
+
+### Can the invitation be personalized?
+Yes. The invitation design and event details can be prepared around your celebration. The exact design and content are agreed as part of the project.
+
+### How do guests receive their invitations?
+Each guest gets their own link. You choose how to share it: WhatsApp, email or text.
+
+### Can guests RSVP and bring additional guests?
+Guests can confirm or decline online. The host can manage the additional-guest allowance associated with each invitation and review replies in the event workspace.
+
+### Can I plan seating and check in guests?
+The dashboard supports table and seat planning, guest seat visibility, and QR-enabled guest check-in tools.
+
+### Are invitations available in all four website languages?
+The QD Systems product page is available in English, Arabic, Simplified Chinese and Russian. Invitation templates have their own language options; available languages vary by template and are confirmed during planning.
+
+### How can I ask about an event?
+Book a free call through QD Systems or message us on WhatsApp. We can discuss the celebration, invitation direction and event-management needs.
+
+### Can guests share wedding photos with a QR code?
+Yes, with QD Photo Bucket: a QR card for your tables, seats or entrance. Guests scan it with their phone camera and take or upload photos without an app or login. Every photo goes into one album protected by your passcode, and you can download them all as a ZIP.
+
+### How do I send a digital wedding invitation in the UAE?
+Choose a design and send us your details. We prepare the invitation, you share the link on WhatsApp, email or text, and guests reply on their phone.
+
+### How much does a digital wedding invitation cost?
+It depends on the design and the tools you want, such as seating or QR check-in, so we send one clear quote after a free call.
+
+## Contact
+
+- [Book a free call](https://www.qdsystems.ae/)
+- [WhatsApp](https://wa.me/971504611123)

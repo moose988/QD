@@ -453,3 +453,6 @@ body.ts .qdbk-m::before{background:var(--line)}
 
 /* the shared translation script sets its own heading font for Russian and Chinese; keep this page’s */
 html[lang] body.ts main :is(h1,h2,h3){font-family:var(--serif)}html[lang="zh"] body.ts{font-family:var(--sans)}
+/* the keyword line is the first line of the main heading */
+.ts-hero h1.ts-h small.ts-no{font-family:var(--sans);font-weight:400;letter-spacing:normal;text-wrap:wrap}.ts-hero h1.ts-h small.ts-no span{display:inline}
+.ts-intro .ts-hero h1+.ts-rise{animation-delay:2.25s}.ts-intro .ts-hero h1+.ts-rise+.ts-rise{animation-delay:2.4s}

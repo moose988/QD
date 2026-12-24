@@ -60,7 +60,8 @@
     '.hero-actions a': ['primary', 'secondary'],
     '.cta-box a': ['ctaButton']
   };
-  Object.keys(CONTENT_KEYS).forEach(function (selector) {
+  /* only for pages without their own copy file; the others name every string in the markup */
+  if (!(window.QD_SERVICE_PAGE_CONTENT || {})[serviceKey]) Object.keys(CONTENT_KEYS).forEach(function (selector) {
     document.querySelectorAll(selector).forEach(function (el, index) {
       var key = CONTENT_KEYS[selector][index];
       if (key && !el.hasAttribute('data-service-copy')) el.setAttribute('data-service-copy', key);
@@ -68,7 +69,7 @@
   });
 
   function activeLanguage() {
-    var lang = window.QD_LANG;
+    var lang = document.documentElement.getAttribute('data-force-lang') || window.QD_LANG;
     if (!lang) { try { lang = localStorage.getItem('qd_lang'); } catch (_) {} }
     if (!PAGES[serviceKey][lang]) lang = 'en';
     return lang;

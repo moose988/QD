@@ -251,7 +251,7 @@ if(bForm)bForm.addEventListener('submit',async e=>{e.preventDefault();
 
 /* Tapping a service on the homepage: fade to black, then the service page plays its own intro */
 (function(){
-  var re=/^\/(website-development|ai-automation|business-dashboards|restaurant-nfc|event-management)\/?$/;
+  var re=/^\/(?:ar\/)?(website-development|ai-automation|business-dashboards|restaurant-nfc|event-management)\/?$/;
   document.addEventListener('click',function(e){
     if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
     var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank')return;

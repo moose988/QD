@@ -407,3 +407,6 @@ body.wb .qdbk-m::before{background:#b9c0ba}
 html[lang] body.wb main :is(h1,h2,h3){font-family:var(--disp)}html[lang="zh"] body.wb{font-family:var(--sans)}
 @media(max-width:350px){html[lang="ru"] body.wb main .wb-h{font-size:1.400rem}}
 @media(max-width:350px){html[lang="ru"] .wb-seg button{font-size:12px;padding:0 1px}html[lang="ru"] .wb-seg--sw i{display:none}}
+/* the keyword line is the first line of the main heading */
+.wb-hero h1.wb-h small.wb-eye{letter-spacing:normal;font-weight:500;text-wrap:wrap}html[lang="ar"] .wb-hero h1.wb-h small.wb-eye{font-weight:500;line-height:1.3}
+@media(min-width:1280px){html[lang="ru"] body.wb .wb-hero h1.wb-h{font-size:2.6rem}}@media(min-width:1900px){html[lang="ru"] body.wb .wb-hero h1.wb-h{font-size:3rem}}

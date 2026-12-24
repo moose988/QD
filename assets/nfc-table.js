@@ -175,7 +175,7 @@
     var o = reach(), rest = 'translate(0,0) rotate(0deg)', on = 'translate(' + o[0] + 'px,' + o[1] + 'px) rotate(-3deg)';
     var start = opening ? 'translate(' + o[0] * .6 + 'px,' + (innerHeight * .5) + 'px) rotate(3deg)' : rest;
     var inn = opening ? 560 : 420;
-    var lit = function () { rings(); try { navigator.vibrate && navigator.vibrate(20); } catch (_) {} setTimeout(function () { st.on = true; go(view || 'home'); }, 180); };
+    var lit = function () { rings(); try { navigator.userActivation && navigator.userActivation.hasBeenActive && navigator.vibrate && navigator.vibrate(20); } catch (_) {} setTimeout(function () { st.on = true; go(view || 'home'); }, 180); };
     var end = function () { busy = false; };
     if (!phone.animate) { lit(); return end(); }
     phone.classList.add('is-moving');

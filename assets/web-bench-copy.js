@@ -5,12 +5,12 @@
   window.QD_SERVICE_PAGE_CONTENT = window.QD_SERVICE_PAGE_CONTENT || {};
   window.QD_SERVICE_PAGE_CONTENT.workbench = {
     en: {
-      title: 'Custom Website Development Dubai & UAE | QD Systems',
-      description: 'Custom website development in Dubai and across the UAE. Mobile-first, English and Arabic business websites with clear enquiry and booking flows.',
+      title: 'Website Development & Web Design in Dubai, UAE | QD Systems',
+      description: 'Custom website development and web design in Dubai and across the UAE. Mobile-first sites in English and Arabic, with booking and enquiry built in.',
       breadcrumb: 'Website development', waUrl: WA + encodeURIComponent('Hi QD, I’d like to talk about a website for my business.'),
       waDemo: 'Hi QD, I tried the website demo for {name} ({type}, {languages}). I’d like a site like this.',
       navTry: 'Try it', navWork: 'Live sites', navSteps: 'How it works', navFaq: 'Questions', skip: 'Skip', mainNav: 'Page sections',
-      eyebrow: 'Website development · UAE', h1a: 'Websites made', h1b: 'to measure.',
+      eyebrow: 'Website development · Dubai & UAE', h1a: 'Websites made', h1b: 'to measure.',
       lead: 'Custom websites for UAE businesses, built for phones first, in English and Arabic.',
       nameLabel: 'Your business name', build: 'Build my sample', typeLabel: 'Type of business',
       cafe: 'Café', salon: 'Salon', estate: 'Real estate', gym: 'Fitness', trade: 'Trading',
@@ -34,16 +34,16 @@
       q2: 'Will it work well on phones?', a2: 'Yes, we design for phones first and then check every page on desktop.',
       q3: 'Can it be in Arabic too?', a3: 'Yes, we build in English and Arabic, with proper right-to-left layout.',
       q4: 'Can customers book or enquire on it?', a4: 'Yes, we can add enquiry, booking or call request flows as part of your agreed scope.',
-      q5: 'How will I know what I’m paying for?', a5: 'Pages, timeline and quote are agreed in writing before any work starts.',
+      q5: 'How will I know what I’m paying for?', a5: 'Pages, timeline and quote are agreed in writing before any work starts.', q6: 'How much does a website cost in Dubai?', a6: 'It depends on the pages, languages and features you need, so after a free 15-minute call you get one fixed quote in writing.', q7: 'Do you work with businesses outside Dubai?', a7: 'Yes, we are based in Dubai and build websites for businesses across the UAE, including Abu Dhabi and Sharjah.',
       e1: 'Let’s measure', e2: 'your business.', eP: 'A free 15-minute call to agree what your site needs.', yours: 'Your business', moreH: 'More from QD Systems'
     },
     ar: {
-      title: 'تصميم مواقع للشركات في الإمارات | QD Systems',
-      description: 'تصميم مواقع مخصصة في دبي والإمارات، للهاتف أولًا وبالعربية والإنجليزية، مع مسارات واضحة للاستفسار والحجز.',
+      title: 'تصميم مواقع إلكترونية في دبي والإمارات | QD Systems',
+      description: 'تصميم وتطوير مواقع إلكترونية مخصصة في دبي وكل الإمارات، للهاتف أولًا وبالعربية والإنجليزية، مع الحجز والاستفسار.',
       breadcrumb: 'تطوير المواقع', waUrl: WA + encodeURIComponent('مرحبًا QD، أود التحدث عن موقع لنشاطي التجاري.'),
       waDemo: 'مرحبًا QD، جرّبت نموذج الموقع لـ {name} ({type}). أريد موقعًا مثله.',
       navTry: 'جرّبه', navWork: 'مواقع حقيقية', navSteps: 'كيف نعمل', navFaq: 'الأسئلة', skip: 'تخطَّ', mainNav: 'أقسام الصفحة',
-      eyebrow: 'تطوير المواقع · الإمارات', h1a: 'مواقع مفصّلة', h1b: 'على مقاسك.',
+      eyebrow: 'تصميم مواقع إلكترونية · دبي والإمارات', h1a: 'مواقع مفصّلة', h1b: 'على مقاسك.',
       lead: 'مواقع مخصّصة لأعمال الإمارات، مصمّمة للهاتف أولًا، بالعربية والإنجليزية.',
       nameLabel: 'اسم نشاطك التجاري', build: 'ابنِ موقعي النموذجي', typeLabel: 'نوع النشاط',
       cafe: 'مقهى', salon: 'صالون', estate: 'عقارات', gym: 'لياقة', trade: 'تجارة',
@@ -67,16 +67,16 @@
       q2: 'هل سيعمل جيدًا على الهاتف؟', a2: 'نعم، نصمّم للهاتف أولًا ثم نفحص كل صفحة على الكمبيوتر.',
       q3: 'هل يمكن أن يكون بالعربية أيضًا؟', a3: 'نعم، نبني بالعربية والإنجليزية مع تصميم صحيح من اليمين إلى اليسار.',
       q4: 'هل يستطيع العملاء الحجز أو الاستفسار من خلاله؟', a4: 'نعم، نضيف الاستفسار أو الحجز أو طلب الاتصال ضمن النطاق الذي نتفق عليه.',
-      q5: 'كيف أعرف ما الذي أدفع مقابله؟', a5: 'نتفق كتابيًا على الصفحات والجدول الزمني والسعر قبل بدء أي عمل.',
+      q5: 'كيف أعرف ما الذي أدفع مقابله؟', a5: 'نتفق كتابيًا على الصفحات والجدول الزمني والسعر قبل بدء أي عمل.', q6: 'كم تكلفة تصميم موقع إلكتروني في دبي؟', a6: 'تعتمد على الصفحات واللغات والمزايا التي تحتاجها، وبعد مكالمة مجانية مدتها 15 دقيقة تستلم عرض سعر واحدًا ثابتًا ومكتوبًا.', q7: 'هل تعملون مع شركات خارج دبي؟', a7: 'نعم، مقرنا دبي ونبني مواقع للشركات في كل الإمارات، ومنها أبوظبي والشارقة.',
       e1: 'لنأخذ', e2: 'مقاسات عملك.', eP: 'مكالمة مجانية لمدة 15 دقيقة لنتفق على ما يحتاجه موقعك.', yours: 'نشاطك التجاري', moreH: 'المزيد من QD Systems'
     },
     zh: {
-      title: '阿联酋企业网站开发 | QD Systems',
+      title: '迪拜及阿联酋网站开发与网页设计 | QD Systems',
       description: '迪拜及阿联酋企业定制网站开发：手机优先，英语与阿拉伯语双语，清晰的咨询与预约流程。',
       breadcrumb: '网站开发', waUrl: WA + encodeURIComponent('你好 QD，我想咨询企业网站。'),
       waDemo: '你好 QD，我试用了 {name}（{type}，{languages}）的网站演示，想要一个这样的网站。',
       navTry: '体验', navWork: '真实案例', navSteps: '合作流程', navFaq: '常见问题', skip: '跳过', mainNav: '页面栏目',
-      eyebrow: '网站开发 · 阿联酋', h1a: '网站，', h1b: '量身定制。',
+      eyebrow: '网站开发 · 迪拜与阿联酋', h1a: '网站，', h1b: '量身定制。',
       lead: '为阿联酋企业定制网站，手机优先，支持英语和阿拉伯语。',
       nameLabel: '你的企业名称', build: '生成我的示例', typeLabel: '业务类型',
       cafe: '咖啡馆', salon: '美容院', estate: '房地产', gym: '健身', trade: '贸易',
@@ -100,16 +100,16 @@
       q2: '在手机上好用吗？', a2: '好用，我们先为手机设计，再在电脑上检查每一页。',
       q3: '可以有阿拉伯语版本吗？', a3: '可以，我们支持英语和阿拉伯语，并正确处理从右到左排版。',
       q4: '客户可以在网站上预约或咨询吗？', a4: '可以，咨询、预约或回电流程可纳入约定范围。',
-      q5: '我怎么知道钱花在哪里？', a5: '页面、时间表和报价都会在开工前书面确认。',
+      q5: '我怎么知道钱花在哪里？', a5: '页面、时间表和报价都会在开工前书面确认。', q6: '在迪拜做一个网站要多少钱？', a6: '取决于您需要的页面、语言和功能。15 分钟免费通话之后，您会收到一份书面的固定报价。', q7: '你们也为迪拜以外的企业服务吗？', a7: '可以，我们位于迪拜，为整个阿联酋的企业建站，包括阿布扎比和沙迦。',
       e1: '来量一量', e2: '你的业务。', eP: '15 分钟免费通话，确定你的网站需要什么。', yours: '你的企业', moreH: 'QD Systems 更多服务'
     },
     ru: {
-      title: 'Разработка сайтов для бизнеса в ОАЭ | QD Systems',
+      title: 'Разработка и дизайн сайтов в Дубае, ОАЭ | QD Systems',
       description: 'Индивидуальные сайты для бизнеса в Дубае и ОАЭ: сначала для телефона, на английском и арабском, с понятной заявкой и записью.',
       breadcrumb: 'Разработка сайтов', waUrl: WA + encodeURIComponent('Здравствуйте, QD! Хочу обсудить сайт для моего бизнеса.'),
       waDemo: 'Здравствуйте, QD! Я попробовал демо сайта для {name} ({type}, {languages}). Хочу такой сайт.',
       navTry: 'Попробовать', navWork: 'Живые сайты', navSteps: 'Как работаем', navFaq: 'Вопросы', skip: 'Пропустить', mainNav: 'Разделы страницы',
-      eyebrow: 'Разработка сайтов · ОАЭ', h1a: 'Сайты', h1b: 'по вашей мерке.',
+      eyebrow: 'Разработка сайтов · Дубай и ОАЭ', h1a: 'Сайты', h1b: 'по вашей мерке.',
       lead: 'Индивидуальные сайты для бизнеса в ОАЭ: сначала для телефона, на английском и арабском.',
       nameLabel: 'Название вашего бизнеса', build: 'Собрать мой пример', typeLabel: 'Вид бизнеса',
       cafe: 'Кафе', salon: 'Салон', estate: 'Недвижимость', gym: 'Фитнес', trade: 'Торговля',
@@ -133,7 +133,7 @@
       q2: 'Он будет удобен на телефоне?', a2: 'Да, сначала проектируем для телефона, затем проверяем каждую страницу на компьютере.',
       q3: 'Можно ли сделать его и на арабском?', a3: 'Да, делаем на английском и арабском с правильной вёрсткой справа налево.',
       q4: 'Смогут ли клиенты записаться или оставить заявку?', a4: 'Да, заявку, запись или обратный звонок можно включить в согласованный объём.',
-      q5: 'Как я узнаю, за что плачу?', a5: 'Страницы, сроки и цена согласуются письменно до начала работы.',
+      q5: 'Как я узнаю, за что плачу?', a5: 'Страницы, сроки и цена согласуются письменно до начала работы.', q6: 'Сколько стоит сайт в Дубае?', a6: 'Зависит от страниц, языков и функций, поэтому после бесплатного звонка на 15 минут вы получаете одну фиксированную цену в письменном виде.', q7: 'Работаете ли вы с компаниями за пределами Дубая?', a7: 'Да, мы находимся в Дубае и делаем сайты для компаний по всем ОАЭ, включая Абу-Даби и Шарджу.',
       e1: 'Снимем мерки', e2: 'с вашего бизнеса.', eP: 'Бесплатный 15-минутный звонок, чтобы решить, что нужно вашему сайту.', yours: 'Ваш бизнес', moreH: 'Ещё от QD Systems'
     }
   };
